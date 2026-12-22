@@ -10,7 +10,7 @@ The TCL is organized so that each page has a corresponding Evidence Vault. The E
 
 ## Quick Links
 
-**Most Recent Characters:** [Odette](/characters/hydro/vodyanitsa.md) | [Alyosha](/characters/anemo/vesna.md)
+**Most Recent Characters:** [Anastasya](/characters/cryo/anastasya.md) | [Danica](/characters/electro/danica.md)
 
 **Elemental Gauge Theory:** [Page](/combat-mechanics/elemental-effects/elemental-gauge-theory)
 

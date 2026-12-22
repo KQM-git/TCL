@@ -53,6 +53,10 @@ import MillennialMovementSeries from './\_common/millennial_movement.md';
 
 </Weapon>
 
+### Silverdawn
+
+<Weapon weapon="Silverdawn" weapons={bows} />
+
 ### Silvershower Heartstrings
 
 <Weapon weapon="Silvershower Heartstrings" weapons={bows} />

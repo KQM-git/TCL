@@ -113,6 +113,14 @@ import Artifact from '@site/src/components/artifact/Artifact'
 
 </Artifact>
 
+### Epochal Advent
+
+<Artifact artifact="Epochal Advent" />
+
+### Empyrean Sojourn
+
+<Artifact artifact="Empyrean Sojourn" />
+
 ### Emblem of Severed Fate
 
 <Artifact artifact="Emblem of Severed Fate">

@@ -1,0 +1,852 @@
+{
+  "name": "Anastasya",
+  "star": 5,
+  "weaponType": "Bow",
+  "baseStats": {
+    "hpBase": 991.4528,
+    "attackBase": 27.7438,
+    "defenseBase": 60.60779,
+    "criticalBase": 0.05,
+    "criticalDmgBase": 0.5
+  },
+  "curves": [
+    {
+      "name": "Base HP",
+      "curve": "Regular HP/DEF 5*"
+    },
+    {
+      "name": "Base ATK",
+      "curve": "Regular ATK 5*"
+    },
+    {
+      "name": "Base DEF",
+      "curve": "Regular HP/DEF 5*"
+    }
+  ],
+  "skill": {
+    "talents": [
+      {
+        "name": "The Dawn Beyond the Everwinter",
+        "desc": "**Normal Attack**\nPerforms up to 5 consecutive shots with a bow.\n\n**Charged Attack**\nPerforms a more precise **Aimed Shot** with increased DMG.\nWhile aiming, Cryo will accumulate on the arrowhead. A fully charged Cryo arrow will deal **Cryo DMG**.\n\n**Plunging Attack**\nFires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact.",
+        "img": "Common/Bow",
+        "talentTable": [
+          {
+            "name": "1-Hit DMG",
+            "values": [
+              "39.6%",
+              "42.8%",
+              "46.1%",
+              "50.7%",
+              "53.9%",
+              "57.6%",
+              "62.7%",
+              "67.7%",
+              "72.8%",
+              "78.3%",
+              "83.8%"
+            ]
+          },
+          {
+            "name": "2-Hit DMG",
+            "values": [
+              "40.3%",
+              "43.6%",
+              "46.9%",
+              "51.5%",
+              "54.8%",
+              "58.6%",
+              "63.7%",
+              "68.9%",
+              "74.0%",
+              "79.7%",
+              "85.3%"
+            ]
+          },
+          {
+            "name": "3-Hit DMG",
+            "values": [
+              "25.2%×2",
+              "27.3%×2",
+              "29.4%×2",
+              "32.3%×2",
+              "34.3%×2",
+              "36.7%×2",
+              "39.9%×2",
+              "43.2%×2",
+              "46.4%×2",
+              "49.9%×2",
+              "53.4%×2"
+            ]
+          },
+          {
+            "name": "4-Hit DMG",
+            "values": [
+              "18.3%×3",
+              "19.8%×3",
+              "21.3%×3",
+              "23.4%×3",
+              "24.9%×3",
+              "26.6%×3",
+              "29.0%×3",
+              "31.3%×3",
+              "33.7%×3",
+              "36.2%×3",
+              "38.8%×3"
+            ]
+          },
+          {
+            "name": "5-Hit DMG",
+            "values": [
+              "65.7%",
+              "71.1%",
+              "76.4%",
+              "84.1%",
+              "89.4%",
+              "95.5%",
+              "103.9%",
+              "112.3%",
+              "120.7%",
+              "129.9%",
+              "139.1%"
+            ]
+          },
+          {
+            "name": "Aimed Shot",
+            "values": [
+              "43.9%",
+              "47.4%",
+              "51.0%",
+              "56.1%",
+              "59.7%",
+              "63.8%",
+              "69.4%",
+              "75.0%",
+              "80.6%",
+              "86.7%",
+              "92.8%"
+            ]
+          },
+          {
+            "name": "Fully-Charged Aimed Shot",
+            "values": [
+              "124.0%",
+              "133.3%",
+              "142.6%",
+              "155.0%",
+              "164.3%",
+              "173.6%",
+              "186.0%",
+              "198.4%",
+              "210.8%",
+              "223.2%",
+              "235.6%"
+            ]
+          },
+          {
+            "name": "Plunge DMG",
+            "values": [
+              "56.8%",
+              "61.5%",
+              "66.1%",
+              "72.7%",
+              "77.3%",
+              "82.6%",
+              "89.9%",
+              "97.1%",
+              "104.4%",
+              "112.3%",
+              "120.3%"
+            ]
+          },
+          {
+            "name": "Low/High Plunge DMG",
+            "values": [
+              "113.6%/141.9%",
+              "122.9%/153.5%",
+              "132.1%/165.0%",
+              "145.3%/181.5%",
+              "154.6%/193.1%",
+              "165.2%/206.3%",
+              "179.7%/224.5%",
+              "194.2%/242.6%",
+              "208.8%/260.8%",
+              "224.6%/280.6%",
+              "240.5%/300.4%"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Polestar's Divine Judgment",
+        "desc": "Reveals the true nature of Transcendence, dealing **AoE Cryo DMG** and unleashing her power in different ways and gaining different **Blessings** depending on whether the skill is tapped or held.\n\n**Tap**\nGains the Blessing of **Love** and summons the **Palestar Crown**, an heirloom of the imperial court.\nThe **Palestar Crown** follows the active character and deals 2 instances of **AoE Cryo DMG** to nearby opponents every 2s.\n**Radiance: Stellar Glimmer**: The second instance of DMG dealt by each **Palestar Crown** attack becomes **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.\n\n**Hold**\nGains the Blessing of **Honor** and demonstrates the consummate skill at arms passed down by the imperial court.\nIn this mode, Anastasya's Normal Attacks are replaced by a sequence of up to 5 attacks with the **Blessed Spear: Dolgomernoye**, dealing **AoE Cryo DMG** that cannot be overridden by other Elemental Infusions. She cannot perform Charged Attacks in this mode, and gains increased interruption resistance along with the ability to move over water.\n**Radiance: Stellar Glimmer**: The final instance of DMG from each Normal Attack performed with the **Blessed Spear** becomes **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.\n[Details title=\"Blessed\"]When Anastasya uses her Elemental Skill **Polestar's Divine Judgment**, she unleashes her power in different ways and gains a different Blessing depending on whether the skill is tapped or held.\n·**Tap**: Gains the Blessing of **Love**;\n·**Hold**: Gains the Blessing of **Honor**.\n\nEach Blessing allows Anastasya to use a different Elemental Burst and wield the power of **Sealing** differently.\nAnastasya always holds the Blessing of **Love** when she does not hold the Blessing of **Honor**.[/Details]\n[Details title=\"Radiance: Stellar Glimmer\"]**Radiance: Stellar-Conduct** and **Radiance: Stellar Swirl** are both considered **Radiance: Stellar Glimmer** states.\nCharacters can only be affected by one Radiance state at any one time, and where more than one state can be triggered, **Radiance: Stellar-Conduct** shall apply first.[/Details]",
+        "img": "Anastasya/skill_1",
+        "talentTable": [
+          {
+            "name": "Tap Skill DMG",
+            "values": [
+              "118.2%",
+              "127.1%",
+              "135.9%",
+              "147.8%",
+              "156.6%",
+              "165.5%",
+              "177.3%",
+              "189.1%",
+              "200.9%",
+              "212.8%",
+              "224.6%",
+              "236.4%",
+              "251.2%"
+            ]
+          },
+          {
+            "name": "Hold Skill DMG",
+            "values": [
+              "157.6%",
+              "169.4%",
+              "181.2%",
+              "197.0%",
+              "208.8%",
+              "220.6%",
+              "236.4%",
+              "252.2%",
+              "267.9%",
+              "283.7%",
+              "299.4%",
+              "315.2%",
+              "334.9%"
+            ]
+          },
+          {
+            "name": "Palestar Crown Cryo DMG",
+            "values": [
+              "64.0%×2",
+              "68.8%×2",
+              "73.6%×2",
+              "80.0%×2",
+              "84.8%×2",
+              "89.6%×2",
+              "96.0%×2",
+              "102.4%×2",
+              "108.8%×2",
+              "115.2%×2",
+              "121.6%×2",
+              "128.0%×2",
+              "136.0%×2"
+            ]
+          },
+          {
+            "name": "Palestar Crown Stellar-Conduct/Stellar Swirl DMG",
+            "values": [
+              "33.6%/50.4%",
+              "36.1%/54.2%",
+              "38.6%/58.0%",
+              "42.0%/63.0%",
+              "44.5%/66.8%",
+              "47.0%/70.6%",
+              "50.4%/75.6%",
+              "53.8%/80.6%",
+              "57.1%/85.7%",
+              "60.5%/90.7%",
+              "63.8%/95.8%",
+              "67.2%/100.8%",
+              "71.4%/107.1%"
+            ]
+          },
+          {
+            "name": "1-Hit Cryo DMG",
+            "values": [
+              "62.7%",
+              "67.4%",
+              "72.1%",
+              "78.4%",
+              "83.1%",
+              "87.8%",
+              "94.0%",
+              "100.3%",
+              "106.6%",
+              "112.9%",
+              "119.1%",
+              "125.4%",
+              "133.2%"
+            ]
+          },
+          {
+            "name": "2-Hit Cryo DMG",
+            "values": [
+              "32.8%×2",
+              "35.3%×2",
+              "37.8%×2",
+              "41.1%×2",
+              "43.5%×2",
+              "46.0%×2",
+              "49.3%×2",
+              "52.6%×2",
+              "55.8%×2",
+              "59.1%×2",
+              "62.4%×2",
+              "65.7%×2",
+              "69.8%×2"
+            ]
+          },
+          {
+            "name": "3-Hit Cryo DMG",
+            "values": [
+              "79.7%",
+              "85.7%",
+              "91.7%",
+              "99.7%",
+              "105.7%",
+              "111.6%",
+              "119.6%",
+              "127.6%",
+              "135.6%",
+              "143.5%",
+              "151.5%",
+              "159.5%",
+              "169.5%"
+            ]
+          },
+          {
+            "name": "4-Hit Cryo DMG",
+            "values": [
+              "29.4%×3",
+              "31.6%×3",
+              "33.8%×3",
+              "36.8%×3",
+              "39.0%×3",
+              "41.2%×3",
+              "44.1%×3",
+              "47.1%×3",
+              "50.0%×3",
+              "53.0%×3",
+              "55.9%×3",
+              "58.8%×3",
+              "62.5%×3"
+            ]
+          },
+          {
+            "name": "5-Hit Cryo DMG",
+            "values": [
+              "35.4%×3",
+              "38.1%×3",
+              "40.7%×3",
+              "44.3%×3",
+              "46.9%×3",
+              "49.6%×3",
+              "53.1%×3",
+              "56.7%×3",
+              "60.2%×3",
+              "63.8%×3",
+              "67.3%×3",
+              "70.9%×3",
+              "75.3%×3"
+            ]
+          },
+          {
+            "name": "1-Hit Stellar-Conduct/Stellar Swirl DMG",
+            "values": [
+              "43.3%/65.0%",
+              "46.6%/69.9%",
+              "49.8%/74.8%",
+              "54.2%/81.3%",
+              "57.4%/86.1%",
+              "60.7%/91.0%",
+              "65.0%/97.5%",
+              "69.3%/104.0%",
+              "73.7%/110.5%",
+              "78.0%/117.0%",
+              "82.3%/123.5%",
+              "86.7%/130.0%",
+              "92.1%/138.1%"
+            ]
+          },
+          {
+            "name": "2-Hit Stellar-Conduct/Stellar Swirl DMG",
+            "values": [
+              "45.4%/68.1%",
+              "48.8%/73.2%",
+              "52.2%/78.3%",
+              "56.8%/85.1%",
+              "60.2%/90.3%",
+              "63.6%/95.4%",
+              "68.1%/102.2%",
+              "72.7%/109.0%",
+              "77.2%/115.8%",
+              "81.7%/122.6%",
+              "86.3%/129.4%",
+              "90.8%/136.2%",
+              "96.5%/144.7%"
+            ]
+          },
+          {
+            "name": "3-Hit Stellar-Conduct/Stellar Swirl DMG",
+            "values": [
+              "55.1%/82.7%",
+              "59.3%/88.9%",
+              "63.4%/95.1%",
+              "68.9%/103.4%",
+              "73.0%/109.6%",
+              "77.2%/115.8%",
+              "82.7%/124.0%",
+              "88.2%/132.3%",
+              "93.7%/140.6%",
+              "99.2%/148.8%",
+              "104.7%/157.1%",
+              "110.2%/165.4%",
+              "117.1%/175.7%"
+            ]
+          },
+          {
+            "name": "4-Hit Stellar-Conduct/Stellar Swirl DMG",
+            "values": [
+              "63.0%/94.5%",
+              "67.7%/101.6%",
+              "72.5%/108.7%",
+              "78.8%/118.1%",
+              "83.5%/125.2%",
+              "88.2%/132.3%",
+              "94.5%/141.8%",
+              "100.8%/151.2%",
+              "107.1%/160.7%",
+              "113.4%/170.1%",
+              "119.7%/179.6%",
+              "126.0%/189.0%",
+              "133.9%/200.8%"
+            ]
+          },
+          {
+            "name": "5-Hit Stellar-Conduct/Stellar Swirl DMG",
+            "values": [
+              "76.9%/115.3%",
+              "82.6%/124.0%",
+              "88.4%/132.6%",
+              "96.1%/144.1%",
+              "101.9%/152.8%",
+              "107.6%/161.4%",
+              "115.3%/173.0%",
+              "123.0%/184.5%",
+              "130.7%/196.0%",
+              "138.4%/207.6%",
+              "146.1%/219.1%",
+              "153.7%/230.6%",
+              "163.4%/245.0%"
+            ]
+          },
+          {
+            "name": "Palestar Crown Duration",
+            "value": "20.0s"
+          },
+          {
+            "name": "Blessing of Honor Duration",
+            "value": "15.0s"
+          },
+          {
+            "name": "CD",
+            "value": "15.0s"
+          }
+        ]
+      }
+    ],
+    "ult": {
+      "name": "To the New World",
+      "desc": "Anastasya's current **Blessing** determines which Elemental Burst she can use and how she wields the power of **Sealing**.\n\n**To the New World**\nCan be used while Anastasya holds the Blessing of **Love**. Deals **AoE Cryo DMG** and pauses the Palestar Crown's duration timer.\nDuring this time, all nearby party members deal increased Stellar Glimmer reaction DMG, and the Palestar Crown deals 1 additional instance of **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG with each attack. Anastasya also **Seals** herself when she switches off-field during this time. When her **Sealed** state ends, she can use the special Unsealing Elemental Skill **Palestar Edict: Triumph**.\n\n**The Evernight Yields to Dawn**\nCan be used while Anastasya holds the Blessing of **Honor**. Unleashes the power of the **Blessed Spear**, dealing **AoE Cryo DMG** considered Stellar-Conduct reaction DMG, and pauses the Blessing's duration timer.\nAnastasya also **Seals** up to 3 other party members. When the **Sealed** state ends, Anastasya can use the special Unsealing Elemental Skill **Palestar Edict: Doom**.\n\n**Radiance: Stellar Glimmer**: All Stellar-Conduct reaction DMG described above is instead dealt as **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.\n[Details title=\"Blessed\"]When Anastasya uses her Elemental Skill **Polestar's Divine Judgment**, she unleashes her power in different ways and gains a different Blessing depending on whether the skill is tapped or held.\n·**Tap**: Gains the Blessing of **Love**;\n·**Hold**: Gains the Blessing of **Honor**.\n\nEach Blessing allows Anastasya to use a different Elemental Burst and wield the power of **Sealing** differently.\nAnastasya always holds the Blessing of **Love** when she does not hold the Blessing of **Honor**.[/Details]\n[Details title=\"Seal\"]A special state applied to characters when Anastasya uses her Elemental Burst. Characters in the Sealed state cannot be actively switched in.\nThe initial Sealing duration matches the duration of the corresponding Elemental Burst. Its remaining duration can be reduced through specific means.\n\nAnastasya's **Blessing** determines which Elemental Burst she uses and how she wields the power of Sealing:\n·**Love**: Anastasya Seals herself when she switches off-field. Stellar Glimmer reaction DMG dealt by any nearby party member can reduce the remaining duration of her Sealed state. For a limited time after her Sealed state ends, actively switching Anastasya in triggers the special Unsealing Elemental Skill **Palestar Edict: Triumph**;\n·**Honor**: Anastasya Seals up to 3 other party members. Anastasya can reduce the remaining duration of Sealing by using Normal Attacks. For a limited time after a character's Sealed state ends, selecting that character for the first time triggers the special Unsealing Elemental Skill **Palestar Edict: Doom** instead of switching them in.[/Details]\n[Details title=\"Palestar Edict: Triumph\"]A special Elemental Skill triggered by switching Anastasya in after her own Sealed state ends. Deals **AoE Cryo DMG** to nearby opponents. This DMG is considered Stellar-Conduct reaction DMG.\n**Radiance: Stellar Glimmer**: The aforementioned DMG is instead dealt as **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.[/Details]\n[Details title=\"Palestar Edict: Doom\"]For a limited time after another party member's Sealed state ends, selecting that character for the first time triggers this special Elemental Skill instead of switching them in.\n**Palestar Edict: Doom** has 3 stages, performed in sequence by selecting the corresponding characters for the first time or pressing the Elemental Skill.\n·Stage 1: Performs a series of slashes with the **Blessed Spear: Dolgomernoye**, dealing multiple instances of **AoE Cryo DMG** that cannot be overridden by other Elemental Infusions and are considered Elemental Skill DMG, followed by a final instance of **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG;\n·Stage 2: Performs a slash, dealing **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG;\n·Stage 3: Fires the **Blessed Spear** as an arrow, dealing greater **AoE Cryo DMG** considered Stellar-Conduct reaction DMG and ending the temporary freeze on Blessed's duration.\n\n**Radiance: Stellar Glimmer**: The Stellar-Conduct reaction DMG described above is instead dealt as **AoE Cryo DMG** considered DMG from the corresponding Stellar Glimmer reaction.[/Details]",
+      "img": "Anastasya/ult",
+      "talentTable": [
+        {
+          "name": "To the New World Skill DMG",
+          "values": [
+            "200.4%",
+            "215.4%",
+            "230.5%",
+            "250.5%",
+            "265.5%",
+            "280.6%",
+            "300.6%",
+            "320.6%",
+            "340.7%",
+            "360.7%",
+            "380.8%",
+            "400.8%",
+            "425.9%"
+          ]
+        },
+        {
+          "name": "To the New World Stellar Glimmer Reaction DMG Increase",
+          "values": [
+            "16.5%",
+            "18.0%",
+            "19.5%",
+            "21.0%",
+            "22.5%",
+            "24.0%",
+            "25.5%",
+            "27.0%",
+            "28.5%",
+            "30.0%",
+            "31.8%",
+            "33.6%",
+            "35.4%"
+          ]
+        },
+        {
+          "name": "Palestar Crown Additional Stellar-Conduct/Stellar Swirl DMG",
+          "values": [
+            "11.2%/16.8%",
+            "12.0%/18.1%",
+            "12.9%/19.3%",
+            "14.0%/21.0%",
+            "14.8%/22.3%",
+            "15.7%/23.5%",
+            "16.8%/25.2%",
+            "17.9%/26.9%",
+            "19.0%/28.6%",
+            "20.2%/30.2%",
+            "21.3%/31.9%",
+            "22.4%/33.6%",
+            "23.8%/35.7%"
+          ]
+        },
+        {
+          "name": "Triumph Stellar-Conduct/Stellar Swirl DMG",
+          "values": [
+            "222.7%/334.0%",
+            "239.4%/359.1%",
+            "256.1%/384.1%",
+            "278.3%/417.5%",
+            "295.0%/442.6%",
+            "311.7%/467.6%",
+            "334.0%/501.0%",
+            "356.3%/534.4%",
+            "378.5%/567.8%",
+            "400.8%/601.2%",
+            "423.1%/634.6%",
+            "445.3%/668.0%",
+            "473.2%/709.8%"
+          ]
+        },
+        {
+          "name": "The Evernight Yields to Dawn Stellar-Conduct/Stellar Swirl DMG",
+          "values": [
+            "311.7%/467.6%",
+            "335.1%/502.7%",
+            "358.5%/537.7%",
+            "389.7%/584.5%",
+            "413.0%/619.6%",
+            "436.4%/654.6%",
+            "467.6%/701.4%",
+            "498.8%/748.2%",
+            "529.9%/794.9%",
+            "561.1%/841.7%",
+            "592.3%/888.4%",
+            "623.5%/935.2%",
+            "662.4%/993.7%"
+          ]
+        },
+        {
+          "name": "Doom 1-Hit Cryo DMG",
+          "values": [
+            "26.7%×5",
+            "28.7%×5",
+            "30.7%×5",
+            "33.4%×5",
+            "35.4%×5",
+            "37.4%×5",
+            "40.1%×5",
+            "42.8%×5",
+            "45.4%×5",
+            "48.1%×5",
+            "50.8%×5",
+            "53.4%×5",
+            "56.8%×5"
+          ]
+        },
+        {
+          "name": "Doom 1-Hit Stellar-Conduct/Stellar Swirl DMG",
+          "values": [
+            "66.8%/100.2%",
+            "71.8%/107.7%",
+            "76.8%/115.2%",
+            "83.5%/125.3%",
+            "88.5%/132.8%",
+            "93.5%/140.3%",
+            "100.2%/150.3%",
+            "106.9%/160.3%",
+            "113.6%/170.3%",
+            "120.2%/180.4%",
+            "126.9%/190.4%",
+            "133.6%/200.4%",
+            "142.0%/212.9%"
+          ]
+        },
+        {
+          "name": "Doom 2-Hit Stellar-Conduct/Stellar Swirl DMG",
+          "values": [
+            "111.3%/167.0%",
+            "119.7%/179.5%",
+            "128.0%/192.1%",
+            "139.2%/208.8%",
+            "147.5%/221.3%",
+            "155.9%/233.8%",
+            "167.0%/250.5%",
+            "178.1%/267.2%",
+            "189.3%/283.9%",
+            "200.4%/300.6%",
+            "211.5%/317.3%",
+            "222.7%/334.0%",
+            "236.6%/354.9%"
+          ]
+        },
+        {
+          "name": "Doom 3-Hit Stellar-Conduct/Stellar Swirl DMG",
+          "values": [
+            "155.9%/233.8%",
+            "167.6%/251.3%",
+            "179.2%/268.9%",
+            "194.8%/292.3%",
+            "206.5%/309.8%",
+            "218.2%/327.3%",
+            "233.8%/350.7%",
+            "249.4%/374.1%",
+            "265.0%/397.5%",
+            "280.6%/420.8%",
+            "296.1%/444.2%",
+            "311.7%/467.6%",
+            "331.2%/496.8%"
+          ]
+        },
+        {
+          "name": "To the New World Duration",
+          "value": "20.0s"
+        },
+        {
+          "name": "The Evernight Yields to Dawn Duration",
+          "value": "14.0s"
+        },
+        {
+          "name": "CD",
+          "value": "18.0s"
+        },
+        {
+          "name": "Energy Cost",
+          "value": "50"
+        }
+      ],
+      "type": "Cryo"
+    },
+    "passive": [
+      {
+        "name": "The Radiant Reign of Night",
+        "desc": "All party members gain **Accolades** for 20s after Anastasya uses her Elemental Skill **Polestar's Divine Judgment**, increasing their CRIT DMG by 12%.\nWhen a party member is **Sealed**, their **Accolades** are temporarily divided equally among party members who are not **Sealed** until 8s after that character's Sealed state ends.\n[Details title=\"Seal\"]A special state applied to characters when Anastasya uses her Elemental Burst. Characters in the Sealed state cannot be actively switched in.\nThe initial Sealing duration matches the duration of the corresponding Elemental Burst. Its remaining duration can be reduced through specific means.\n\nAnastasya's **Blessing** determines which Elemental Burst she uses and how she wields the power of Sealing:\n·**Love**: Anastasya Seals herself when she switches off-field. Stellar Glimmer reaction DMG dealt by any nearby party member can reduce the remaining duration of her Sealed state. For a limited time after her Sealed state ends, actively switching Anastasya in triggers the special Unsealing Elemental Skill **Palestar Edict: Triumph**;\n·**Honor**: Anastasya Seals up to 3 other party members. Anastasya can reduce the remaining duration of Sealing by using Normal Attacks. For a limited time after a character's Sealed state ends, selecting that character for the first time triggers the special Unsealing Elemental Skill **Palestar Edict: Doom** instead of switching them in.[/Details]",
+        "img": "Anastasya/passive_0",
+        "minAscension": 1
+      },
+      {
+        "name": "Lament for the Lost",
+        "desc": "While Anastasya is in the party, Stellar Glimmer reactions triggered by any party member gain the following effects:\n·**Stellar-Conduct**: The Polestar Field will be further enhanced each time it grants a buff, and creating a Starlight Prism will cause the Field to generate a buff instantly;\n·**Stellar Swirl**: Newly created Stellar Vortices and Wandering Vortices are also immediately raised to Level 2. This level increase can trigger once every 1s. Stellar Swirl's base reaction multiplier is increased by 10%.",
+        "img": "Anastasya/passive_1",
+        "minAscension": 4
+      },
+      {
+        "name": "Stellar Jubilee: Immaculate Return",
+        "desc": "Anastasya will be in the **Radiance: Stellar-Conduct** state while within a **Polestar Field**, and in the **Radiance: Stellar Swirl** state for 8s after a party member triggers a Stellar Swirl reaction nearby.\nParty members trigger Stellar-Conduct/Stellar Swirl reactions instead of Superconduct/Cryo Swirl reactions, respectively. Anastasya also increases party members' Stellar-Conduct and Stellar Swirl base DMG by 0.7% for every 100 ATK she has, up to a maximum increase of 14%.\n[Details title=\"Polestar Field\"]When Stellar-Conduct is triggered, the surrounding area will transform into a **Polestar Field** for a short period of time, and when inside a Polestar Field, certain characters will enter the **Radiance: Stellar-Conduct** state, which grants various skill buffs.[/Details]",
+        "img": "Anastasya/passive_2",
+        "minAscension": 0
+      },
+      {
+        "name": "The Falling Snow's Favor",
+        "desc": "Party members gradually restore HP while out of combat in Snezhnaya (excluding Nod-Krai). This does not take effect in Domains, Trounce Domains, or the Spiral Abyss.\nAdditionally, while Anastasya is in the party, the Eye of Graeae does not lose energy, and its energy is immediately replenished to 30% if it is below 30%.",
+        "img": "Anastasya/passive_3",
+        "minAscension": 0
+      }
+    ],
+    "constellations": [
+      {
+        "name": "To Years Past, To Hearts Still Alight",
+        "desc": "The Ascension Passive **The Radiant Reign of Night** is enhanced: **Accolades** also increase the ATK of **Cryo** characters by 15% and the Elemental Mastery of characters of other Elemental Types by 60.\nAdditionally, when a character is **Sealed**, the equal division of **Accolades** will not cause the sharing characters' **Accolades** to be dispelled. When Anastasya is **Sealed**, the **Accolades** split equally between each of the other characters will provide 300% of their original bonuses.\n[Details title=\"The Radiant Reign of Night\"]All party members gain **Accolades** for 20s after Anastasya uses her Elemental Skill **Polestar's Divine Judgment**, increasing their CRIT DMG by 12%.\nWhen a party member is **Sealed**, their **Accolades** are temporarily divided equally among party members who are not **Sealed** until 8s after that character's Sealed state ends.[/Details]\n[Details title=\"Seal\"]A special state applied to characters when Anastasya uses her Elemental Burst. Characters in the Sealed state cannot be actively switched in.\nThe initial Sealing duration matches the duration of the corresponding Elemental Burst. Its remaining duration can be reduced through specific means.\n\nAnastasya's **Blessing** determines which Elemental Burst she uses and how she wields the power of Sealing:\n·**Love**: Anastasya Seals herself when she switches off-field. Stellar Glimmer reaction DMG dealt by any nearby party member can reduce the remaining duration of her Sealed state. For a limited time after her Sealed state ends, actively switching Anastasya in triggers the special Unsealing Elemental Skill **Palestar Edict: Triumph**;\n·**Honor**: Anastasya Seals up to 3 other party members. Anastasya can reduce the remaining duration of Sealing by using Normal Attacks. For a limited time after a character's Sealed state ends, selecting that character for the first time triggers the special Unsealing Elemental Skill **Palestar Edict: Doom** instead of switching them in.[/Details]",
+        "img": "Anastasya/const_0"
+      },
+      {
+        "name": "To Winter, All Who Taste Its Bite",
+        "desc": "After Anastasya uses her Elemental Skill, **Polestar's Divine Judgment**, the following effects apply based on her current Blessing:\n·**Love**: The CRIT DMG of Stellar Glimmer Reaction DMG dealt by all nearby party members is increased by 50% for 30s;\n·**Honor**: DMG dealt by Anastasya's Normal Attacks, Elemental Burst **The Evernight Yields to Dawn**, and special Unsealing Elemental Skill **Palestar Edict: Doom** is increased to 130% of the original for 15s.\n\nAdditionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is **Elevated** by 5%.\n[Details title=\"Palestar Edict: Doom\"]For a limited time after another party member's Sealed state ends, selecting that character for the first time triggers this special Elemental Skill instead of switching them in.\n**Palestar Edict: Doom** has 3 stages, performed in sequence by selecting the corresponding characters for the first time or pressing the Elemental Skill.\n·Stage 1: Performs a series of slashes with the **Blessed Spear: Dolgomernoye**, dealing multiple instances of **AoE Cryo DMG** that cannot be overridden by other Elemental Infusions and are considered Elemental Skill DMG, followed by a final instance of **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG;\n·Stage 2: Performs a slash, dealing **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG;\n·Stage 3: Fires the **Blessed Spear** as an arrow, dealing greater **AoE Cryo DMG** considered Stellar-Conduct reaction DMG and ending the temporary freeze on Blessed's duration.\n\n**Radiance: Stellar Glimmer**: The Stellar-Conduct reaction DMG described above is instead dealt as **AoE Cryo DMG** considered DMG from the corresponding Stellar Glimmer reaction.[/Details]\n[Details title=\"Elevation\"]Special DMG Boost effect. It is calculated independently of other DMG Boost effects.[/Details]",
+        "img": "Anastasya/const_1"
+      },
+      {
+        "name": "To White Nights, Set Our Grief Afire",
+        "desc": "Increases the Level of the Elemental Burst **To the New World** by 3.\nMaximum upgrade level is 15.\n[Details title=\"To the New World\"]Anastasya's current **Blessing** determines which Elemental Burst she can use and how she wields the power of **Sealing**.\n\n**To the New World**\nCan be used while Anastasya holds the Blessing of **Love**. Deals **AoE Cryo DMG** and pauses the Palestar Crown's duration timer.\nDuring this time, all nearby party members deal increased Stellar Glimmer reaction DMG, and the Palestar Crown deals 1 additional instance of **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG with each attack. Anastasya also **Seals** herself when she switches off-field during this time. When her **Sealed** state ends, she can use the special Unsealing Elemental Skill **Palestar Edict: Triumph**.\n\n**The Evernight Yields to Dawn**\nCan be used while Anastasya holds the Blessing of **Honor**. Unleashes the power of the **Blessed Spear**, dealing **AoE Cryo DMG** considered Stellar-Conduct reaction DMG, and pauses the Blessing's duration timer.\nAnastasya also **Seals** up to 3 other party members. When the **Sealed** state ends, Anastasya can use the special Unsealing Elemental Skill **Palestar Edict: Doom**.\n\n**Radiance: Stellar Glimmer**: All Stellar-Conduct reaction DMG described above is instead dealt as **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.[/Details]",
+        "img": "Anastasya/const_2"
+      },
+      {
+        "name": "To Tyrants, Sing The Rebel's Choir",
+        "desc": "Enhances **Accolades{LINK#T1491}{/LINK}**, increasing CRIT DMG, ATK, and Elemental Mastery bonuses to 130% of their original values.\n[Details title=\"The Radiant Reign of Night\"]All party members gain **Accolades** for 20s after Anastasya uses her Elemental Skill **Polestar's Divine Judgment**, increasing their CRIT DMG by 12%.\nWhen a party member is **Sealed**, their **Accolades** are temporarily divided equally among party members who are not **Sealed** until 8s after that character's Sealed state ends.[/Details]",
+        "img": "Anastasya/const_3"
+      },
+      {
+        "name": "March On, Till Rot's Last Ember Dies",
+        "desc": "Increases the Level of **Polestar's Divine Judgment** by 3.\nMaximum upgrade level is 15.\n[Details title=\"Polestar's Divine Judgment\"]Reveals the true nature of Transcendence, dealing **AoE Cryo DMG** and unleashing her power in different ways and gaining different **Blessings** depending on whether the skill is tapped or held.\n\n**Tap**\nGains the Blessing of **Love** and summons the **Palestar Crown**, an heirloom of the imperial court.\nThe **Palestar Crown** follows the active character and deals 2 instances of **AoE Cryo DMG** to nearby opponents every 2s.\n**Radiance: Stellar Glimmer**: The second instance of DMG dealt by each **Palestar Crown** attack becomes **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.\n\n**Hold**\nGains the Blessing of **Honor** and demonstrates the consummate skill at arms passed down by the imperial court.\nIn this mode, Anastasya's Normal Attacks are replaced by a sequence of up to 5 attacks with the **Blessed Spear: Dolgomernoye**, dealing **AoE Cryo DMG** that cannot be overridden by other Elemental Infusions. She cannot perform Charged Attacks in this mode, and gains increased interruption resistance along with the ability to move over water.\n**Radiance: Stellar Glimmer**: The final instance of DMG from each Normal Attack performed with the **Blessed Spear** becomes **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.[/Details]",
+        "img": "Anastasya/const_4"
+      },
+      {
+        "name": "Look Up, a Dawn Unstained Shall Rise",
+        "desc": "After Anastasya uses her Elemental Skill, **Polestar's Divine Judgment**, the following effects apply based on her current Blessing:\n·**Love**: The next time another character is switched onto the field, an effect equivalent to **Palestar Edict: Triumph** will be triggered, dealing 200% of its original DMG. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is **Elevated** by 10%;\n·**Honor**: The next time the Elemental Skill is tapped, an effect equivalent to the third attack of **Palestar Edict: Doom** will be triggered, dealing 250% of its original DMG. If the other party members are not **Sealed**, Anastasya is considered to possess the **Accolades** of all party members for this attack. The above effects are removed when other party members' **Sealed** status ends. Additionally, Stellar Glimmer Reaction DMG dealt by Anastasya is **Elevated** by 20%.\n\nThe above effects last for 30s and can be triggered once every 15s.\n[Details title=\"Palestar Edict: Triumph\"]A special Elemental Skill triggered by switching Anastasya in after her own Sealed state ends. Deals **AoE Cryo DMG** to nearby opponents. This DMG is considered Stellar-Conduct reaction DMG.\n**Radiance: Stellar Glimmer**: The aforementioned DMG is instead dealt as **AoE Cryo DMG** that is considered DMG from the corresponding Stellar Glimmer reaction.[/Details]\n[Details title=\"Palestar Edict: Doom\"]For a limited time after another party member's Sealed state ends, selecting that character for the first time triggers this special Elemental Skill instead of switching them in.\n**Palestar Edict: Doom** has 3 stages, performed in sequence by selecting the corresponding characters for the first time or pressing the Elemental Skill.\n·Stage 1: Performs a series of slashes with the **Blessed Spear: Dolgomernoye**, dealing multiple instances of **AoE Cryo DMG** that cannot be overridden by other Elemental Infusions and are considered Elemental Skill DMG, followed by a final instance of **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG;\n·Stage 2: Performs a slash, dealing **AoE Cryo DMG** that is considered Stellar-Conduct reaction DMG;\n·Stage 3: Fires the **Blessed Spear** as an arrow, dealing greater **AoE Cryo DMG** considered Stellar-Conduct reaction DMG and ending the temporary freeze on Blessed's duration.\n\n**Radiance: Stellar Glimmer**: The Stellar-Conduct reaction DMG described above is instead dealt as **AoE Cryo DMG** considered DMG from the corresponding Stellar Glimmer reaction.[/Details]\n[Details title=\"Seal\"]A special state applied to characters when Anastasya uses her Elemental Burst. Characters in the Sealed state cannot be actively switched in.\nThe initial Sealing duration matches the duration of the corresponding Elemental Burst. Its remaining duration can be reduced through specific means.\n\nAnastasya's **Blessing** determines which Elemental Burst she uses and how she wields the power of Sealing:\n·**Love**: Anastasya Seals herself when she switches off-field. Stellar Glimmer reaction DMG dealt by any nearby party member can reduce the remaining duration of her Sealed state. For a limited time after her Sealed state ends, actively switching Anastasya in triggers the special Unsealing Elemental Skill **Palestar Edict: Triumph**;\n·**Honor**: Anastasya Seals up to 3 other party members. Anastasya can reduce the remaining duration of Sealing by using Normal Attacks. For a limited time after a character's Sealed state ends, selecting that character for the first time triggers the special Unsealing Elemental Skill **Palestar Edict: Doom** instead of switching them in.[/Details]\n[Details title=\"The Radiant Reign of Night\"]All party members gain **Accolades** for 20s after Anastasya uses her Elemental Skill **Polestar's Divine Judgment**, increasing their CRIT DMG by 12%.\nWhen a party member is **Sealed**, their **Accolades** are temporarily divided equally among party members who are not **Sealed** until 8s after that character's Sealed state ends.[/Details]\n[Details title=\"Elevation\"]Special DMG Boost effect. It is calculated independently of other DMG Boost effects.[/Details]",
+        "img": "Anastasya/const_5"
+      }
+    ]
+  },
+  "ascensions": [
+    {
+      "level": 0,
+      "maxLevel": 20,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 0
+        },
+        {
+          "stat": "Base DEF",
+          "value": 0
+        },
+        {
+          "stat": "Base ATK",
+          "value": 0
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "maxLevel": 40,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 850.0811
+        },
+        {
+          "stat": "Base DEF",
+          "value": 51.9669
+        },
+        {
+          "stat": "Base ATK",
+          "value": 23.786062
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "maxLevel": 50,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 1454.0862
+        },
+        {
+          "stat": "Base DEF",
+          "value": 88.89075
+        },
+        {
+          "stat": "Base ATK",
+          "value": 40.686684
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0.096
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "maxLevel": 60,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 2259.4263
+        },
+        {
+          "stat": "Base DEF",
+          "value": 138.12254
+        },
+        {
+          "stat": "Base ATK",
+          "value": 63.220848
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0.192
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "maxLevel": 70,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 2863.4312
+        },
+        {
+          "stat": "Base DEF",
+          "value": 175.0464
+        },
+        {
+          "stat": "Base ATK",
+          "value": 80.121475
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0.192
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "maxLevel": 80,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 3467.4363
+        },
+        {
+          "stat": "Base DEF",
+          "value": 211.97025
+        },
+        {
+          "stat": "Base ATK",
+          "value": 97.022095
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0.288
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "maxLevel": 100,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 4071.4412
+        },
+        {
+          "stat": "Base DEF",
+          "value": 248.8941
+        },
+        {
+          "stat": "Base ATK",
+          "value": 113.922714
+        },
+        {
+          "stat": "CRIT DMG",
+          "value": 0.384
+        }
+      ]
+    }
+  ]
+}

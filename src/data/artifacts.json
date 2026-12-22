@@ -801,5 +801,31 @@
         "desc": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
       }
     ]
+  },
+  "Epochal Advent": {
+    "name": "Epochal Advent",
+    "bonuses": [
+      {
+        "count": 2,
+        "desc": "ATK +18%."
+      },
+      {
+        "count": 4,
+        "desc": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished."
+      }
+    ]
+  },
+  "Empyrean Sojourn": {
+    "name": "Empyrean Sojourn",
+    "bonuses": [
+      {
+        "count": 2,
+        "desc": "Energy Recharge +20%."
+      },
+      {
+        "count": 4,
+        "desc": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%.\nThis may gain completely new blessings once the Xiao Lanterns rise high in the sky once more..."
+      }
+    ]
   }
 }

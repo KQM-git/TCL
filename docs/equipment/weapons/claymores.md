@@ -60,6 +60,10 @@ import MillennialMovementSeries from './\_common/millennial_movement.md';
 
 </Weapon>
 
+### Torrents of Spring
+
+<Weapon weapon="Torrents of Spring" weapons={claymores} />
+
 ### Verdict
 
 <Weapon weapon="Verdict" weapons={claymores} />
@@ -94,6 +98,10 @@ import BlackcliffSeries from './\_common/blackcliff_series.md';
 <BlackcliffSeries/>
 
 </Weapon>
+
+### Blazing Lionfang
+
+<Weapon weapon="Blazing Lionfang" weapons={claymores} />
 
 ### Earth Shaker
 

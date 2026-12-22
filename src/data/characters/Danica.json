@@ -1,0 +1,696 @@
+{
+  "name": "Danica",
+  "star": 5,
+  "weaponType": "Claymore",
+  "baseStats": {
+    "hpBase": 1015.2858,
+    "attackBase": 26.2542,
+    "defenseBase": 60.4283,
+    "criticalBase": 0.05,
+    "criticalDmgBase": 0.5
+  },
+  "curves": [
+    {
+      "name": "Base HP",
+      "curve": "Regular HP/DEF 5*"
+    },
+    {
+      "name": "Base ATK",
+      "curve": "Regular ATK 5*"
+    },
+    {
+      "name": "Base DEF",
+      "curve": "Regular HP/DEF 5*"
+    }
+  ],
+  "skill": {
+    "talents": [
+      {
+        "name": "Canon of Cleanliness",
+        "desc": "**Normal Attack**\nPerforms up to 4 consecutive strikes.\n\n**Charged Attack**\nDrains Stamina over time to perform continuous slashes.\nAt the end of the sequence, performs a more powerful slash.\n\n**Plunging Attack**\nPlunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+        "img": "Common/Claymore",
+        "talentTable": [
+          {
+            "name": "1-Hit DMG",
+            "values": [
+              "63.5%",
+              "68.7%",
+              "73.8%",
+              "81.2%",
+              "86.4%",
+              "92.3%",
+              "100.4%",
+              "108.5%",
+              "116.7%",
+              "125.5%",
+              "134.4%"
+            ]
+          },
+          {
+            "name": "2-Hit DMG",
+            "values": [
+              "58.1%",
+              "62.8%",
+              "67.5%",
+              "74.3%",
+              "79.0%",
+              "84.4%",
+              "91.9%",
+              "99.3%",
+              "106.7%",
+              "114.8%",
+              "122.9%"
+            ]
+          },
+          {
+            "name": "3-Hit DMG",
+            "values": [
+              "37.9%×2",
+              "41.0%×2",
+              "44.0%×2",
+              "48.5%×2",
+              "51.5%×2",
+              "55.1%×2",
+              "59.9%×2",
+              "64.8%×2",
+              "69.6%×2",
+              "74.9%×2",
+              "80.2%×2"
+            ]
+          },
+          {
+            "name": "4-Hit DMG",
+            "values": [
+              "92.8%",
+              "100.4%",
+              "107.9%",
+              "118.7%",
+              "126.3%",
+              "134.9%",
+              "146.8%",
+              "158.7%",
+              "170.5%",
+              "183.5%",
+              "196.5%"
+            ]
+          },
+          {
+            "name": "Charged Attack Cyclic DMG",
+            "values": [
+              "62.5%",
+              "67.6%",
+              "72.7%",
+              "80.0%",
+              "85.1%",
+              "90.9%",
+              "98.9%",
+              "106.9%",
+              "114.9%",
+              "123.6%",
+              "132.3%"
+            ]
+          },
+          {
+            "name": "Charged Attack Final DMG",
+            "values": [
+              "113%",
+              "122%",
+              "132%",
+              "145%",
+              "154%",
+              "164%",
+              "179%",
+              "193%",
+              "208%",
+              "224%",
+              "239%"
+            ]
+          },
+          {
+            "name": "Charged Attack Stamina Cost",
+            "value": "40.0/s"
+          },
+          {
+            "name": "Max Duration",
+            "value": "5.0s"
+          },
+          {
+            "name": "Plunge DMG",
+            "values": [
+              "74.6%",
+              "80.7%",
+              "86.7%",
+              "95.4%",
+              "101.5%",
+              "108.4%",
+              "118.0%",
+              "127.5%",
+              "137.0%",
+              "147.4%",
+              "157.8%"
+            ]
+          },
+          {
+            "name": "Low/High Plunge DMG",
+            "values": [
+              "149%/186%",
+              "161%/201%",
+              "173%/217%",
+              "191%/238%",
+              "203%/253%",
+              "217%/271%",
+              "236%/295%",
+              "255%/318%",
+              "274%/342%",
+              "295%/368%",
+              "316%/394%"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scouring Anchor",
+        "desc": "Swings her chain and anchor to deal **AoE Electro DMG** to nearby opponents and summon a **Storm Anchor**, an indispensable tool for any maid.\nThe **Storm Anchor** follows your own active character and assists in combat in different ways depending on whether or not Danica is on the field. If Danica is:\n·**Off field**: The **Storm Anchor** performs a coordinated attack that deals **AoE Electro DMG** when your active character's **Electro** or **Cryo** attacks hit an opponent. This effect can be triggered once every 1.5s;\n·**On field**: Danica uses the **Storm Anchor** for her Normal Attacks, dealing **Electro DMG** that cannot be overridden by any other elemental infusion. She cannot perform Charged or Plunging Attacks.\n\nAdditionally, Danica can accumulate the special resource **Will to Cleanse** while the **Storm Anchor** is present. She gains this resource when another active character in your party hits an opponent with an **Electro** or **Cryo** attack, or when her own Normal Attacks using the **Storm Anchor** hit an opponent.\nOnce **Will to Cleanse** reaches its maximum, Danica can consume all her **Will to Cleanse** to use a special Elemental Skill based on whether or not she is on the field. If Danica is:\n·**Off field**: Switching to Danica unleashes the special Elemental Skill **Will to Protect**, creating a Royal Aegis and causing her to enter **Maid: Royal Guard** form;\n·**On field**: Danica can use the special Elemental Skill **Will to Purge** and enter **Maid: Cleaner** form.\n\nUsing Danica's Elemental Skill again while her **Storm Anchor** is active will not refresh the existing **Storm Anchor**'s duration.\n[Details title=\"Will to Cleanse\"]While the **Storm Anchor** is present, Danica accumulates **Will to Cleanse** in the following ways:\n· While off the field, Danica gains 50 Will to Cleanse when the active party member's **Electro** or **Cryo** attacks hit an opponent. This effect can be triggered once every 0.1s;\n· While on the field, Danica gains 25 Will to Cleanse when her Normal Attacks using the **Storm Anchor** hit an opponent. Each attack in her Normal Attack sequence can grant Will to Cleanse this way only once.\n\nAdditionally, in **Maid: Royal Guard** form, Danica can only gain Will to Cleanse when **Electro** or **Cryo** attacks from active characters (Danica excluded) hit an opponent; in **Maid: Cleaner** form, she can only gain Will to Cleanse by hitting opponents with Normal Attacks using the **Storm Anchor**.\n\nDanica can consume all her Will to Cleanse once it reaches the maximum of 100 to use a special Elemental Skill and enter the corresponding **Attendant Form**. The Skill and form depend on whether or not she is on the field.[/Details]\n[Details title=\"Will to Protect\"]A special Elemental Skill used when Danica is switched in from off-field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG, resets the duration of the **Storm Anchor**, and creates a Royal Aegis. The shield's DMG Absorption scales with Danica's ATK and has 250% effectiveness against **Electro DMG**. It lasts until Danica leaves **Maid: Royal Guard** form.[/Details]\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]\n[Details title=\"Will to Purge\"]A special Elemental Skill Danica can use while on the field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG.[/Details]",
+        "img": "Danica/skill_1",
+        "talentTable": [
+          {
+            "name": "Skill DMG",
+            "values": [
+              "42.8%",
+              "46.0%",
+              "49.2%",
+              "53.4%",
+              "56.6%",
+              "59.9%",
+              "64.1%",
+              "68.4%",
+              "72.7%",
+              "77.0%",
+              "81.2%",
+              "85.5%",
+              "90.8%"
+            ]
+          },
+          {
+            "name": "Will to Protect Stellar-Conduct DMG",
+            "values": [
+              "67.8%",
+              "72.9%",
+              "78.0%",
+              "84.8%",
+              "89.9%",
+              "95.0%",
+              "101.8%",
+              "108.5%",
+              "115.3%",
+              "122.1%",
+              "128.9%",
+              "135.7%",
+              "144.2%"
+            ]
+          },
+          {
+            "name": "Will to Purge Stellar-Conduct DMG",
+            "values": [
+              "79.8%",
+              "85.8%",
+              "91.8%",
+              "99.8%",
+              "105.7%",
+              "111.7%",
+              "119.7%",
+              "127.7%",
+              "135.7%",
+              "143.7%",
+              "151.6%",
+              "159.6%",
+              "169.6%"
+            ]
+          },
+          {
+            "name": "Storm Anchor Coordinated Attack DMG",
+            "values": [
+              "38.1%",
+              "40.9%",
+              "43.8%",
+              "47.6%",
+              "50.5%",
+              "53.3%",
+              "57.1%",
+              "60.9%",
+              "64.7%",
+              "68.5%",
+              "72.4%",
+              "76.2%",
+              "80.9%"
+            ]
+          },
+          {
+            "name": "Shield DMG Absorption",
+            "values": [
+              "233.5% ATK+1463.7",
+              "251.0% ATK+1610.1",
+              "268.5% ATK+1768.7",
+              "291.8% ATK+1939.5",
+              "309.4% ATK+2122.5",
+              "326.9% ATK+2317.7",
+              "350.2% ATK+2525.1",
+              "373.6% ATK+2744.6",
+              "396.9% ATK+2976.4",
+              "420.2% ATK+3220.4",
+              "443.6% ATK+3476.6",
+              "466.9% ATK+3745.0",
+              "496.1% ATK+4025.6"
+            ]
+          },
+          {
+            "name": "Storm Anchor Normal Attack 1-Hit Electro DMG",
+            "values": [
+              "73.7%",
+              "79.2%",
+              "84.7%",
+              "92.1%",
+              "97.6%",
+              "103.1%",
+              "110.5%",
+              "117.9%",
+              "125.2%",
+              "132.6%",
+              "140.0%",
+              "147.3%",
+              "156.6%"
+            ]
+          },
+          {
+            "name": "Storm Anchor Normal Attack 2-Hit Electro DMG",
+            "values": [
+              "67.4%",
+              "72.4%",
+              "77.5%",
+              "84.2%",
+              "89.3%",
+              "94.4%",
+              "101.1%",
+              "107.8%",
+              "114.6%",
+              "121.3%",
+              "128.0%",
+              "134.8%",
+              "143.2%"
+            ]
+          },
+          {
+            "name": "Storm Anchor Normal Attack 3-Hit Electro DMG",
+            "values": [
+              "43.9%×2",
+              "47.2%×2",
+              "50.5%×2",
+              "54.9%×2",
+              "58.2%×2",
+              "61.5%×2",
+              "65.9%×2",
+              "70.3%×2",
+              "74.7%×2",
+              "79.1%×2",
+              "83.5%×2",
+              "87.9%×2",
+              "93.4%×2"
+            ]
+          },
+          {
+            "name": "Storm Anchor Normal Attack 4-Hit Electro DMG",
+            "values": [
+              "107.7%",
+              "115.8%",
+              "123.9%",
+              "134.6%",
+              "142.7%",
+              "150.8%",
+              "161.5%",
+              "172.3%",
+              "183.1%",
+              "193.9%",
+              "204.6%",
+              "215.4%",
+              "228.9%"
+            ]
+          },
+          {
+            "name": "Storm Anchor Duration",
+            "value": "25.0s"
+          },
+          {
+            "name": "Will to Protect CD",
+            "value": "16.0s"
+          },
+          {
+            "name": "Skill CD",
+            "value": "18.0s"
+          }
+        ]
+      }
+    ],
+    "ult": {
+      "name": "Rite to Cleanse the World",
+      "desc": "Takes command of the battlefield as befits the Tsaritsa's trusted retainer, unleashing 5 consecutive attacks that each deal **AoE Electro DMG**.\n\n**Radiance: Stellar-Conduct**:\n·The first and fifth attacks deal additional **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG;\n·For 20s after using her Elemental Burst, Danica also gains additional enhancements while in an **Attendant Form**, depending on the form she is in. If Danica is in:\n**Maid: Royal Guard** form: Increases the ATK of all party members based on Danica's ATK;\n**Maid: Cleaner** form: Fills Danica's **Will to Cleanse** to its maximum and increases the DMG dealt by the special Elemental Skill **Will to Purge**.\nThe corresponding enhancements are removed when Danica leaves her **Attendant Form**.\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]\n[Details title=\"Will to Cleanse\"]While the **Storm Anchor** is present, Danica accumulates **Will to Cleanse** in the following ways:\n· While off the field, Danica gains 50 Will to Cleanse when the active party member's **Electro** or **Cryo** attacks hit an opponent. This effect can be triggered once every 0.1s;\n· While on the field, Danica gains 25 Will to Cleanse when her Normal Attacks using the **Storm Anchor** hit an opponent. Each attack in her Normal Attack sequence can grant Will to Cleanse this way only once.\n\nAdditionally, in **Maid: Royal Guard** form, Danica can only gain Will to Cleanse when **Electro** or **Cryo** attacks from active characters (Danica excluded) hit an opponent; in **Maid: Cleaner** form, she can only gain Will to Cleanse by hitting opponents with Normal Attacks using the **Storm Anchor**.\n\nDanica can consume all her Will to Cleanse once it reaches the maximum of 100 to use a special Elemental Skill and enter the corresponding **Attendant Form**. The Skill and form depend on whether or not she is on the field.[/Details]\n[Details title=\"Will to Purge\"]A special Elemental Skill Danica can use while on the field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG.[/Details]",
+      "img": "Danica/ult",
+      "talentTable": [
+        {
+          "name": "1-Hit Electro DMG/Stellar-Conduct DMG",
+          "values": [
+            "74.8%/44.2%",
+            "80.4%/47.5%",
+            "86.0%/50.8%",
+            "93.5%/55.3%",
+            "99.1%/58.6%",
+            "104.7%/61.9%",
+            "112.2%/66.3%",
+            "119.7%/70.7%",
+            "127.1%/75.2%",
+            "134.6%/79.6%",
+            "142.1%/84.0%",
+            "149.6%/88.4%",
+            "158.9%/94.0%"
+          ]
+        },
+        {
+          "name": "2/3/4-Hit Electro DMG",
+          "values": [
+            "11.8%",
+            "12.7%",
+            "13.6%",
+            "14.8%",
+            "15.6%",
+            "16.5%",
+            "17.7%",
+            "18.9%",
+            "20.1%",
+            "21.3%",
+            "22.4%",
+            "23.6%",
+            "25.1%"
+          ]
+        },
+        {
+          "name": "5-Hit Electro DMG/Stellar-Conduct DMG",
+          "values": [
+            "86.6%/66.3%",
+            "93.1%/71.3%",
+            "99.6%/76.2%",
+            "108.2%/82.9%",
+            "114.7%/87.8%",
+            "121.2%/92.8%",
+            "129.9%/99.4%",
+            "138.5%/106.1%",
+            "147.2%/112.7%",
+            "155.9%/119.3%",
+            "164.5%/126.0%",
+            "173.2%/132.6%",
+            "184.0%/140.9%"
+          ]
+        },
+        {
+          "name": "ATK Bonus Ratio",
+          "values": [
+            "5.5%",
+            "6.0%",
+            "6.5%",
+            "7.0%",
+            "7.5%",
+            "8.0%",
+            "8.5%",
+            "9.0%",
+            "9.5%",
+            "10.0%",
+            "10.6%",
+            "11.2%",
+            "11.8%"
+          ]
+        },
+        {
+          "name": "Max ATK Bonus",
+          "values": [
+            "220.0",
+            "240.0",
+            "260.0",
+            "280.0",
+            "300.0",
+            "320.0",
+            "340.0",
+            "360.0",
+            "380.0",
+            "400.0",
+            "424.0",
+            "448.0",
+            "472.0"
+          ]
+        },
+        {
+          "name": "Will to Purge DMG Increase",
+          "values": [
+            "39.0%",
+            "42.0%",
+            "44.9%",
+            "48.8%",
+            "51.7%",
+            "54.7%",
+            "58.6%",
+            "62.5%",
+            "66.4%",
+            "70.3%",
+            "74.2%",
+            "78.1%",
+            "83.0%"
+          ]
+        },
+        {
+          "name": "Buff Duration",
+          "value": "20.0s"
+        },
+        {
+          "name": "CD",
+          "value": "18.0s"
+        },
+        {
+          "name": "Energy Cost",
+          "value": "60"
+        }
+      ],
+      "type": "Electro"
+    },
+    "passive": [
+      {
+        "name": "Hymn of Ancient Waves",
+        "desc": "The **Storm Anchor** also reduces nearby opponents' **Electro RES** by 15%.\n**Radiance: Stellar-Conduct**: Opponents near the **Storm Anchor** have their **Electro RES** reduced by an additional 15% and their **Cryo RES** reduced by 30%.",
+        "img": "Danica/passive_0",
+        "minAscension": 1
+      },
+      {
+        "name": "Time to Clean House",
+        "desc": "After using **Will to Purge**, Danica gains 20% ATK SPD, and her Normal Attacks using the **Storm Anchor** grant her an additional 25 **Will to Cleanse** when they hit an opponent. The above effects can stack up to 3 times.\nDanica gains 20% ATK after using **Will to Protect**.\nEach of these effects lasts until its corresponding **Attendant Form** ends.\n[Details title=\"Will to Purge\"]A special Elemental Skill Danica can use while on the field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG.[/Details]\n[Details title=\"Will to Cleanse\"]While the **Storm Anchor** is present, Danica accumulates **Will to Cleanse** in the following ways:\n· While off the field, Danica gains 50 Will to Cleanse when the active party member's **Electro** or **Cryo** attacks hit an opponent. This effect can be triggered once every 0.1s;\n· While on the field, Danica gains 25 Will to Cleanse when her Normal Attacks using the **Storm Anchor** hit an opponent. Each attack in her Normal Attack sequence can grant Will to Cleanse this way only once.\n\nAdditionally, in **Maid: Royal Guard** form, Danica can only gain Will to Cleanse when **Electro** or **Cryo** attacks from active characters (Danica excluded) hit an opponent; in **Maid: Cleaner** form, she can only gain Will to Cleanse by hitting opponents with Normal Attacks using the **Storm Anchor**.\n\nDanica can consume all her Will to Cleanse once it reaches the maximum of 100 to use a special Elemental Skill and enter the corresponding **Attendant Form**. The Skill and form depend on whether or not she is on the field.[/Details]\n[Details title=\"Will to Protect\"]A special Elemental Skill used when Danica is switched in from off-field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG, resets the duration of the **Storm Anchor**, and creates a Royal Aegis. The shield's DMG Absorption scales with Danica's ATK and has 250% effectiveness against **Electro DMG**. It lasts until Danica leaves **Maid: Royal Guard** form.[/Details]\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]",
+        "img": "Danica/passive_1",
+        "minAscension": 4
+      },
+      {
+        "name": "Stellar Jubilee: Nothing Overlooked",
+        "desc": "When party members trigger Superconduct, it will be changed to Stellar-Conduct, and party members' Base Stellar-Conduct DMG will be increased based on Danica's ATK: Every 100 ATK she has increases the Base Stellar-Conduct DMG by 0.7%. The maximum increase that can be gained this way is 14%.\nAdditionally, when Danica is within a **Polestar Field**, she will enter the **Radiance: Stellar-Conduct** state.\n[Details title=\"Polestar Field\"]When Stellar-Conduct is triggered, the surrounding area will transform into a **Polestar Field** for a short period of time, and when inside a Polestar Field, certain characters will enter the **Radiance: Stellar-Conduct** state, which grants various skill buffs.[/Details]",
+        "img": "Danica/passive_2",
+        "minAscension": 0
+      },
+      {
+        "name": "Unbothered by Frost and Snow",
+        "desc": "Your own party members gain the Swift Stride effect in Sheer Cold environments: Movement SPD is increased by 10% while Stamina Consumption is decreased by 10%. Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack with itself.",
+        "img": "Danica/passive_3",
+        "minAscension": 0
+      }
+    ],
+    "constellations": [
+      {
+        "name": "Service in the Frozen Palace",
+        "desc": "Danica regenerates 20 Elemental Energy when she uses the special Elemental Skill **Will to Purge** or **Will to Protect**. This effect can be triggered once every 14s.\nAdditionally, using the Elemental Burst **Rite to Cleanse the World** increases the enhancements for **Maid: Cleaner** form by 120% and the enhancements for **Maid: Royal Guard** form by 100%.\n[Details title=\"Will to Purge\"]A special Elemental Skill Danica can use while on the field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG.[/Details]\n[Details title=\"Will to Protect\"]A special Elemental Skill used when Danica is switched in from off-field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG, resets the duration of the **Storm Anchor**, and creates a Royal Aegis. The shield's DMG Absorption scales with Danica's ATK and has 250% effectiveness against **Electro DMG**. It lasts until Danica leaves **Maid: Royal Guard** form.[/Details]\n[Details title=\"Rite to Cleanse the World\"]Takes command of the battlefield as befits the Tsaritsa's trusted retainer, unleashing 5 consecutive attacks that each deal **AoE Electro DMG**.\n\n**Radiance: Stellar-Conduct**:\n·The first and fifth attacks deal additional **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG;\n·For 20s after using her Elemental Burst, Danica also gains additional enhancements while in an **Attendant Form**, depending on the form she is in. If Danica is in:\n**Maid: Royal Guard** form: Increases the ATK of all party members based on Danica's ATK;\n**Maid: Cleaner** form: Fills Danica's **Will to Cleanse** to its maximum and increases the DMG dealt by the special Elemental Skill **Will to Purge**.\nThe corresponding enhancements are removed when Danica leaves her **Attendant Form**.[/Details]\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]",
+        "img": "Danica/const_0"
+      },
+      {
+        "name": "Stillness Amid Searing Sands",
+        "desc": "Danica can immediately use the special Elemental Skill **Will to Protect** when she enters combat.\nDanica gains Cleansing Edict for 6s after using her special Elemental Skill in this way. For the duration, she can hold the Normal Attack button to use the special Elemental Skill **Will to Purge**, dealing 150% of its original DMG and switching to **Maid: Cleaner** form. Cleansing Edict is removed when Danica leaves the field.\nThe above effects will not be triggered again while **Storm Anchor** is active.\n\nDanica also grants 10 stacks of **Raise a Chorus** to all nearby party members when she summons **Storm Anchor**.\nCharacters with this effect consume 1 stack of **Raise a Chorus** when dealing Stellar-Conduct reaction DMG, increasing that DMG by an amount equal to 80% of Danica's ATK.\nAdditionally, Danica can consume up to 2 stacks of **Raise a Chorus** when she deals Stellar-Conduct reaction DMG in **Maid: Cleaner** form, increasing that DMG by an amount equal to 500% of her ATK.\nResetting **Storm Anchor**'s duration or using the special Elemental Skill **Will to Purge** by holding the Normal Attack button resets the number of **Raise a Chorus** stacks held by all nearby party members.\n[Details title=\"Will to Protect\"]A special Elemental Skill used when Danica is switched in from off-field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG, resets the duration of the **Storm Anchor**, and creates a Royal Aegis. The shield's DMG Absorption scales with Danica's ATK and has 250% effectiveness against **Electro DMG**. It lasts until Danica leaves **Maid: Royal Guard** form.[/Details]\n[Details title=\"Will to Purge\"]A special Elemental Skill Danica can use while on the field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG.[/Details]\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]",
+        "img": "Danica/const_1"
+      },
+      {
+        "name": "Shadow in a Forest of Blades",
+        "desc": "Increases the Level of **Rite to Cleanse the World** by 3.\nMaximum upgrade level is 15.\n[Details title=\"Rite to Cleanse the World\"]Takes command of the battlefield as befits the Tsaritsa's trusted retainer, unleashing 5 consecutive attacks that each deal **AoE Electro DMG**.\n\n**Radiance: Stellar-Conduct**:\n·The first and fifth attacks deal additional **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG;\n·For 20s after using her Elemental Burst, Danica also gains additional enhancements while in an **Attendant Form**, depending on the form she is in. If Danica is in:\n**Maid: Royal Guard** form: Increases the ATK of all party members based on Danica's ATK;\n**Maid: Cleaner** form: Fills Danica's **Will to Cleanse** to its maximum and increases the DMG dealt by the special Elemental Skill **Will to Purge**.\nThe corresponding enhancements are removed when Danica leaves her **Attendant Form**.[/Details]",
+        "img": "Danica/const_2"
+      },
+      {
+        "name": "Shield in the Bitter Cold",
+        "desc": "Other nearby party members regenerate 3 Elemental Energy when the active character protected by Royal Aegis deals Stellar-Conduct reaction DMG to an opponent. This effect can be triggered once every 3.5s.\nDanica also creates a Royal Aegis when she enters **Maid: Cleaner** form. This shield lasts until she leaves this form or leaves the field.\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]",
+        "img": "Danica/const_3"
+      },
+      {
+        "name": "Mediation Amid Discord",
+        "desc": "Increases the Level of **Scouring Anchor** by 3.\nMaximum upgrade level is 15.\n[Details title=\"Scouring Anchor\"]Swings her chain and anchor to deal **AoE Electro DMG** to nearby opponents and summon a **Storm Anchor**, an indispensable tool for any maid.\nThe **Storm Anchor** follows your own active character and assists in combat in different ways depending on whether or not Danica is on the field. If Danica is:\n·**Off field**: The **Storm Anchor** performs a coordinated attack that deals **AoE Electro DMG** when your active character's **Electro** or **Cryo** attacks hit an opponent. This effect can be triggered once every 1.5s;\n·**On field**: Danica uses the **Storm Anchor** for her Normal Attacks, dealing **Electro DMG** that cannot be overridden by any other elemental infusion. She cannot perform Charged or Plunging Attacks.\n\nAdditionally, Danica can accumulate the special resource **Will to Cleanse** while the **Storm Anchor** is present. She gains this resource when another active character in your party hits an opponent with an **Electro** or **Cryo** attack, or when her own Normal Attacks using the **Storm Anchor** hit an opponent.\nOnce **Will to Cleanse** reaches its maximum, Danica can consume all her **Will to Cleanse** to use a special Elemental Skill based on whether or not she is on the field. If Danica is:\n·**Off field**: Switching to Danica unleashes the special Elemental Skill **Will to Protect**, creating a Royal Aegis and causing her to enter **Maid: Royal Guard** form;\n·**On field**: Danica can use the special Elemental Skill **Will to Purge** and enter **Maid: Cleaner** form.\n\nUsing Danica's Elemental Skill again while her **Storm Anchor** is active will not refresh the existing **Storm Anchor**'s duration.[/Details]",
+        "img": "Danica/const_4"
+      },
+      {
+        "name": "The Star That Wakes Ere Dawn Breaks",
+        "desc": "Nearby party members' Stellar-Conduct reaction DMG is **elevated** by 15% while the **Storm Anchor** is present.\nAdditionally, Danica's **Attendant Forms** gain the following enhancements:\n**Maid: Royal Guard** form: Increases the Stellar-Conduct reaction DMG dealt by the active party member by 10% for every 1000 ATK Danica has, up to a maximum increase of 40%;\n**Maid: Cleaner** form: Danica's special Elemental Skill **Will to Purge** gains 2.5% CRIT Rate and 25% CRIT DMG for every 500 ATK she has. These bonuses are capped at 10% CRIT Rate and 100% CRIT DMG.\nThese form-specific enhancements last until Danica leaves the corresponding **Attendant Form**.\n[Details title=\"Elevation\"]Special DMG Boost effect. It is calculated independently of other DMG Boost effects.[/Details]\n[Details title=\"Attendant Form\"]Danica enters the corresponding special form after using a special Elemental Skill at maximum **Will to Cleanse**.\nDanica enters **Maid: Royal Guard** form after using the special Elemental Skill **Will to Protect** when switched in.\nDanica enters **Maid: Cleaner** form after using the special Elemental Skill **Will to Purge** while on the field.\nWhile she is in an **Attendant Form**, Danica will not be able to enter the other **Attendant Form** while the current **Storm Anchor** remains active.\n\n**Maid: Royal Guard**: Resets the duration of the **Storm Anchor** upon entering this form.\n**Maid: Cleaner**: Each use of the special Elemental Skill **Will to Purge** while in this form causes Danica's Normal Attack sequence using the **Storm Anchor** to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill **Will to Purge**, the **Storm Anchor** is destroyed, causing Danica to leave this form.[/Details]\n[Details title=\"Will to Purge\"]A special Elemental Skill Danica can use while on the field with maximum **Will to Cleanse**.\nDeals **AoE Electro DMG** that is considered Stellar-Conduct reaction DMG.[/Details]",
+        "img": "Danica/const_5"
+      }
+    ]
+  },
+  "ascensions": [
+    {
+      "level": 0,
+      "maxLevel": 20,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 0
+        },
+        {
+          "stat": "Base DEF",
+          "value": 0
+        },
+        {
+          "stat": "Base ATK",
+          "value": 0
+        },
+        {
+          "stat": "ATK%",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "maxLevel": 40,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 870.51575
+        },
+        {
+          "stat": "Base DEF",
+          "value": 51.813
+        },
+        {
+          "stat": "Base ATK",
+          "value": 22.508959
+        },
+        {
+          "stat": "ATK%",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "maxLevel": 50,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 1489.0402
+        },
+        {
+          "stat": "Base DEF",
+          "value": 88.6275
+        },
+        {
+          "stat": "Base ATK",
+          "value": 38.502167
+        },
+        {
+          "stat": "ATK%",
+          "value": 0.072
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "maxLevel": 60,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 2313.7393
+        },
+        {
+          "stat": "Base DEF",
+          "value": 137.7135
+        },
+        {
+          "stat": "Base ATK",
+          "value": 59.826443
+        },
+        {
+          "stat": "ATK%",
+          "value": 0.144
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "maxLevel": 70,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 2932.2637
+        },
+        {
+          "stat": "Base DEF",
+          "value": 174.528
+        },
+        {
+          "stat": "Base ATK",
+          "value": 75.81965
+        },
+        {
+          "stat": "ATK%",
+          "value": 0.144
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "maxLevel": 80,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 3550.788
+        },
+        {
+          "stat": "Base DEF",
+          "value": 211.3425
+        },
+        {
+          "stat": "Base ATK",
+          "value": 91.81286
+        },
+        {
+          "stat": "ATK%",
+          "value": 0.216
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "maxLevel": 100,
+      "statsUp": [
+        {
+          "stat": "Base HP",
+          "value": 4169.3125
+        },
+        {
+          "stat": "Base DEF",
+          "value": 248.157
+        },
+        {
+          "stat": "Base ATK",
+          "value": 107.80606
+        },
+        {
+          "stat": "ATK%",
+          "value": 0.288
+        }
+      ]
+    }
+  ]
+}
