@@ -89,6 +89,8 @@ import Skill from '@site/src/components/char/Skill'
 - Cleave and Blood-Debt Directive have a shared 2 hit ICD, while Spike has its own independent ICD
 - Bug: Arlecchino can't absorb Blood-Debt Directive from Stormterror Dvalin
 - Absorbing BoL from multiple enemies counts as multiple stacks, and triggers Fragment of Harmonic Whimsy multiple times
+- In co-op, the last applied mark (whether Blood-Debt Directive or Blood-debt Due) overwrite earlier placed marks
+- Multiple Arlecchino's can absorb the same mark in co-op if timed correctly
 
 </TabItem>
 
@@ -141,6 +143,9 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
+**Notes**
+- A C2 Arlecchino can steal the Blood-Debt Due of another Arlecchino (regardless of constellation) and proc the C2 effect. When stealing an Blood-Debt Directive, C2 is not procced.
+
 </TabItem>
 
 <TabItem value='c3' label='C3'>
