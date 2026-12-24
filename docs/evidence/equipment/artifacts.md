@@ -1802,6 +1802,19 @@ Tiny Miracle is equipped and you don't get RES% buff until after shield is broke
 
 **Significance:** Very important for Tiny Miracle users. Min max your shield by getting hit before the shield is up.
 
+
+### Tiny Miracle's 4pc effect does not mitigate the hit that triggers it
+**By:** @xochiyoh  
+**Added:** <Version date="2026-12-24" />  
+**Last tested:** <VersionHl date="2024-12-20" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/tiny-miracle-4pc-does-not-mitigate-the-hit-that-triggers-it)  
+
+**Finding:** Tiny Miracle's 4pc effect does not mitigate the hit that triggers it
+
+**Evidence:** [Video](https://youtu.be/P1vSHdN2s88)
+
+**Significance:** Tiny Miracle's mitigation is kinda inconsistent, and can be worse than Defender's Will in some situations as a result
+
 ---
 
 ## Viridescent Verener
