@@ -183,6 +183,10 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} buffedTitle="Witch's Revelation" />
+
+**Notes**
+
+* The EM buff does not stack on herself if she stays on-field.
 </TabItem>
 
 <TabItem value='c3' label='C3'>

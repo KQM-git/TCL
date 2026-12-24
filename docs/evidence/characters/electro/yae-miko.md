@@ -207,4 +207,15 @@ A better understanding of how Yae Miko’s totems work, including confirmation t
 
 * Tenko Kenshin does not need to hit enemies in order to restore the Flat Energy. - [Video](https://youtu.be/YCW9jG1ARJA) - Rare Possum\#0511
 
+### C2: Fox's Mooncall
+
+**By:** @acerbus114  
+**Added:** <Version date="2026-12-24" />  
+**Last tested:** <VersionHl date="2026-07-10" />  
+
+**Evidence:**
+[Video](https://youtu.be/33AtjrZVTI4)
+
+**Significance:** Better understanding of how Yae's C2 works.
+
 ## Interactions/Synergies
