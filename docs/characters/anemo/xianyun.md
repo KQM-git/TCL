@@ -155,7 +155,7 @@ import Skill from '@site/src/components/char/Skill'
 import charFrames from '@site/src/data/frames/Xianyun.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1LkWYcksW1T2JpyMiJsa24O7rZTFWG5HZoQ8rtvD_x7U/edit" />
 
 ## Ascension Passives
 

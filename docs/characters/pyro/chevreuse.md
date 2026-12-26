@@ -136,7 +136,7 @@ import Skill from '@site/src/components/char/Skill'
 import charFrames from '@site/src/data/frames/Chevreuse.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1-fEnJy6XauKeLU0lhKSIgs3FDHPB_pZ_X6M19DFDv9I/edit" />
 
 
 ## Ascension Passives
