@@ -1,0 +1,111 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 18,
+        "hitlag": 0.03,
+        "next_na": 19,
+        "ca": 24
+    },
+    {
+        "name": "N2",
+        "hitmark": 12,
+        "hitlag": 0.03,
+        "next_na": 12,
+        "ca": 27
+    },
+    {
+        "name": "N3",
+        "hitmark": [23, 32],
+        "hitlag": [0.03, 0.03],
+        "next_na": 40,
+        "ca": 42
+    },
+    {
+        "name": "N4",
+        "hitmark": [12, 18, 23],
+        "hitlag": [0.02, 0.02, 0.02],
+        "next_na": 32,
+        "ca": 35
+    },
+    {
+        "name": "N5",
+        "hitmark": 21,
+        "hitlag": 0.03,
+        "next_na": 60
+    }],
+    "NA (in Skill)": [{
+        "name": "Swift Hunt 1",
+        "release": 10,
+        "hitlag": 0,
+        "next_na": 18,
+        "skill": 11,
+        "burst": 10
+    },
+    {
+        "name": "Swift Hunt 2",
+        "release": 10,
+        "hitlag": 0,
+        "next_na": 17,
+        "skill": 10,
+        "burst": 10
+    },
+    {
+        "name": "Swift Hunt 3",
+        "release": 11,
+        "hitlag": 0,
+        "next_na": 20,
+        "skill": 11,
+        "burst": 11
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 38,
+        "hitlag": 0,
+        "n1": 66,
+        "skill": 68,
+        "burst": 67,
+        "swap": 45
+    },
+    "Skill": [{
+        "name": "Cast",
+        "n1": 31,
+        "skill": 32,
+        "burst": 33,
+        "walk": 32,
+        "dash": 6,
+        "jump": 25,
+        "swap": 25,
+        "cd": 5,
+        "notes": [
+            "Night Vigil does not start if Dash is used before the CD starts",
+            "Surging Blade hits 42f after a Swift Hunt hit",
+            "Impale the Night is 5f longer if used after Swift Hunt 3"
+        ]
+    },
+    {
+        "name": "Impale the Night",
+        "hitmark": 11,
+        "n1": 25,
+        "skill": 24,
+        "burst": 24,
+        "walk": 43,
+        "dash": 25,
+        "jump": 25,
+        "swap": 42
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [97, 103, 109, 115, 121],
+        "n1": 128,
+        "skill": 128,
+        "walk": 128,
+        "dash": 127,
+        "jump": 128,
+        "swap": 127,
+        "cd": 0,
+        "energy": 14,
+        "notes": [
+        "Bond of Life is gained at 13f"
+        ]
+    }
+}
