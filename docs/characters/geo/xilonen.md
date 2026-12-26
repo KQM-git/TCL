@@ -43,41 +43,41 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/18E4Aa-DlVSUdM_B8LQOsIDraX_ghxuNaM59zpAo1mLc/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Ehecatl%27s_Roar
+the wiki lists 52 poise damage for Blade Roller 2-Hit and impulse type 3 for both Follow-Up Beats
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 95.15%    | 20     | 285.45%/s | 62.5         | 3            |
+| 2-Hit  | 50.29% ×2 | 46     | 131.19%/s | 31.9 ×2      | 3            |
+| 3-Hit  | 134.02%   | 57     | 141.07%/s | 86.7         | 3            |
+
+| Blade Roller | Talent 9%   | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :----------- | :---------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit        | 102.92% DEF | 20     | 308.76%/s | 1U  | Standard | 52.8         | 2            |
+| 2-Hit        | 101.13% DEF | 28     | 216.71%/s | 1U  | Standard | 51.9         | 2            |
+| 3-Hit        | 120.92% DEF | 30     | 241.84%/s | 1U  | Standard | 62.1         | 2            |
+| 4-Hit        | 158.05% DEF | 68     | 139.46%/s | 1U  | Standard | 81.1         | 5            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              | 2 + 6        |
-| N1C    |           |        |      | -            | -            |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 167.80%   | 41     | 245.56%/s | 20           | 120          | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Damage Type     | Talent 9%   | Poise Damage | Impulse Type |
+| :-------------- | :---------- | :----------- | :----------- |
+| Plunge DMG      | 117.46% DEF | 25           | 2            |
+| Low Plunge DMG  | 234.86% DEF | 100          | 4            |
+| High Plunge DMG | 293.36% DEF | 150          | 7            |
 
 </div>
 
@@ -92,21 +92,27 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute              | Rush                        |
+| :--------------------- | :-------------------------- |
+| DMG \(T9%\)            | 304.64% DEF                 |
+| Elemental RES Decrease | 33%                         |
+| Particles              | 4 \(-\)                     |
+| GU                     | 1U                          |
+| ICD                    | Standard                    |
+| Damage Element         | Geo                         |
+| Damage Type            | Skill \(Nightsoul-aligned\) |
+| Source Sample Duration | 15s                         |
+| Poise Damage           | 100                         |
+| Impulse Type           | 3                           |
+
+| Attribute                   | Nightsoul's Blessing                                                                                         |
+| :-------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| Nightsoul Points            | 90, starts with 45                                                                                           |
+| Nightsoul Point Consumption | 5/s, +5 per dash, +17.5/s while sprinting, +20 per sprint jump, +7.5/s while climbing, +10 per climbing jump |
+| Duration                    | 9s                                                                                                           |
+| CD                          | 7s, starts when Nightsoul's Blessing ends                                                                    |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -121,21 +127,22 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute             | Skill DMG                   | Follow-Up Beat                        | Ebullient Rhythm                    |
+| :-------------------- | :-------------------------- | :------------------------------------ | :---------------------------------- |
+| Condition             | -                           | Fewer than 2 converted Source Samples | At least 2 converted Source Samples |
+| DMG / Healing \(T9%\) | 478.18% DEF                 | 478.18% DEF ×2                        | 176.8% DEF + 1018 per tick          |
+| GU                    | 1U                          | 1U                                    | -                                   |
+| ICD                   | Standard                    | Standard, shared with Skill DMG       | -                                   |
+| Damage Element        | Geo                         | Geo                                   | -                                   |
+| Damage Type           | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\)           | -                                   |
+| Interval              | -                           | -                                     | 1.5s                                |
+| Energy Cost           | 60                          | -                                     | -                                   |
+| Duration              | -                           | -                                     | 12s                                 |
+| Cooldown              | 15s                         | -                                     | -                                   |
+| Poise Damage          | 75                          | 75 ×2                                 | -                                   |
+| Impulse Type          | 3                           | 3, 4                                  | -                                   |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -148,12 +155,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Xilonen.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/18E4Aa-DlVSUdM_B8LQOsIDraX_ghxuNaM59zpAo1mLc/edit" />
 
 ## Ascension Passives
 
