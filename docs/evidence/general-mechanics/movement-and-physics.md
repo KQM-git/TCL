@@ -698,6 +698,25 @@ You gain extra velocity from enemy hits when you jump. This velocity can be used
 **Significance:**  
 Yet another way to initiate plunge attacks on even ground.
 
+## Saurian Indwelling
+
+### Improved Phlogistonless Qucasaur Flight
+
+**By:** @wishfuloa  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2025-01-04" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/improved-phlogistonless-qucasaur-flight)
+
+**Finding:**  
+Tapping CTRL (or the descend button on mobile) in a rhythm while gliding with an indwelled Qucasaur will increase the speed and distance traveled.  
+  
+**Evidence:**  
+[YouTube](https://youtu.be/blU8Ny82bDs)  
+  
+**Significance:**  
+This can be done when out of phlogiston to travel farther/faster.
+
+
 ## Other
 
 ### Items Hate Physics
