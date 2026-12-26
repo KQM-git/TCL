@@ -123,6 +123,9 @@ There are multiple ways the game keeps track of time, currently the following ar
 4. Entity time is the time that passes for an entity/the player, gets paused by menus when not in Co-Op, has a max time that can get processed per frame, and it also gets affected by hitlag that gets applied to said entity. \(Not global, unique per enemy/the player\)
     * It depends on the player who is ticking said enemy, which might not always be the same player as the world host.
 
+## Saurian Indwelling
+- Tapping CTRL (or the descend button on mobile) in a rhythm while gliding with an indwelled Qucasaur will increase the speed and distance traveled.
+
 ## Evidence Vault
 
 <Card item={require('../evidence/general-mechanics/movement-and-physics.md')} />
