@@ -36,24 +36,45 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
+<!--
+frames are from https://docs.google.com/spreadsheets/d/1Fxk8KZtVJjY2P9BX5IIy4oNHIcPqCTi6zqrdAn335dY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Royal_Reed_Archery
+the wiki lists 150 poise damage for Plunge DMG instead of 10
+-->
+
+| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 96.66%          | 17     | 341.15%/s | 18.88        | 1            |
+| 2-Hit  | 43.72% + 48.89% | 32     | 173.64%/s | 8.79 ×2      | 1            |
+| 3-Hit  | 135.93%         | 60     | 135.93%/s | 25.81        | 1            |
+
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
+| Type                                  | Talent 9%                | Frames | MV/s                         | GU  | ICD  | Poise Damage        | Impulse Type      |
+| :------------------------------------ | :----------------------- | :----- | :--------------------------- | :-- | :--- | :------------------ | :---------------- |
+| Aimed Shot \(0 Energy\)               | 80.58%                   | 26     | 185.95%/s                    | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
+| Fully-Charged Aimed Shot              | 210.80%                  | 83     | 152.39%/s                    | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Fully-Charged Aimed Shot \(A1\)       | 210.80%                  | 24     | 527.00%/s                    | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Shadowpiercing Shot                   | 238.00% ATK + 228.75% EM | 379    | 37.68%/s ATK + 36.21%/s EM   | 2U  | None | 150                 | 2                 |
+| Shadowpiercing Shot \(A1, 20 Energy\) | 238.00% ATK + 228.75% EM | 37     | 385.95%/s ATK + 370.95%/s EM | 2U  | None | 150                 | 2                 |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 10           | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 2            |
+| High Plunge DMG | 260.76%   | 100          | 3            |
 
 </div>
 
-<!--
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
-
--->
 
 </TabItem>
 
@@ -62,6 +83,20 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
+| Attribute          | Skill                                   |
+| :----------------- | :-------------------------------------- |
+| DMG \(T9%\)        | 196.52%                                 |
+| Particles          | 2 \(-\)                                 |
+| Energy Regenerated | 12, if an Electro reaction is triggered |
+| GU                 | 1U                                      |
+| ICD                | None                                    |
+| Damage Element     | Electro                                 |
+| Damage Type        | Skill                                   |
+| CD                 | 8s                                      |
+| Poise Damage       | 50                                      |
+| Impulse Type       | 4                                       |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -75,6 +110,21 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
+| Attribute      | Dusk Bolt                      |
+| :------------- | :----------------------------- |
+| DMG \(T9%\)    | Normal Attack DMG + 333.47% EM |
+| GU             | 1U                             |
+| ICD            | Standard                       |
+| Damage Element | Electro                        |
+| Damage Type    | Charged                        |
+| Energy Cost    | 60                             |
+| Duration       | 8s                             |
+| Cooldown       | 15s                            |
+| Poise Damage   | Same as Normal Attacks         |
+| Impulse Type   | 2                              |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
+
 </div>
 
 **Notes**
@@ -83,14 +133,12 @@ import Skill from '@site/src/components/char/Skill'
 </TabItem>
 </Tabs>
 
-<!--
 ## Frames
 
-import charFrames from '@site/src/data/frames/sethos.json'
+import charFrames from '@site/src/data/frames/Sethos.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1Fxk8KZtVJjY2P9BX5IIy4oNHIcPqCTi6zqrdAn335dY/edit" />
 
 ## Ascension Passives
 
