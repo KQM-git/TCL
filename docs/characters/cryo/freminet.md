@@ -147,7 +147,7 @@ import Skill from '@site/src/components/char/Skill'
 import charFrames from '@site/src/data/frames/Freminet.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1_uf2P0q9X19lAF4QG82_fz3QnphAbKi3MeZfcNUcPFw/edit" />
 
 ## Ascension Passives
 

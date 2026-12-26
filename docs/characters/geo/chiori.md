@@ -87,7 +87,7 @@ import Skill from '@site/src/components/char/Skill'
 import charFrames from '@site/src/data/frames/Chiori.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1XHPuw9CDIFaeiJ1xQAH7VOPqKAIqipyL62RHxp9hbNg/edit" />
 
 ## Ascension Passives
 

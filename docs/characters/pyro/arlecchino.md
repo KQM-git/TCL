@@ -112,7 +112,7 @@ import Skill from '@site/src/components/char/Skill'
 import charFrames from '@site/src/data/frames/Arlecchino.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/17DRa-MYwyZ52xmZuxdhpe9lml_AdogfwEBzTRoE2Uuo/edit" />
 
 ## Ascension Passives
 
