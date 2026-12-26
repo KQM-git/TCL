@@ -170,6 +170,9 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+**Notes**
+
+* Plunge collisions proc Xilonen's A1 passive, enabling her to get her RES Shred from just one Plunge if the collision is spaced out enough.
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
