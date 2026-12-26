@@ -39,37 +39,30 @@ import Skill from '@site/src/components/char/Skill'
 take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
 take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | GU | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :- | :------- | :----------- | :----------- |
+| 1-Hit  | 87.37%    | 23     | 227.93%/s | 1U | Standard | 9.6          | 1            |
+| 2-Hit  | 75.86%    | 22     | 206.90%/s | 1U | Standard | 8.4          | 1            |
+| 3-Hit  | 119.06%   | 54     | 132.29%/s | 1U | Standard | 13.1         | 1            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU | ICD  | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :- | :--- | :----------- | :----------- |
+| CA     | 242.90%   | 73     | 199.64%/s | 50           | 1U | None | 50           | Air, 0, 600  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
@@ -84,21 +77,25 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute      | Sharky's Bite                                  | Sharky's Surging Bite        | Shark Missile                | Surfing Collision |
+| :------------- | :--------------------------------------------- | :--------------------------- | :--------------------------- | :---------------- |
+| DMG \(T9%\)    | 14.76% Max HP + 7.38% Max HP per Wave Momentum | 73.78% Max HP                | Equal to the triggering Bite | No DMG            |
+| Particles      | 4~5 \(1:1\), once per Skill use                | Shared with Bite             | -                            | -                 |
+| GU             | 1U                                             | 1U                           | 1U                           | -                 |
+| ICD            | None                                           | None                         | None                         | None              |
+| Damage Element | Hydro                                          | Hydro                        | Hydro                        | -                 |
+| Damage Type    | Normal \(Nightsoul-aligned\)                   | Normal \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | -                 |
+| CD             | 1.8s                                           | 1.8s                         | -                            | 0.7s per enemy    |
+| Poise Damage   | 80                                             | 150                          | 80 / 150 \(Surging\)         | 25                |
+| Impulse Type   | 2                                              | 2                            | 2                            | 3                 |
+
+| Attribute                   | Nightsoul's Blessing                                                           |
+| :-------------------------- | :----------------------------------------------------------------------------- |
+| Nightsoul Points            | 60                                                                             |
+| Nightsoul Point Consumption | 10/s, +10 per dash, +16/s while holding sprint, +2 per jump, +24 per dash jump |
+| CD                          | 6s, starts when Nightsoul's Blessing ends                                      |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -113,21 +110,19 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute      | Burst                       |
+| :------------- | :-------------------------- |
+| DMG \(T9%\)    | 99.35% Max HP               |
+| GU             | 1U                          |
+| ICD            | None                        |
+| Damage Element | Hydro                       |
+| Damage Type    | Burst \(Nightsoul-aligned\) |
+| Energy Cost    | 60                          |
+| Cooldown       | 15s                         |
+| Poise Damage   | 200                         |
+| Impulse Type   | 7                           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -140,12 +135,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Mualani.json'
 import Frames from '@site/src/components/char/Frames'
 
 <Frames data={charFrames} />
--->
 
 ## Ascension Passives
 

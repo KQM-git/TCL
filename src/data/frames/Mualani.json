@@ -1,0 +1,127 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0,
+        "next_na": 23,
+        "ca": 22,
+        "walk": 33,
+        "notes": "N1 is ~5f longer when used after N3"
+    },
+    {
+        "name": "N2",
+        "hitmark": 9,
+        "hitlag": 0,
+        "next_na": 22,
+        "ca": 24,
+        "walk": 32
+    },
+    {
+        "name": "N3",
+        "hitmark": 31,
+        "hitlag": 0,
+        "next_na": 54,
+        "ca": 52,
+        "walk": 67
+    }],
+    "NA (in Skill)": [{
+        "name": "Sharky's Bite (0-2 Wave Momentum)",
+        "hitmark": 7,
+        "hitlag": 0,
+        "next_na": 109,
+        "skill": 39,
+        "burst": 40,
+        "walk": 39,
+        "dash": 40,
+        "jump": 40,
+        "swap": 215
+    },
+    {
+        "name": "Sharky's Surging Bite",
+        "hitmark": 42,
+        "hitlag": 0,
+        "next_na": 144,
+        "skill": 79,
+        "burst": 82,
+        "walk": 81,
+        "dash": 78,
+        "jump": 81,
+        "swap": 258
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 71,
+        "hitlag": 0,
+        "n1": 73,
+        "ca": 85,
+        "skill": 72,
+        "burst": 73,
+        "walk": 100,
+        "dash": 72,
+        "jump": 73,
+        "swap": 71,
+        "notes": "Add 13f of windup to all values when CA is used from Idle, Dash, Jump, Walk, or Swap"
+    },
+    "Skill": [{
+        "name": "Cast",
+        "n1": 5,
+        "skill": 69,
+        "burst": 6,
+        "walk": 19,
+        "dash": 15,
+        "jump": 18,
+        "swap": 65,
+        "notes": "CD: When Nightsoul's Blessing ends"
+    },
+    {
+        "name": "Recast (exits Nightsoul's Blessing)",
+        "n1": 7,
+        "ca": 17,
+        "burst": 4,
+        "walk": 12,
+        "dash": 13,
+        "jump": 12,
+        "swap": 11
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 185,
+        "n1": 167,
+        "ca": 180,
+        "skill": 166,
+        "walk": 167,
+        "dash": 167,
+        "jump": 167,
+        "swap": 108,
+        "cd": 0,
+        "energy": 11
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 19
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    },
+    {
+        "name": "Dash (in Skill)",
+        "n1": 3,
+        "skill": 2,
+        "burst": 4,
+        "walk": 3,
+        "dash": 24,
+        "jump": 2,
+        "swap": 1
+    },
+    {
+        "name": "Jump (in Skill)",
+        "n1": 4,
+        "skill": 54,
+        "burst": 50,
+        "walk": 47,
+        "dash": 49,
+        "jump": 50,
+        "swap": 48
+    }]
+}
