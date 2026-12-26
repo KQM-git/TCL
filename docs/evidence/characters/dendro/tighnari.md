@@ -119,20 +119,26 @@ Confirmation that the bugfix introduced with the 3.1 update "Fixes an issue wher
 **Last tested:** <VersionHl date="2025-02-02" />  
 [Discussion](https://tickets.deeznuts.moe/transcripts/tighnari-clusterbloom-travel-time-and-slingshot-buff)
 
-**Finding:**
-Certain enemy geometry allows Slingshot to buff Tighnari's Clusterbloom hits  
+
+**Finding:**  
+Certain enemy geometry allows Slingshot to buff Tighnari's Clusterbloom hits.  
   
 **Evidence:**  
-*  [YouTube](https://youtu.be/5A4057wqBG0), [genshin.aspirine.su](https://genshin.aspirine.su/#bCcCseagbbbbBmDmgfbbaaDpcbacraCeFEqcafabLebaabLfbaaccBmbaabLebaabLfbadaaa)  
-*  C0 L70 T6-NA L90 R5 Slingshot. No Artifacts. A1 seems to always be active(Ping dependent?)  
-*  Basically any Clusterbloom hit over 209 is Slingshot effect working  
-*  Where does it work? (Far from exhaustive)  
-    * Looks reliable: Primo Vishap, Lawachurl ankles, PMA, Ruin Guard, Ruin Hunter front of propellor, Aeonblight  
-    * May have good spot: Regisvines, Wolflord, T Manifestation  
-    * Rarely: Wenut, Kenki, Marble Statue, ASIMON  
-    * Nope: Human sized enemies 
+[YouTube](https://youtu.be/5A4057wqBG0)  
+[genshin.aspirine.su](https://genshin.aspirine.su/#bCcCseagbbbbBmDmgfbbaaDpcbacraCeFEqcafabLebaabLfbaaccBmbaabLebaabLfbadaaa)  
+Tighnari is Constellation 0,  Character Level 70 and has Normal Attack Talent Level 6. Using a Refinement Rank 5 Slingshot at Weapon Level 90. No Artifacts. A1 seems to always be active, might be ping dependent.
 
-*  After too much testing, you'll be able to hear when the travel time is too long and you're losing the buff  
+Any Clusterbloom hit over 209 damage is the Slingshot effect working.  
+Non-exhaustive list of where this works:  
+* **Looks reliable**:  
+  * Primo Vishap, Lawachurl ankles, PMA, Ruin Guard, Ruin Hunter front of propellor, Aeonblight  
+* **May have good spot**:  
+  * Regisvines, Wolflord, Thunder Manifestation  
+* **Rarely**:  
+  * Wenut, Kenki, Marble Statue, ASIMON  
+* **Nope**:  
+  * Human sized enemies  
+After too much testing, you'll be able to hear when the travel time is too long and you're losing the buff.  
   
-## **Significance:**  
+**Significance:**  
 Slingshot has the situational viability that far exceeds Prototype Crescent.
