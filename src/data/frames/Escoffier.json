@@ -1,0 +1,87 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 7,
+        "hitlag": 0.06,
+        "next_na": 17,
+        "ca": 20,
+        "walk": 22
+    },
+    {
+        "name": "N2",
+        "hitmark": 16,
+        "hitlag": 0.06,
+        "next_na": 29,
+        "ca": 21,
+        "walk": 30
+    },
+    {
+        "name": "N3",
+        "hitmark": [27, 40],
+        "hitlag": [0.06, 0.06],
+        "next_na": 62,
+        "walk": 61
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 20,
+        "hitlag": 0.1,
+        "n1": 53,
+        "skill": 52,
+        "burst": 52,
+        "walk": 65,
+        "dash": 20,
+        "jump": 20,
+        "swap": 52
+    },
+    "Plunge": [{
+        "name": "Low Plunge",
+        "hitmark": 41,
+        "n1": 59,
+        "skill": 58,
+        "burst": 58,
+        "walk": 73,
+        "dash": 75,
+        "jump": 76,
+        "swap": 60
+    },
+    {
+        "name": "High Plunge",
+        "hitmark": 43,
+        "n1": 60,
+        "skill": 61,
+        "burst": 60,
+        "walk": 76,
+        "dash": 77,
+        "jump": 76,
+        "swap": 63
+    }],
+    "Skill": {
+        "name": "Tap",
+        "hitmark": 23,
+        "n1": 32,
+        "burst": 32,
+        "walk": 32,
+        "dash": 35,
+        "jump": 35,
+        "swap": 31,
+        "cd": 22,
+        "notes": [
+        "Surging Blade hits at 83f",
+        "The first Frosty Parfait is released at 148f, then every ~58.5f (21 in total)"
+        ]
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 92,
+        "n1": 111,
+        "skill": 109,
+        "walk": 110,
+        "dash": 110,
+        "jump": 110,
+        "swap": 108,
+        "cd": 0,
+        "energy": 5,
+        "notes": "Healing at 97f"
+    }
+}
