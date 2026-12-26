@@ -127,14 +127,12 @@ import Skill from '@site/src/components/char/Skill'
 </TabItem>
 </Tabs>
 
-<!--
 ## Frames
 
 import charFrames from '@site/src/data/frames/Gaming.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1jVLp_jub6nJlNFrk2ir6kVOBEN2EA5o_DLr5JUNHZj4/edit" />
 
 ## Ascension Passives
 
