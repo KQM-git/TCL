@@ -51,67 +51,40 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/15hb6buvXkYlTeK8DJijWUFnTk5IWcz4zJEepKUkoxBw/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Cyclonic_Duster
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 64.00%    | 13     | 295.38%/s | 32.40        | 3            |
+| 2-Hit  | 62.87%    | 19     | 198.54%/s | 31.80        | 3            |
+| 3-Hit  | 41.81% ×2 | 35     | 143.35%/s | 21.20 ×2     | 2 + 3        |
+| 4-Hit  | 103.01%   | 52     | 118.86%/s | 52.20        | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              | 2 + 6        |
-| N1C    |           |        |      | -            | -            |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |           |        |      | 60           | 2            |
-| Final DMG    |           |        |      | 120          | 5            |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  | Poise Damage        | Impulse Type      |
-| :------------ | :-------- | :----- | :--- | :-- | :------------------ | :---------------- |
-| Aimed Shot    |           |        |      | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged |           |        |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 174.43%   | 46     | 227.52%/s | 25           | 120          | 4            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -120,21 +93,22 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute                 | Skill DMG                                   | Birgitta Discharge               |
+| :------------------------ | :------------------------------------------ | :------------------------------- |
+| DMG \(T9%\)               | 146.88%                                     | 163.20%                          |
+| Shield Absorption \(T9%\) | 376.01% ATK + 2820 \(250% against Electro\) | -                                |
+| Particles                 | 0~1 \(1:2\) per hit \(0.3s ICD\)            | 0~1 \(1:2\) per hit \(0.3s ICD\) |
+| GU                        | 1U                                          | 1U                               |
+| ICD                       | None                                        | None                             |
+| Damage Element            | Electro                                     | Electro                          |
+| Damage Type               | Skill                                       | Skill                            |
+| Interval                  | -                                           | 2s                               |
+| Duration                  | Shield: 20s                                 | 20s                              |
+| CD                        | 16s                                         | -                                |
+| Poise Damage              | 50                                          | 30                               |
+| Impulse Type              | 2                                           | 2                                |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -149,21 +123,19 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute      | Burst    |
+| :------------- | :------- |
+| DMG \(T9%\)    | 1150.56% |
+| GU             | 1U       |
+| ICD            | None     |
+| Damage Element | Electro  |
+| Damage Type    | Burst    |
+| Energy Cost    | 60       |
+| Cooldown       | 15s      |
+| Poise Damage   | 200      |
+| Impulse Type   | 7        |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -176,12 +148,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Ineffa.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/15hb6buvXkYlTeK8DJijWUFnTk5IWcz4zJEepKUkoxBw/edit" />
 
 ## Ascension Passives
 

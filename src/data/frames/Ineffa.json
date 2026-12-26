@@ -1,0 +1,80 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 9,
+        "hitlag": 0.06,
+        "next_na": 13,
+        "ca": 27,
+        "walk": 35
+    },
+    {
+        "name": "N2",
+        "hitmark": 17,
+        "hitlag": 0.06,
+        "next_na": 19,
+        "ca": 39,
+        "walk": 46
+    },
+    {
+        "name": "N3",
+        "hitmark": [10, 21],
+        "hitlag": [0, 0.06],
+        "next_na": 35,
+        "ca": 39,
+        "walk": 48
+    },
+    {
+        "name": "N4",
+        "hitmark": 27,
+        "hitlag": 0.1,
+        "next_na": 52,
+        "walk": 55
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 23,
+        "hitlag": 0.06,
+        "n1": 46,
+        "skill": 45,
+        "burst": 45,
+        "walk": 60,
+        "dash": 23,
+        "jump": 23,
+        "swap": 43
+    },
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 26,
+        "n1": 33,
+        "burst": 32,
+        "walk": 32,
+        "dash": 32,
+        "jump": 32,
+        "swap": 31,
+        "cd": 1,
+        "notes": [
+        "Shield is created at 4f",
+        "Birgitta hits ~42f after being summoned, then every ~119f"
+        ]
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 111,
+        "n1": 127,
+        "skill": 127,
+        "walk": 130,
+        "dash": 105,
+        "jump": 106,
+        "swap": 126,
+        "cd": 0,
+        "energy": 4
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 19
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}
