@@ -474,13 +474,66 @@ In knowing how C1 actually works, Lisa, when she is on-field, can effectively ru
 
 ### C4: Plasma Eruption
 
+#### Update Lisa C4 Probabilities
+
+**By:** @archednosi  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2025-08-09" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/update-lisa-c4-probabilities)
+
+**Finding:**  
+~~Lisa's C4's Description and Actual Effects are Miscommunicated~~ **UPDATE to [library.keqingmains.com](https://library.keqingmains.com/evidence/characters/electro/lisa#c4-description-and-actual-effects-are-miscommunicated)** Lisa's C4's Updated Transition Probabilities  
+The current description for Lisa's fourth constellation states:  
+*Lightning Rose now unleashes 1-3 lightning bolts when it attacks.*  
+It has previously been found that whether or not an Arc from Lightning Rose emits 1, 2, or 3 Discharges is dependent on the present number of entities within the field as well as the most recent Arc.  
+This submission is to update the referenced submission which had explained the assumed transition probabilities of Lisa's C4 in multi-entity scenarios because a minor miscount was not taken into account then.  
+
+The updated Discharge rules and probabilities are as follows:  
+__1 Enemy:__ C4 always emits 1 Discharge per Arc i.e. **100%** chance to emit 1 Discharge.  
+
+__2 Enemies:__ C4 emits either 1 or 2 Dischages per Arc.  
+- The **first Arc** has a different probability distribution:  
+  - **60%** chance to emit 1 Discharge  
+  - **40%** chance to emit 2 Discharges  
+- For **all subsequent Arcs**, the probabilities change to:  
+  - **15%** chance to emit 1 Discharge  
+  - **85%** chance to emit 2 Discharges  
+- Over many Arcs, the average distribution is:  
+  - **~16.6%** of Arcs emit 1 Discharge  
+  - **~83.4%** of Arcs emit 2 Discharges  
+
+__3+ Enemies:__ C4 emits either 1, 2, or 3 Discharges per Arc.  
+- The **first Arc** will **never emit 3 Discharges**, instead having probabilities:  
+  - **55%** chance to emit 1 Discharge  
+  - **45%** chance to emit 2 Discharges  
+- From there, the discharge count follows a Markov chain with the following transition probabilities:
+
+  | Current Arc \ Next Arc | 1 Discharge | 2 Discharges | 3 Discharges |
+  | :--------------------- | :---------- | :----------- | :----------- |
+  | 1 Discharge            | 20%         | 50%          | 30%          |
+  | 2 Discharges           | 25%         | 50%          | 25%          |
+  | 3 Discharges           | 50%         | 50%          | 0%           |
+
+  - For example, after an Arc emits 1 Discharge, the next Arc is likely to emit 2 Discharges (50%), less likely for 3 Discharges (30%), and least likely for 1 Discharge (20%).  
+  - There are never consecutive 3 Discharge Arcs.  
+
+**Evidence (Youtube/Imgur):** (Same evidence as referenced submission, simply just more likely analysis in sheet)  
+Sheet: [Google Docs](https://docs.google.com/spreadsheets/d/1k9m3ZWt0MdExphNuuc0OBTwSKwBXUDFGzxzljjyERGc/edit?usp=sharing)  
+The same YouTube recorded trials remain within the sheet.  
+
+**Significance:**  
+More accurate Lisa C4 analysis, technically also favoring it ever so slightly more than previous conclusions:  
+- In 2 Entity scenarios, it is around an 83.4% effectiveness increase. ```((0.15*1 + 0.85*2)*28 + (0.6*1 + 0.4*2)*1)/29```  
+- In 3 or 3+ Entity scenarios, it is around a 90.7% effectiveness increase. ```Obtained after solving for the transition matrix's eigenvector.```
+
+**Prior Finding With Error:**
+
 #### C4 Description and Actual Effects are Miscommunicated
 
 **By:** ArchedNosi\#1484  
 **Added:** <Version date="2021-11-10" />  
-**Last tested:** <VersionHl date="2021-11-10" /> \(updated 2025-08-09\)  
-[Discussion 1](https://tickets.deeznuts.moe/ticket-archive/attachments_906461937536217088_907909745048944700_transcript-lisa-c4-actual-effects-miscommunicated.html)  
-[Discussion 2](https://tickets.deeznuts.moe/transcripts/update-lisa-c4-probabilities)
+**Last tested:** <VersionHl date="2021-11-10" />  
+[Discussion](https://tickets.deeznuts.moe/ticket-archive/attachments_906461937536217088_907909745048944700_transcript-lisa-c4-actual-effects-miscommunicated.html)
 
 :::note
 The wording has changed in v3.3.  
@@ -503,20 +556,15 @@ Additionally, the frequency at which how many Discharges are released per Arc al
 * If there is only 1 Enemy/Entity within the field, Lightning Rose will only release 1 Discharge with and without C4. (100% Rate)
 * If there are 2 Enemies/Entities within the field, Lightning Rose will release 1 or 2 Discharges with C4.
   * The first Arc released from a Lightning Rose will follow either releasing 1 (60%) or 2 Discharges (40%).
-  * After the first Arc, following Arcs will follow either releasing 1 (15%) or 2 Discharges (85%).
-  * Overall, the average distribution between all occurances within 2 Entities is around 16.6% of Arcs releasing 1 Discharge and 83.4% releasing 2 Discharges.
+  * After the first Arc, following Arcs will follow either releasing 1 (16%) or 2 Discharges (84%).
+  * Overall, the average distribution between all occurances within 2 Entities is around 17.5% of Arcs releasing 1 Discharge and 82.5% releasing 2 Discharges.
 * If there are 3 or more Enemies/Entities within the field, Lightning Rose will release 1, 2, or 3 Discharges with C4.
-  * The first Arc released from a Lightning Rose will never release 3 Discharges, rather it will either release 1 (55%) or 2 Discharges (45%).
-  * After the first Arc, the probabilities for each Arc depend on how many Discharges the previous Arc released (a Markov chain):
-
-    | Previous Arc | Next: 1 Discharge | Next: 2 Discharges | Next: 3 Discharges |
-    | :----------- | :---------------- | :----------------- | :----------------- |
-    | 1 Discharge  | 20%               | 50%                | 30%                |
-    | 2 Discharges | 25%               | 50%                | 25%                |
-    | 3 Discharges | 50%               | 50%                | 0%                 |
-
-  * For example, after an Arc releases 1 Discharge, the next Arc is most likely to release 2 Discharges (50%), less likely 3 Discharges (30%), and least likely 1 Discharge (20%).
-  * There are never consecutive 3 Discharge Arcs.
+  * Interestingly, this scenario carries two sets of randomizations:
+    * One that randomizes between shooting 1 or 2 Discharges, following a 50% and 50% occurance rate, and the other randomizing between 1, 2, and 3 Discharges, following a 25%, 50%, and 25% occurance rate, respective to the number of Discharges.
+    * The first Arc released from a Lightning Rose will never release 3 Discharges, rather it will either release 1 or 2 Discharges, with a 50:50 rate.
+    * After the first Arc, following Arcs will follow either releasing 1 (25%), 2 (50%), or 3 Discharges (25%).
+    * However, if an Arc ever releases 3 Discharges, the subsequent Arc will release 1 or 2 Discharges, with the 50:50 ratio as described prior.
+    * Overall, the average distribution between all occurances within 3 or 3+ Entities is around 30% of Arcs releasing 1 Discharge, 50% releasing 2 Discharges, and 20% releasing 3 Discharges.
 
 **Evidence:**  
 [Google Sheet](https://docs.google.com/spreadsheets/d/1k9m3ZWt0MdExphNuuc0OBTwSKwBXUDFGzxzljjyERGc/edit?usp=sharing) containing 241 total documented and recorded Trials between 1 Entity, 2 Entity, 3 Entity, and 3+ Entity situations.
@@ -527,10 +575,10 @@ Additionally, the frequency at which how many Discharges are released per Arc al
 * [Video](https://youtu.be/7WQgnKWCmj8) of all 60 3+ Entity Trials.
 
 120 Trials were done for 2 Entities as to provide a possibly more accurate ratio.  
-Throughout all 3 and 3+ Entity Trials, all have showcased how the First Arc and Arcs following a 3 Discharge Arc occur in releasing either 1 or 2 Discharges and never in 3 Discharges.
+Throughout all 3 and 3+ Entity Trials, all have showcased how the First Arc and Arcs following a 3 Discharge Arc occur in realeasing either 1 or 2 Discharges (50:50) and never in 3 Discharges.
 
 **Significance:**  
-Clears up what the actual effects are of Lisa's C4 and the frequencies of each occurance within 1, 2, and 3+ entity scenarios. Also, if one is attempting to calculate how much C4 impacts Lightning Rose, on average and without taking account for possible AoE hits, in 1 Entity scenarios, there is no effect, in 2 Entity scenarios, it is around an 83.4% effectiveness increase `((0.15*1 + 0.85*2)*28 + (0.6*1 + 0.4*2)*1)/29`, and in 3 or 3+ Entity scenarios, it is around a 90.7% effectiveness increase. The latter uses the long-run average of the table above (around 1.92 Discharges per Arc) for 28 Arcs, plus the weaker first Arc.
+Clears up what the actual effects are of Lisa's C4 and the frequencies of each occurance within 1, 2, and 3+ entity scenarios. Also, if one is attempting to calculate how much C4 impacts Lightning Rose, on average and without taking account for possible AoE hits, in 1 Entity scenarios, there is no effect, in 2 Entity scenarios, it is around an 82.5% effectiveness increase, and in 3 or 3+ Entity scenarios, it is around a 90% effectiveness increase `(0.30*1 + 0.50*2 + 0.20*3)`.
 
 ### C6: Pulsating Witch
 
