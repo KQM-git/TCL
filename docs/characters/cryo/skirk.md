@@ -51,61 +51,35 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1GR9gnMj2UQiO3dDhCp9gI2AX2r50u6LPTyQb9oonKCY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Havoc:_Sunder
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 100.17%   | 17     | 353.54%/s | 57.00        | 3            |
+| 2-Hit  | 91.48%    | 18     | 304.93%/s | 52.10        | 3            |
+| 3-Hit  | 59.57% ×2 | 37     | 193.20%/s | 33.90 ×2     | 3            |
+| 4-Hit  | 111.71%   | 19     | 352.77%/s | 63.60        | 3            |
+| 5-Hit  | 152.31%   | 67     | 136.40%/s | 86.70        | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              | 2 + 6        |
-| N1C    |           |        |      | -            | -            |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |           |        |      | 60           | 2            |
-| Final DMG    |           |        |      | 120          | 5            |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  | Poise Damage        | Impulse Type      |
-| :------------ | :-------- | :----- | :--- | :-- | :------------------ | :---------------- |
-| Aimed Shot    |           |        |      | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged |           |        |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
--->
+| String | Talent 9%  | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :--------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 122.77% ×2 | 43     | 342.61%/s | 20           | 60 ×2        | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
@@ -120,21 +94,26 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute                         | Tap                                    | Hold                            |
+| :-------------------------------- | :------------------------------------- | :------------------------------ |
+| Particles                         | 4 \(-\) on Cryo hit \(15s ICD\)        | 4 \(-\) on Cryo hit \(15s ICD\) |
+| Serpent's Subtlety Gained         | 45                                     | 45                              |
+| Serpent's Subtlety Consumption    | 7/s in Seven-Phase Flash               | -                               |
+| Max Serpent's Subtlety            | 100                                    | 100                             |
+| Seven-Phase Flash GU              | 1U                                     | -                               |
+| Seven-Phase Flash ICD             | Standard                               | -                               |
+| Seven-Phase Flash CA Stamina Cost | 20                                     | -                               |
+| Duration                          | Seven-Phase Flash: 12.5s               | -                               |
+| CD                                | 8s, starts when Seven-Phase Flash ends | 8s                              |
+
+| Seven-Phase Flash | Talent 9%  | Frames | MV/s       | Poise Damage | Impulse Type  |
+| :---------------- | :--------- | :----- | :--------- | :----------- | :------------ |
+| 1-Hit             | 244.03%    | 12     | 1220.15%/s | 66.70        | 3             |
+| 2-Hit             | 220.10%    | 21     | 628.86%/s  | 60.20        | Heavy, 400, 0 |
+| 3-Hit             | 139.12% ×2 | 31     | 538.53%/s  | 38.05 ×2     | 3             |
+| 4-Hit             | 147.97% ×2 | 32     | 554.89%/s  | 40.45 ×2     | 4 + 3         |
+| 5-Hit             | 361.24%    | 51     | 424.99%/s  | 98.80        | 6             |
+| CA                | 81.84% ×3  | 54     | 272.80%/s  | 40 ×3        | 3             |
 
 </div>
 
@@ -149,21 +128,27 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute                                  | Slash                               | Final Slash                         |
+| :----------------------------------------- | :---------------------------------- | :---------------------------------- |
+| DMG \(T9%\)                                | 208.69% ×5                          | 347.82%                             |
+| DMG per Serpent's Subtlety over 50 \(T9%\) | 32.85% ATK per hit, up to 12 points | 32.85% ATK per hit, up to 12 points |
+| GU                                         | 1U                                  | 1U                                  |
+| ICD                                        | Standard, shared                    | Standard, shared                    |
+| Damage Element                             | Cryo                                | Cryo                                |
+| Damage Type                                | Burst                               | Burst                               |
+| Serpent's Subtlety Cost                    | All, at least 50                    | All, at least 50                    |
+| Cooldown                                   | 15s, shared with Havoc: Extinction  | 15s, shared with Havoc: Extinction  |
+| Poise Damage                               | 40                                  | 100                                 |
+| Impulse Type                               | 2                                   | Air, 0, 600                         |
+
+| Attribute                       | Havoc: Extinction                                    |
+| :------------------------------ | :--------------------------------------------------- |
+| Normal Attack DMG Bonus \(T9%\) | 0 / 1 / 2 / 3 Void Rifts: 7.5% / 11.4% / 15.2% / 19% |
+| Triggers                        | 10 \(0.1s ICD\)                                      |
+| Duration                        | Until Seven-Phase Flash ends                         |
+| Serpent's Subtlety Cost         | -                                                    |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -176,12 +161,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Skirk.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1GR9gnMj2UQiO3dDhCp9gI2AX2r50u6LPTyQb9oonKCY/edit" />
 
 ## Ascension Passives
 
