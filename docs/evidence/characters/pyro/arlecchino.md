@@ -77,3 +77,31 @@ Stats:
   
 **Significance:**  
 Arlecchino can gain Whimsy's 4pc effect more quickly in multi-targets.
+
+### Co-op interactions
+
+**By:** @manta13, @pys6, @petrb, @meow.jl  
+**Added:** <Version date="2026-12-24" />  
+**Last tested:** <VersionHl date="2026-07-17"/>  
+[Discussion](https://tickets.deeznuts.moe/transcripts/arlecchino-co-op-interactions)
+
+**Finding 1:**
+The mark (whether Blood-Debt Directive or Blood-debt Due) applied to an enemy can be replaced by another Arlecchino's mark in co-op if the second mark is applied after the first. This means a Blood-Debt Due applied by a C2 Arlecchino can be overriden by a C0/C1 Arlecchino in co-op.
+
+**Evidence:**
+[YouTube](https://youtu.be/uhjboC4Qhbw)
+
+**Finding 2:**
+An Arlecchino can steal both the Blood-Debt Directive and the Blood-Debt Due of another Arlecchino. If a C2 Arlecchino steals the Blood-Debt Due of another Arlecchino (regardless of constellation) , she can proc the C2 effect. Stealing the Blood-Debt Directive will not proc C2 and will give her the usual 65% BoL (in single target)
+
+**Evidence:**
+[YouTube](https://youtu.be/yFUQsBeYQ0Y)
+
+**Finding 3:**
+Multiple Arlecchinos can absorb the same mark in co-op if timed correctly
+
+**Evidence:**
+[YouTube](https://youtu.be/vRI-sKoaYeM) (marks do not stack)
+
+**Significance:**
+Info on coop interactions when playing with multiple Arlecchinos.

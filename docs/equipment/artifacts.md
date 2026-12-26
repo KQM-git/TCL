@@ -514,6 +514,7 @@ import Artifact from '@site/src/components/artifact/Artifact'
 
 - The 4-Piece set bonus does not apply to damage dealt to shields.
 - The active bonus timer will end instantly when any piece is removed or when the holder leaves the party.
+- The 4pc effect does not mitigate the hit that triggers it
 
 </Artifact>
 
