@@ -92,6 +92,8 @@ import Skill from '@site/src/components/char/Skill'
 | Herald of Frost Impulse Type    | Light, 600, 400   |
 
 </div>
+**Notes** 
+- After Luna VIII, Qiqi's Elemental Skill cast damage no longer shares its ICD with her Herald of Frost hits, even when her new Seven Sacred Treasures passive is still locked.
 </TabItem>
 
 <TabItem value='q' label='Burst'>
