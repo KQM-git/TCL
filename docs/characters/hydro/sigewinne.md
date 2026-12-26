@@ -37,24 +37,43 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
+<!--
+frames are from https://docs.google.com/spreadsheets/d/1JeEGa_nOSXkMwiL0iV1v7TnCERZ-361SUEDxTwVN1MY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Targeted_Treatment
+the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
+-->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 96.66%    | 20     | 289.98%/s | 18.35        | 1            |
+| 2-Hit  | 93.83%    | 36     | 156.38%/s | 17.82        | 1            |
+| 3-Hit  | 143.84%   | 82     | 105.25%/s | 27.31        | 1            |
+
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
+| Type                                            | Talent 9%        | Frames | MV/s      | GU  | ICD        | Poise Damage             | Impulse Type          |
+| :---------------------------------------------- | :--------------- | :----- | :-------- | :-- | :--------- | :----------------------- | :-------------------- |
+| Aimed Shot                                      | 80.58%           | 23     | 210.21%/s | -   | -          | 10 \(Headshot: 30\)      | 2 \(Headshot: 5\)     |
+| Fully-Charged Aimed Shot                        | 210.80%          | 94     | 134.55%/s | 1U  | 2s         | 20 \(Headshot: 60\)      | 2 \(Headshot: 5\)     |
+| Fully-Charged Aimed Shot + Mini-Stration Bubble | 210.80% + 42.16% | 112    | 135.51%/s | 1U  | 2s, shared | 20 \(Headshot: 60\) + 10 | 2 \(Headshot: 5\) + 2 |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 10           | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 2            |
+| High Plunge DMG | 260.76%   | 100          | 3            |
 
 </div>
 
-<!--
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
-
--->
 
 </TabItem>
 
@@ -63,6 +82,22 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
+| Attribute       | Bolstering Bubblebalm                                                           | Surging Blade |
+| :-------------- | :------------------------------------------------------------------------------ | :------------ |
+| DMG \(T9%\)     | 3.88% Max HP                                                                    | 1.16% Max HP  |
+| Healing \(T9%\) | 4.76% Max HP + 548 per bounce <br/> Final bounce: 50% Max HP \(Sigewinne only\) | -             |
+| Particles       | 4 \(-\), once per Skill use                                                     | -             |
+| GU              | 1U                                                                              | 0U            |
+| ICD             | 2s                                                                              | None          |
+| Damage Element  | Hydro                                                                           | Hydro         |
+| Damage Type     | Skill                                                                           | Skill         |
+| Interval        | 1.8s                                                                            | 10s           |
+| Duration        | 5 bounces                                                                       | -             |
+| CD              | 18s                                                                             | -             |
+| Poise Damage    | Large: 200 <br/> Medium: 150 <br/> Small: 100                                   | 50            |
+| Impulse Type    | 1                                                                               | 2             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -76,6 +111,22 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
+| Attribute      | Burst                         |
+| :------------- | :---------------------------- |
+| DMG \(T9%\)    | 20.01% Max HP per hit         |
+| GU             | 1U                            |
+| ICD            | 1.9s                          |
+| Damage Element | Hydro                         |
+| Damage Type    | Burst                         |
+| Interval       | 0.4s                          |
+| Energy Cost    | 70                            |
+| Duration       | 2.5s                          |
+| Cooldown       | 18s                           |
+| Poise Damage   | 100 \(50 on hits within ICD\) |
+| Impulse Type   | 2                             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
+
 </div>
 
 **Notes**
@@ -84,14 +135,12 @@ import Skill from '@site/src/components/char/Skill'
 </TabItem>
 </Tabs>
 
-<!--
 ## Frames
 
 import charFrames from '@site/src/data/frames/Sigewinne.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1JeEGa_nOSXkMwiL0iV1v7TnCERZ-361SUEDxTwVN1MY/edit" />
 
 ## Ascension Passives
 
