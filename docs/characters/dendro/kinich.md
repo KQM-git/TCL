@@ -35,41 +35,36 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1LAzshEMfE5tN-9iAA1sl4aQI9L-A9HGeLSPTk4e21L0/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Nightsun_Style
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String  | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type  |
+| :------ | :-------- | :----- | :-------- | :----------- | :------------ |
+| 1-Hit   | 181.86%   | 30     | 363.72%/s | 131          | 3             |
+| 2-Hit   | 152.31%   | 41     | 222.89%/s | 117          | Heavy, 400, 0 |
+| 3-Hit   | 226.89%   | 75     | 181.51%/s | 160          | Heavy, 400, 0 |
+| Mid-Air | 308.10%   | -      | -         | 100          | 2             |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |           |        |      | 60           | 2            |
-| Final DMG    |           |        |      | 120          | 5            |
--->
+<!-- CA frames are left out: the sheet and KQMsim only have CA -> Walk. Mid-Air frames have not been counted either -->
+
+| String | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 88.95% ×3 | 50           | 40 ×3        | Light, 0, 0  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 137.03%   | 35           | 2            |
+| Low Plunge DMG  | 274.01%   | 150          | 4            |
+| High Plunge DMG | 342.25%   | 200          | 7            |
 
 </div>
 
@@ -84,21 +79,26 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute      | Loop Shot                   | Scalespiker Cannon                     |
+| :------------- | :-------------------------- | :------------------------------------- |
+| DMG \(T9%\)    | 97.38% ×2                   | 1168.65%                               |
+| Particles      | -                           | 5 \(-\), once per Nightsoul's Blessing |
+| GU             | 1U                          | 1U                                     |
+| ICD            | 2s                          | 1.2s                                   |
+| Damage Element | Dendro                      | Dendro                                 |
+| Damage Type    | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\)            |
+| Poise Damage   | 25 ×2                       | 100                                    |
+| Impulse Type   | 2                           | 3                                      |
+
+| Attribute                   | Nightsoul's Blessing                     |
+| :-------------------------- | :--------------------------------------- |
+| Nightsoul Points            | 20                                       |
+| Nightsoul Point Generation  | 2/s, +3 per Loop Shot, +4 per Blind Spot |
+| Nightsoul Point Consumption | All points per Scalespiker Cannon        |
+| Duration                    | 10s                                      |
+| CD                          | 18s                                      |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -113,21 +113,21 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute      | Skill DMG                   | Dragon Breath                   |
+| :------------- | :-------------------------- | :------------------------------ |
+| DMG \(T9%\)    | 227.80%                     | 205.25%                         |
+| GU             | 1U                          | 1U                              |
+| ICD            | Standard                    | Standard, shared with Skill DMG |
+| Damage Element | Dendro                      | Dendro                          |
+| Damage Type    | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\)     |
+| Interval       | -                           | ~2.5s                           |
+| Energy Cost    | 70                          | -                               |
+| Duration       | 15s                         | 15s                             |
+| Cooldown       | 18s                         | -                               |
+| Poise Damage   | 35                          | 35                              |
+| Impulse Type   | 3                           | 2                               |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -140,12 +140,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Kinich.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1LAzshEMfE5tN-9iAA1sl4aQI9L-A9HGeLSPTk4e21L0/edit" />
 
 ## Ascension Passives
 
