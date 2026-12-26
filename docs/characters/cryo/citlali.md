@@ -43,40 +43,34 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1TmPZ9MxDZ9DJSr3MLkmO-ypbWmw-FlqSSpwlr_H6GPA/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Shadow-Stealing_Spirit_Vessel
+the wiki lists impulse type 4 for High Plunge DMG instead of 3
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 73.79%    | 34     | 130.22%/s | 1U  | Standard | 8.2          | 2            |
+| 2-Hit  | 65.98%    | 37     | 106.99%/s | 1U  | Standard | 7.3          | 2            |
+| 3-Hit  | 91.41%    | 49     | 111.93%/s | 1U  | Standard | 10.1         | 2            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
+| CA     | 168.64%   | 49     | 206.50%/s | 50           | 1U  | None | 80           | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 3            |
 
 </div>
 
@@ -91,21 +85,27 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute                 | Obsidian Tzitzimitl                    | Frostfall Storm             |
+| :------------------------ | :------------------------------------- | :-------------------------- |
+| DMG \(T9%\)               | 124.03%                                | 28.94%                      |
+| Shield Absorption \(T9%\) | 979.2% EM + 2820 \(250% against Cryo\) | -                           |
+| Particles                 | 5 \(-\)                                | -                           |
+| GU                        | 1U                                     | 1U                          |
+| ICD                       | None                                   | 1.5s                        |
+| Damage Element            | Cryo                                   | Cryo                        |
+| Damage Type               | Skill \(Nightsoul-aligned\)            | Skill \(Nightsoul-aligned\) |
+| Interval                  | -                                      | 1s                          |
+| Duration                  | Shield: 20s <br/> Itzpapa: 20s         | -                           |
+| CD                        | 16s                                    | -                           |
+| Poise Damage              | 75                                     | 35                          |
+| Impulse Type              | 3                                      | 1                           |
+
+| Attribute                   | Nightsoul's Blessing                                  |
+| :-------------------------- | :---------------------------------------------------- |
+| Nightsoul Points            | 100, gains 24 per Skill use                           |
+| Nightsoul Point Consumption | 8/s in the Opal Fire state, which starts at 50 points |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -120,21 +120,20 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute               | Ice Storm                   | Spiritvessel Skull          |
+| :---------------------- | :-------------------------- | :-------------------------- |
+| DMG \(T9%\)             | 913.92%                     | 228.48%                     |
+| GU                      | 2U                          | 1U                          |
+| ICD                     | None                        | Standard                    |
+| Damage Element          | Cryo                        | Cryo                        |
+| Damage Type             | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\) |
+| Nightsoul Points Gained | 24                          | 3                           |
+| Energy Cost             | 60                          | -                           |
+| Cooldown                | 15s                         | -                           |
+| Poise Damage            | 200                         | 50                          |
+| Impulse Type            | 3                           | 2                           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -147,12 +146,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Citlali.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1TmPZ9MxDZ9DJSr3MLkmO-ypbWmw-FlqSSpwlr_H6GPA/edit" />
 
 ## Ascension Passives
 

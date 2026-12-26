@@ -1,0 +1,170 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 23,
+        "hitlag": 0,
+        "next_na": 33,
+        "ca": 23,
+        "walk": 49
+    },
+    {
+        "name": "N2",
+        "hitmark": 7,
+        "hitlag": 0,
+        "next_na": 30,
+        "ca": 17,
+        "walk": 28
+    },
+    {
+        "name": "N3",
+        "hitmark": 33,
+        "hitlag": 0.03,
+        "next_na": 45,
+        "ca": 32,
+        "walk": 59
+    }],
+    "NA (Fiery Passion)": [{
+        "name": "N1",
+        "hitmark": 17,
+        "hitlag": 0.03,
+        "next_na": 29,
+        "ca": 31,
+        "walk": 39
+    },
+    {
+        "name": "N2",
+        "hitmark": 29,
+        "hitlag": 0.03,
+        "next_na": 39,
+        "ca": 25,
+        "walk": 47
+    },
+    {
+        "name": "N3",
+        "hitmark": 34,
+        "hitlag": 0.03,
+        "next_na": 63,
+        "ca": 37,
+        "walk": 63
+    }],
+    "CA": [{
+        "name": "CA",
+        "hitmark": 69,
+        "hitlag": 0.03,
+        "plunge": 77,
+        "n1": 142,
+        "ca": 141,
+        "skill": 142,
+        "burst": 143,
+        "walk": 142,
+        "dash": 143,
+        "jump": 143,
+        "swap": 139
+    },
+    {
+        "name": "CA (after Skill)",
+        "hitmark": 11,
+        "hitlag": 0.03,
+        "plunge": 20
+    },
+    {
+        "name": "CA (Fiery Passion)",
+        "hitmark": 69,
+        "hitlag": 0.03,
+        "plunge": 81,
+        "n1": 142,
+        "ca": 143,
+        "skill": 141,
+        "burst": 141,
+        "walk": 141,
+        "dash": 142,
+        "jump": 143,
+        "swap": 138
+    },
+    {
+        "name": "CA (Fiery Passion, after Skill)",
+        "hitmark": 11,
+        "hitlag": 0.03,
+        "plunge": 23
+    }],
+    "Plunge": [{
+        "name": "Plunge (after CA)",
+        "hitmark": 37,
+        "n1": 40,
+        "ca": 47,
+        "skill": 40,
+        "burst": 40,
+        "walk": 72,
+        "dash": 41,
+        "jump": 51,
+        "swap": 37
+    },
+    {
+        "name": "Plunge (Fiery Passion, after CA)",
+        "hitmark": 41,
+        "n1": 47,
+        "ca": 46,
+        "skill": 47,
+        "burst": 47,
+        "walk": 90,
+        "dash": 40,
+        "jump": 79,
+        "swap": 45
+    }],
+    "Skill": [{
+        "name": "Cast",
+        "hitmark": 5,
+        "n1": 22,
+        "skill": 22,
+        "burst": 22,
+        "walk": 43,
+        "dash": 37,
+        "jump": 37,
+        "swap": 21,
+        "cd": 0
+    },
+    {
+        "name": "Cast (Fiery Passion)",
+        "hitmark": 2,
+        "n1": 23,
+        "skill": 22,
+        "burst": 22,
+        "walk": 52,
+        "dash": 38,
+        "jump": 39,
+        "swap": 21,
+        "cd": 0
+    }],
+    "Burst": [{
+        "name": "Cast",
+        "hitmark": 88,
+        "n1": 93,
+        "skill": 90,
+        "walk": 101,
+        "dash": 93,
+        "jump": 122,
+        "swap": 90,
+        "cd": 0,
+        "energy": 9
+    },
+    {
+        "name": "Volcano Kablam",
+        "hitmark": 42,
+        "n1": 46,
+        "skill": 46,
+        "walk": 47,
+        "dash": 43,
+        "jump": 45,
+        "swap": 42,
+        "cd": 0,
+        "energy": 9
+    }],
+    "Other": [{
+        "name": "Dash",
+        "default": 19
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}

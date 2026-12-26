@@ -1,0 +1,95 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 21,
+        "hitlag": 0.06,
+        "next_na": 30,
+        "walk": 47
+    },
+    {
+        "name": "N2",
+        "hitmark": 22,
+        "hitlag": 0.09,
+        "next_na": 41,
+        "walk": 48
+    },
+    {
+        "name": "N3",
+        "hitmark": 44,
+        "hitlag": 0.12,
+        "next_na": 75,
+        "walk": 79
+    }],
+    "NA (in Skill)": [{
+        "name": "Loop Shot 1",
+        "hitmark": [30, 38],
+        "hitlag": [0, 0],
+        "next_na": 40,
+        "skill": 33,
+        "burst": 35,
+        "walk": 50,
+        "dash": 26,
+        "jump": 32,
+        "swap": 53
+    },
+    {
+        "name": "Loop Shot 2",
+        "hitmark": [31, 38],
+        "hitlag": [0, 0],
+        "next_na": 40,
+        "skill": 33,
+        "burst": 32,
+        "walk": 51,
+        "dash": 21,
+        "jump": 34,
+        "swap": 52
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": [71, 95, 119],
+        "walk": 87
+    },
+    "Skill": [{
+        "name": "Cast",
+        "n1": 30,
+        "burst": 27,
+        "walk": 41,
+        "dash": 42,
+        "jump": 42,
+        "cd": 9,
+        "notes": [
+            "Nightsoul's Blessing starts at 11f and lasts until 610f"
+        ]
+    },
+    {
+        "name": "Scalespiker Cannon (Tap)",
+        "release": 35,
+        "hitmark": 47,
+        "n1": 59,
+        "burst": 59,
+        "walk": 71,
+        "dash": 67,
+        "jump": 67,
+        "swap": 100
+    },
+    {
+        "name": "Scalespiker Cannon (shortest Hold)",
+        "release": 17,
+        "hitmark": 27,
+        "walk": 53,
+        "dash": 48
+    }],
+    "Burst": {
+        "name": "Cast (1st hit, 1st Dragon Breath)",
+        "hitmark": [161, 248],
+        "n1": 125,
+        "skill": 126,
+        "walk": 124,
+        "dash": 124,
+        "jump": 127,
+        "swap": 127,
+        "cd": 1,
+        "energy": 5,
+        "notes": "Dragon Breath hits every 145f~150f, 6 times in total"
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 10,
+        "hitlag": 0,
+        "next_na": 15,
+        "ca": 18,
+        "walk": 27
+    },
+    {
+        "name": "N2",
+        "release": 13,
+        "hitlag": 0,
+        "next_na": 20,
+        "ca": 18,
+        "walk": 31
+    },
+    {
+        "name": "N3",
+        "release": 42,
+        "hitlag": 0,
+        "next_na": 89,
+        "ca": 81,
+        "walk": 88
+    }],
+    "NA (in Skill)": [{
+        "name": "Tonicshot (Tap)",
+        "hitlag": 0,
+        "next_na": 54
+    },
+    {
+        "name": "Tonicshot (Hold)",
+        "hitlag": 0,
+        "next_na": 43
+    }],
+    "CA": {
+        "name": "CA",
+        "release": 45,
+        "hitlag": 0,
+        "n1": 64,
+        "ca": 64,
+        "skill": 64,
+        "burst": 64,
+        "walk": 86,
+        "swap": 62
+    },
+    "Plunge": [{
+        "name": "Low Plunge",
+        "hitmark": 38,
+        "n1": 50,
+        "ca": 50,
+        "burst": 50,
+        "walk": 69,
+        "dash": 42,
+        "jump": 71,
+        "swap": 57
+    },
+    {
+        "name": "Low Plunge (Hold Skill)",
+        "hitmark": 39,
+        "n1": 50,
+        "ca": 49,
+        "burst": 49,
+        "walk": 69,
+        "dash": 43,
+        "jump": 58,
+        "swap": 55
+    }],
+    "Skill": [{
+        "name": "Cast",
+        "n1": 31,
+        "ca": 28,
+        "skill": 23,
+        "burst": 5,
+        "dash": 28,
+        "notes": [
+            "Tap N1 and Hold N1 are counted until the first Tonicshot is fired, Hold is listed under CA",
+            "Nightsoul's Blessing lasts 589f without extra consumption",
+            "CD: When Nightsoul's Blessing ends"
+        ]
+    },
+    {
+        "name": "Recast (exits Nightsoul's Blessing)",
+        "n1": 43,
+        "ca": 44,
+        "burst": 42,
+        "walk": 41,
+        "dash": 44,
+        "jump": 43,
+        "swap": 42
+    }],
+    "Burst": [{
+        "name": "Cast (Skill, Sedation Mark)",
+        "hitmark": [41, 79],
+        "n1": 79,
+        "ca": 79,
+        "skill": 79,
+        "walk": 95,
+        "dash": 78,
+        "jump": 79,
+        "swap": 76,
+        "cd": 0,
+        "energy": 3
+    },
+    {
+        "name": "Cast (in Skill)",
+        "hitmark": [41, 79],
+        "n1": 67,
+        "ca": 68,
+        "skill": 68,
+        "dash": 64,
+        "cd": 0,
+        "energy": 3
+    }],
+    "Other": [{
+        "name": "Dash",
+        "default": 19
+    },
+    {
+        "name": "Jump",
+        "default": 28
+    },
+    {
+        "name": "Dash (in Skill)",
+        "n1": 17,
+        "skill": 9,
+        "burst": 15,
+        "dash": 23
+    }]
+}

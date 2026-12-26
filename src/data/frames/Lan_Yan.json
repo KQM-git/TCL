@@ -1,0 +1,85 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0.03,
+        "next_na": 20,
+        "ca": 21,
+        "walk": 30
+    },
+    {
+        "name": "N2",
+        "hitmark": [17, 37],
+        "hitlag": [0.03, 0],
+        "next_na": 46,
+        "ca": 30,
+        "walk": 45
+    },
+    {
+        "name": "N3",
+        "hitmark": [15, 21],
+        "hitlag": [0.03, 0],
+        "next_na": 53,
+        "ca": 37,
+        "walk": 47
+    },
+    {
+        "name": "N4",
+        "hitmark": 40,
+        "hitlag": 0.06,
+        "next_na": 63,
+        "ca": 50,
+        "walk": 63
+    }],
+    "CA": {
+        "name": "CA",
+        "release": [42, 49, 56],
+        "hitlag": 0,
+        "n1": 41,
+        "skill": 44,
+        "burst": 44,
+        "walk": 59,
+        "swap": 45
+    },
+    "Skill": [{
+        "name": "Cast (target hit)",
+        "n1": 33,
+        "burst": 79,
+        "dash": 77,
+        "jump": 79,
+        "swap": 80,
+        "cd": 3,
+        "notes": [
+            "Target hit: Shield is created at 11f, leap back takes 66f"
+        ]
+    },
+    {
+        "name": "Cast (no target hit)",
+        "n1": 45,
+        "burst": 46,
+        "dash": 47,
+        "jump": 47,
+        "swap": 49,
+        "cd": 4,
+        "notes": "No target hit: Shield is created at 15f"
+    },
+    {
+        "name": "Feathermoon Rings",
+        "hitmark": [38, 62, 85],
+        "n1": 37,
+        "burst": 39,
+        "dash": 38,
+        "jump": 39,
+        "swap": 41
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [30, 46, 51],
+        "n1": 75,
+        "skill": 75,
+        "dash": 72,
+        "swap": 75,
+        "cd": 0,
+        "energy": 4
+    }
+}

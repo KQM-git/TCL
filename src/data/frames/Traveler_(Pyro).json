@@ -1,0 +1,61 @@
+{
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": 24,
+        "n1": 49,
+        "skill": 49,
+        "burst": 49,
+        "walk": 49,
+        "dash": 31,
+        "jump": 31,
+        "swap": 48,
+        "cd": 19,
+        "notes": "Tap: the hitmark is the first Blazing Threshold hit, which then hits every ~65f"
+    },
+    {
+        "name": "Hold",
+        "hitmark": 50,
+        "n1": 61,
+        "skill": 77,
+        "burst": 59,
+        "walk": 81,
+        "dash": 60,
+        "jump": 61,
+        "swap": 59,
+        "cd": 48
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 40,
+        "n1": 49,
+        "skill": 48,
+        "walk": 49,
+        "dash": 49,
+        "jump": 49,
+        "swap": 47,
+        "cd": 0,
+        "energy": 19
+    },
+    "Lumine Plunge": [{
+        "name": "Low Plunge",
+        "hitmark": 45,
+        "n1": 58,
+        "skill": 58,
+        "burst": 58,
+        "walk": 74,
+        "dash": 47,
+        "jump": 74,
+        "swap": 61
+    },
+    {
+        "name": "High Plunge",
+        "hitmark": 46,
+        "n1": 58,
+        "skill": 60,
+        "burst": 59,
+        "walk": 75,
+        "dash": 47,
+        "jump": 75,
+        "swap": 62
+    }]
+}

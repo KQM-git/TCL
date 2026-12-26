@@ -1,0 +1,162 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0.02,
+        "next_na": 17,
+        "ca": 20,
+        "walk": 27,
+        "notes": "N1 has 2f of extra windup when not used after another Normal Attack or a Burst"
+    },
+    {
+        "name": "N2",
+        "hitmark": 7,
+        "hitlag": 0.03,
+        "next_na": 18,
+        "ca": 21,
+        "walk": 25
+    },
+    {
+        "name": "N3",
+        "hitmark": [8, 22],
+        "hitlag": [0.03, 0],
+        "next_na": 37,
+        "ca": 30,
+        "walk": 43
+    },
+    {
+        "name": "N4",
+        "hitmark": 11,
+        "hitlag": 0.05,
+        "next_na": 19,
+        "ca": 20,
+        "walk": 23
+    },
+    {
+        "name": "N5",
+        "hitmark": 35,
+        "hitlag": 0.06,
+        "next_na": 67,
+        "ca": 48,
+        "walk": 72
+    }],
+    "NA (in Skill)": [{
+        "name": "N1",
+        "hitmark": 10,
+        "hitlag": 0.02,
+        "next_na": 12,
+        "ca": 13,
+        "walk": 30,
+        "notes": "N1 has 2f of extra windup when not used after another Normal Attack"
+    },
+    {
+        "name": "N2",
+        "hitmark": 11,
+        "hitlag": 0.03,
+        "next_na": 21,
+        "ca": 12,
+        "walk": 43
+    },
+    {
+        "name": "N3",
+        "hitmark": [11, 22],
+        "hitlag": [0.03, 0],
+        "next_na": 31,
+        "ca": 34,
+        "walk": 42
+    },
+    {
+        "name": "N4",
+        "hitmark": [11, 27],
+        "hitlag": [0.03, 0],
+        "next_na": 32,
+        "ca": 40,
+        "walk": 60
+    },
+    {
+        "name": "N5",
+        "hitmark": 25,
+        "hitlag": 0.06,
+        "next_na": 51,
+        "ca": 42,
+        "walk": 72
+    }],
+    "CA": {
+        "name": "CA",
+        "release": [27, 35],
+        "hitlag": 0,
+        "n1": 43,
+        "ca": 43,
+        "skill": 43,
+        "burst": 43,
+        "walk": 53,
+        "dash": 27,
+        "jump": 28,
+        "swap": 42
+    },
+    "CA (in Skill)": {
+        "name": "CA",
+        "release": [28, 37, 46],
+        "hitlag": 0,
+        "n1": 54,
+        "ca": 53,
+        "burst": 43,
+        "walk": 52,
+        "dash": 27,
+        "jump": 28,
+        "swap": 42
+    },
+    "Skill": [{
+        "name": "Tap",
+        "n1": 21,
+        "ca": 21,
+        "burst": 31,
+        "walk": 43,
+        "dash": 29,
+        "jump": 30,
+        "swap": 29,
+        "notes": "Tap: Seven-Phase Flash starts at 19f"
+    },
+    {
+        "name": "Hold (shortest)",
+        "n1": 18,
+        "ca": 18,
+        "skill": 16,
+        "burst": 17,
+        "walk": 18,
+        "dash": 17,
+        "jump": 17,
+        "swap": 15,
+        "notes": "Hold: Serpent's Subtlety is gained at 20f"
+    }],
+    "Burst": [{
+        "name": "Havoc: Ruin",
+        "hitmark": [109, 111, 114, 125, 135, 158],
+        "n1": 100,
+        "ca": 102,
+        "skill": 102,
+        "walk": 151,
+        "dash": 102,
+        "jump": 102,
+        "swap": 101,
+        "cd": 0
+    },
+    {
+        "name": "Havoc: Extinction",
+        "n1": 39,
+        "ca": 39,
+        "walk": 41,
+        "dash": 40,
+        "jump": 40,
+        "swap": 39,
+        "cd": 0
+    }],
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}

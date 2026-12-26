@@ -36,36 +36,34 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/13BRInR8UcX7PAn4yj7sVx9OQo6IGgyO7lweNMdAfjpU/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Shadow-Hunting_Spear_(Custom)
 -->
 
-<!-- | String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              | -->
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 89.22%    | 20     | 267.66%/s | 46.9         | 3            |
+| 2-Hit  | 82.48%    | 19     | 260.46%/s | 43.3         | 3            |
+| 3-Hit  | 108.95%   | 40     | 163.43%/s | 59.2         | 3            |
+| 4-Hit  | 137.98%   | 70     | 118.27%/s | 72.7         | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- | String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              | -->
-
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 167.80%   | 39     | 258.15%/s | 25           | 100          | 4            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              | -->
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
@@ -80,19 +78,22 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- | Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           | -->
+| Attribute      | Skill DMG | Lumidouce Case (Level 1)     | Lumidouce Case (Level 2) | Spiritbreath Thorn |
+| :------------- | :-------- | :--------------------------- | :----------------------- | :----------------- |
+| DMG \(T9%\)    | 80.04%    | 67.32%                       | 142.80% ×2               | 65.48%             |
+| Particles      | -         | 1 \(-\) per hit \(2.5s ICD\) | Shared with Level 1      | -                  |
+| GU             | 1U        | 1U                           | 1U                       | 0U                 |
+| ICD            | None      | 2s                           | 2s, shared with Level 1  | None               |
+| Snapshot       | -         | Dynamic                      | Dynamic                  | -                  |
+| Damage Element | Dendro    | Dendro                       | Dendro                   | Dendro             |
+| Damage Type    | Skill     | Skill                        | Skill                    | Skill              |
+| Interval       | -         | 1.5s                         | 1.5s                     | 10s                |
+| Duration       | -         | 22s                          | 22s                      | -                  |
+| CD             | 14s       | -                            | -                        | -                  |
+| Poise Damage   | 100       | 30                           | 30                       | 20                 |
+| Impulse Type   | 3         | 1                            | 1                        | 3                  |
+
+<!-- Snapshot of the Skill DMG and Spiritbreath Thorn is left out: no source has it confirmed, needs in-game testing -->
 
 </div>
 
@@ -107,19 +108,20 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- | Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           | -->
+| Attribute      | Lumidouce Case (Level 3) |
+| :------------- | :----------------------- |
+| DMG \(T9%\)    | 369.24%                  |
+| GU             | 1U                       |
+| ICD            | Standard                 |
+| Snapshot       | Dynamic                  |
+| Damage Element | Dendro                   |
+| Damage Type    | Burst                    |
+| Interval       | 0.3s \(0.7s per enemy\)  |
+| Energy Cost    | 50                       |
+| Duration       | 2.8s                     |
+| Cooldown       | 13.5s                    |
+| Poise Damage   | 40                       |
+| Impulse Type   | 3                        |
 
 </div>
 
@@ -131,11 +133,11 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 </Tabs>
 
 ## Frames
-<!-- 
+
 import charFrames from '@site/src/data/frames/Emilie.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} /> -->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/13BRInR8UcX7PAn4yj7sVx9OQo6IGgyO7lweNMdAfjpU/edit" />
 
 ## Ascension Passives
 

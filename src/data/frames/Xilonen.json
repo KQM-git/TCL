@@ -1,0 +1,124 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 18,
+        "hitlag": 0.03,
+        "next_na": 20,
+        "ca": 26,
+        "walk": 34
+    },
+    {
+        "name": "N2",
+        "hitmark": [16, 32],
+        "hitlag": [0.03, 0.03],
+        "next_na": 46,
+        "ca": 39,
+        "walk": 57
+    },
+    {
+        "name": "N3",
+        "hitmark": 22,
+        "hitlag": 0.06,
+        "next_na": 57,
+        "walk": 70
+    }],
+    "NA (in Skill)": [{
+        "name": "N1",
+        "hitmark": 17,
+        "hitlag": 0.03,
+        "next_na": 20,
+        "walk": 44
+    },
+    {
+        "name": "N2",
+        "hitmark": 17,
+        "hitlag": 0.03,
+        "next_na": 28,
+        "walk": 48
+    },
+    {
+        "name": "N3",
+        "hitmark": 22,
+        "hitlag": 0.03,
+        "next_na": 30,
+        "walk": 50
+    },
+    {
+        "name": "N4",
+        "hitmark": 32,
+        "hitlag": 0.06,
+        "next_na": 68,
+        "walk": 69
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 23,
+        "hitlag": 0,
+        "n1": 41,
+        "skill": 41,
+        "burst": 40,
+        "walk": 42,
+        "swap": 27
+    },
+    "Plunge": [{
+        "name": "Low Plunge",
+        "hitmark": 44,
+        "n1": 59,
+        "skill": 59,
+        "burst": 58,
+        "walk": 74,
+        "dash": 47,
+        "jump": 75,
+        "swap": 60
+    },
+    {
+        "name": "High Plunge",
+        "hitmark": 47,
+        "n1": 62,
+        "skill": 60,
+        "burst": 61,
+        "walk": 75,
+        "dash": 47,
+        "jump": 73,
+        "swap": 61
+    },
+    {
+        "name": "High Plunge (in Skill)",
+        "hitmark": 36,
+        "n1": 55,
+        "skill": 56,
+        "burst": 55,
+        "walk": 66,
+        "dash": 39,
+        "jump": 77,
+        "swap": 57
+    }],
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 6,
+        "n1": 19,
+        "skill": 65,
+        "burst": 20,
+        "walk": 20,
+        "dash": 15,
+        "jump": 15,
+        "swap": 19,
+        "notes": "CD: When Nightsoul's Blessing ends"
+    },
+    "Burst": {
+        "name": "Cast (Skill, Follow-Up Beats)",
+        "hitmark": [96, 128, 164],
+        "n1": 95,
+        "skill": 94,
+        "walk": 101,
+        "dash": 95,
+        "jump": 94,
+        "swap": 92,
+        "cd": 0,
+        "energy": 16,
+        "notes": [
+        "Ebullient Rhythm heals at 185f, 274f, 362f, 450f, 539f, 627f, 716f, 805f",
+        "N1 is available at 93f in Nightsoul's Blessing"
+        ]
+    }
+}

@@ -107,21 +107,32 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
+<!--
+frames are from https://docs.google.com/spreadsheets/d/1H-AkUNbvgXf4gkk6vUGZXieEVNV72mvmBnDAkFyEbhI/edit and https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Flowfire_Blade
+Nightsoul Point Consumption is 7/s in the datamine and KQMsim, 7.5/s on the wiki, needs in-game testing
 -->
+
+| Attribute      | Blazing Threshold \(Tap\)   | Hold DMG                    | Scorching Threshold \(Hold\) |
+| :------------- | :-------------------------- | :-------------------------- | :--------------------------- |
+| DMG \(T9%\)    | 47.74%                      | 167.96%                     | 138.45%                      |
+| Particles      | 1 \(-\) \(2.9s ICD\)        | -                           | 1 \(-\) \(2.9s ICD\)         |
+| GU             | 1U                          | 1U                          | 1U                           |
+| ICD            | Standard                    | Standard                    | Standard                     |
+| Damage Element | Pyro                        | Pyro                        | Pyro                         |
+| Damage Type    | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\)  |
+| Interval       | 1.1s                        | -                           | 3s                           |
+| Duration       | 12s \(maximum\)             | -                           | 12s \(maximum\)              |
+| CD             | 18s                         | 18s                         | -                            |
+| Poise Damage   | 25                          | 60                          | 40                           |
+| Impulse Type   | 2                           | 2                           | 2                            |
+
+| Attribute                   | Nightsoul's Blessing       |
+| :-------------------------- | :------------------------- |
+| Nightsoul Points            | 42 per Skill use, up to 80 |
+| Nightsoul Point Consumption | 7/s                        |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -136,21 +147,20 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute               | Burst                       |
+| :---------------------- | :-------------------------- |
+| DMG \(T9%\)             | 726.24%                     |
+| GU                      | 1U                          |
+| ICD                     | None                        |
+| Damage Element          | Pyro                        |
+| Damage Type             | Burst \(Nightsoul-aligned\) |
+| Nightsoul Points Gained | 7/s for 4s                  |
+| Energy Cost             | 70                          |
+| Cooldown                | 18s                         |
+| Poise Damage            | 100                         |
+| Impulse Type            | 3                           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -170,11 +180,12 @@ import Frames from '@site/src/components/char/Frames'
 import commonFrames from '@site/src/data/frames/Traveler_(Common).json'
 
 <Frames data={commonFrames} />
-<!--
+
 ### Pyro
-import anemoFrames from '@site/src/data/frames/Traveler_(Pyro).json'
-<Frames data={anemoFrames} />
--->
+
+import pyroFrames from '@site/src/data/frames/Traveler_(Pyro).json'
+
+<Frames data={pyroFrames} source="https://docs.google.com/spreadsheets/d/1H-AkUNbvgXf4gkk6vUGZXieEVNV72mvmBnDAkFyEbhI/edit" />
 
 ## Ascension Passives
 

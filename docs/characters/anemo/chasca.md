@@ -43,61 +43,37 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1B8aZztSooNweTLe5VXG9KALMEGRn_xJHhAmRoC1v4pc/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Phantom_Feather_Flurry
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 88.20%    | 17     | 311.29%/s | 16.7         | 1            |
+| 2-Hit  | 81.92%    | 19     | 258.69%/s | 15.6         | 1            |
+| 3-Hit  | 54.56% ×2 | 36     | 181.87%/s | 10.35 ×2     | 1            |
+| 4-Hit  | 46.79% ×3 | 73     | 115.37%/s | 8.9 ×3       | 1            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              | 2 + 6        |
-| N1C    |           |        |      | -            | -            |
--->
+<!-- Aimed Shot frames are Aimed Shot -> Walk, Aimed Shot -> N1 is not in the sheet -->
 
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |           |        |      | 60           | 2            |
-| Final DMG    |           |        |      | 120          | 5            |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  | Poise Damage        | Impulse Type      |
-| :------------ | :-------- | :----- | :--- | :-- | :------------------ | :---------------- |
-| Aimed Shot    |           |        |      | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged |           |        |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
--->
+| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage        | Impulse Type      |
+| :----------------------- | :-------- | :----- | :-------- | :-- | :--- | :------------------ | :---------------- |
+| Aimed Shot               | 80.58%    | 26     | 185.95%/s | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
+| Fully-Charged Aimed Shot | 210.80%   | 96     | 131.75%/s | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 104.41%   | 10           | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 2            |
+| High Plunge DMG | 260.76%   | 100          | 3            |
 
 </div>
 
@@ -112,21 +88,24 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute      | Resonance                   | Multitarget Fire \(Tap\)     | Shadowhunt Shell              | Shining Shadowhunt Shell               |
+| :------------- | :-------------------------- | :--------------------------- | :---------------------------- | :------------------------------------- |
+| DMG \(T9%\)    | 102.00%                     | 61.20%                       | 82.96%                        | 283.17%                                |
+| Particles      | -                           | -                            | -                             | 5 \(-\), once per Nightsoul's Blessing |
+| GU             | 1U                          | 1U                           | 1U                            | 1U                                     |
+| ICD            | None                        | Standard                     | 1.5s                          | 1.5s/2 Hits                            |
+| Damage Element | Anemo                       | Anemo                        | Anemo                         | Pyro/Hydro/Cryo/Electro                |
+| Damage Type    | Skill \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | Charged \(Nightsoul-aligned\) | Charged \(Nightsoul-aligned\)          |
+| Poise Damage   | 50                          | 20                           | 20                            | 20                                     |
+| Impulse Type   | 2                           | 2                            | 2                             | 2                                      |
+
+| Attribute                   | Nightsoul's Blessing                                                                                                                            |
+| :-------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nightsoul Points            | 80                                                                                                                                              |
+| Nightsoul Point Consumption | 8/s, +13.3 per dash, 19.2/s while holding sprint, 21/s while ascending vertically, 35/s \(full\) or 15.75/s \(half\) while ascending diagonally |
+| CD                          | 6.5s, starts when Nightsoul's Blessing ends                                                                                                     |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -141,21 +120,19 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute      | Galesplitting Soulseeker Shell | Soulseeker Shell            | Radiant Soulseeker Shell    |
+| :------------- | :----------------------------- | :-------------------------- | :-------------------------- |
+| DMG \(T9%\)    | 149.60%                        | 175.78%                     | 351.56%                     |
+| GU             | 1U                             | 1U                          | 1U                          |
+| ICD            | None                           | 1.5s/2 Hits                 | 1.5s/2 Hits                 |
+| Damage Element | Anemo                          | Anemo                       | Pyro/Hydro/Cryo/Electro     |
+| Damage Type    | Burst \(Nightsoul-aligned\)    | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\) |
+| Energy Cost    | 60                             | -                           | -                           |
+| Cooldown       | 15s                            | -                           | -                           |
+| Poise Damage   | 100                            | 30                          | 30                          |
+| Impulse Type   | Air, 0, 500                    | 2                           | 2                           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -168,12 +145,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Chasca.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1B8aZztSooNweTLe5VXG9KALMEGRn_xJHhAmRoC1v4pc/edit" />
 
 ## Ascension Passives
 

@@ -1,0 +1,94 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 12,
+        "hitlag": 0,
+        "next_na": 20,
+        "walk": 33
+    },
+    {
+        "name": "N2",
+        "release": 14,
+        "hitlag": 0,
+        "next_na": 36,
+        "walk": 40
+    },
+    {
+        "name": "N3",
+        "release": 38,
+        "hitlag": 0,
+        "next_na": 82,
+        "walk": 67
+    }],
+    "CA": [{
+        "name": "Aimed Shot",
+        "release": 14,
+        "hitlag": 0,
+        "n1": 23,
+        "skill": 23,
+        "burst": 23,
+        "swap": 23,
+        "notes": "Hitlag is 0.12s if it hits a weakspot"
+    },
+    {
+        "name": "CA Lv. 1",
+        "release": 86,
+        "hitlag": 0,
+        "n1": 94,
+        "skill": 94,
+        "burst": 94,
+        "swap": 94
+    },
+    {
+        "name": "CA Lv. 1 (with Mini-Stration Bubble)",
+        "release": 103,
+        "hitlag": 0,
+        "n1": 112,
+        "skill": 112,
+        "burst": 112,
+        "swap": 112
+    }],
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": 35,
+        "n1": 39,
+        "ca": 40,
+        "burst": 41,
+        "walk": 39,
+        "cd": 16,
+        "notes": [
+            "Bubblebalm bounces every ~107f",
+            "Surging Blade hits ~39f after the Bubblebalm"
+        ]
+    },
+    {
+        "name": "Hold (Medium)",
+        "hitmark": 65,
+        "n1": 56,
+        "walk": 56,
+        "cd": 40
+    },
+    {
+        "name": "Hold (Large)",
+        "hitmark": 90,
+        "n1": 89,
+        "walk": 86,
+        "cd": 67
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [99, 124, 149, 174, 199, 224],
+        "n1": 269,
+        "skill": 271,
+        "walk": 258,
+        "dash": 122,
+        "jump": 122,
+        "swap": 245,
+        "cd": 1,
+        "energy": 5,
+        "notes": [
+        "Dash and Jump can cancel the Burst at any point after the first hit",
+        "Burst ends at 241f (426f at C4)"
+        ]
+    }
+}

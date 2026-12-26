@@ -1,0 +1,77 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 16,
+        "hitlag": 0,
+        "next_na": 34,
+        "ca": 33,
+        "walk": 38
+    },
+    {
+        "name": "N2",
+        "release": 16,
+        "hitlag": 0,
+        "next_na": 37,
+        "ca": 37,
+        "walk": 39
+    },
+    {
+        "name": "N3",
+        "release": 36,
+        "hitlag": 0,
+        "next_na": 49,
+        "ca": 50,
+        "walk": 52
+    }],
+    "CA": {
+        "name": "CA",
+        "release": 50,
+        "hitlag": 0,
+        "n1": 49,
+        "ca": 52,
+        "skill": 52,
+        "burst": 51,
+        "walk": 56,
+        "dash": 45,
+        "jump": 46,
+        "swap": 50
+    },
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 20,
+        "n1": 42,
+        "ca": 42,
+        "burst": 41,
+        "walk": 50,
+        "dash": 49,
+        "jump": 49,
+        "swap": 41,
+        "cd": 18,
+        "notes": [
+        "Shield is created at 37f",
+        "Frostfall Storm hits every ~58f"
+        ]
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 118,
+        "n1": 112,
+        "ca": 112,
+        "skill": 111,
+        "walk": 112,
+        "dash": 112,
+        "jump": 113,
+        "swap": 110,
+        "cd": 0,
+        "energy": 8,
+        "notes": "Spiritvessel Skulls spawn at ~154f and hit at ~210f"
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 20
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}
