@@ -1,0 +1,186 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 21,
+        "hitlag": 0.09,
+        "next_na": 31,
+        "ca": 31,
+        "walk": 40
+    },
+    {
+        "name": "N2",
+        "hitmark": [14, 26],
+        "hitlag": [0.05, 0.05],
+        "next_na": 42,
+        "ca": 42,
+        "walk": 50
+    },
+    {
+        "name": "N3",
+        "hitmark": [28, 33, 39],
+        "hitlag": [0, 0, 0],
+        "next_na": 46,
+        "ca": 47,
+        "walk": 59
+    },
+    {
+        "name": "N4",
+        "hitmark": 30,
+        "hitlag": 0.1,
+        "next_na": 60,
+        "ca": 61,
+        "walk": 61
+    }],
+    "NA (in Skill)": [{
+        "name": "N1",
+        "hitmark": 19,
+        "hitlag": 0.09,
+        "next_na": 23,
+        "ca": 33,
+        "walk": 39
+    },
+    {
+        "name": "N2",
+        "hitmark": 24,
+        "hitlag": 0.08,
+        "next_na": 32,
+        "ca": 35,
+        "walk": 46
+    },
+    {
+        "name": "N3",
+        "hitmark": 31,
+        "hitlag": 0.04,
+        "next_na": 35,
+        "ca": 40,
+        "walk": 50
+    },
+    {
+        "name": "N4",
+        "hitmark": 13,
+        "hitlag": 0.03,
+        "next_na": 27,
+        "ca": 29,
+        "walk": 44
+    },
+    {
+        "name": "N5",
+        "hitmark": 37,
+        "hitlag": 0,
+        "next_na": 68,
+        "ca": 64,
+        "walk": 70
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 79,
+        "hitlag": 0.15,
+        "n1": 98,
+        "ca": 98,
+        "skill": 98,
+        "walk": 98
+    },
+    "CA (in Skill)": {
+        "name": "Final hit (from the end of the spin)",
+        "hitmark": 45,
+        "hitlag": 0.04,
+        "n1": 74,
+        "walk": 73,
+        "notes": [
+        "One spin takes ~45f, the same enemy can be hit every 42f",
+        "The final hit can start 50f after the start of the Charged Attack at the earliest and 375f at the latest"
+        ]
+    },
+    "Plunge": [{
+        "name": "Low Plunge",
+        "hitmark": 37,
+        "n1": 51,
+        "ca": 52,
+        "skill": 51,
+        "burst": 51,
+        "walk": 79,
+        "dash": 37,
+        "jump": 80,
+        "swap": 62
+    },
+    {
+        "name": "Low Plunge (in Skill)",
+        "hitmark": 41,
+        "n1": 60,
+        "ca": 60,
+        "skill": 60,
+        "burst": 61,
+        "walk": 77,
+        "dash": 41,
+        "jump": 76,
+        "swap": 75
+    }],
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": 16,
+        "n1": 18,
+        "ca": 19,
+        "skill": 19,
+        "burst": 18,
+        "walk": 28,
+        "dash": 28,
+        "jump": 28,
+        "swap": 24,
+        "cd": 18
+    },
+    {
+        "name": "Hold",
+        "hitmark": 16,
+        "n1": 43,
+        "ca": 43,
+        "burst": 43,
+        "dash": 42,
+        "jump": 42,
+        "swap": 34,
+        "cd": 18
+    },
+    {
+        "name": "Recast (Ring to Flamestrider)",
+        "n1": 13,
+        "ca": 13,
+        "burst": 13,
+        "dash": 12,
+        "jump": 13,
+        "swap": 24
+    },
+    {
+        "name": "Recast (Flamestrider to Ring)",
+        "n1": 27,
+        "ca": 28,
+        "skill": 27,
+        "burst": 28,
+        "dash": 37,
+        "jump": 38,
+        "swap": 24
+    },
+    {
+        "name": "Cast (on Flamestrider)",
+        "hitmark": 16,
+        "n1": 27,
+        "ca": 27,
+        "skill": 39,
+        "burst": 27,
+        "dash": 25,
+        "jump": 27,
+        "swap": 24,
+        "cd": 18
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 106,
+        "n1": 116,
+        "ca": 117,
+        "skill": 117,
+        "walk": 141,
+        "dash": 117,
+        "jump": 117,
+        "swap": 116,
+        "cd": 0,
+        "energy": 11
+    }
+}
