@@ -1,0 +1,148 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 10,
+        "hitlag": 0,
+        "next_na": 17,
+        "walk": 27,
+        "notes": "N1 is 5f longer from neutral"
+    },
+    {
+        "name": "N2",
+        "release": 8,
+        "hitlag": 0,
+        "next_na": 19,
+        "walk": 29
+    },
+    {
+        "name": "N3",
+        "release": [14, 20],
+        "hitlag": [0, 0],
+        "next_na": 36,
+        "walk": 53
+    },
+    {
+        "name": "N4",
+        "release": 39,
+        "hitlag": 0,
+        "next_na": 73,
+        "walk": 62
+    }],
+    "NA (in Skill)": {
+        "name": "Multitarget Fire (Tap)",
+        "release": 11,
+        "hitlag": 0,
+        "next_na": 34,
+        "ca": 39,
+        "skill": 31,
+        "burst": 11,
+        "dash": 11,
+        "notes": "Add 7f of windup when not used after another Multitarget Fire (Tap)"
+    },
+    "CA": [{
+        "name": "Aimed Shot",
+        "release": 14,
+        "hitlag": 0,
+        "walk": 26,
+        "notes": "Hitlag is 0.12s if it hits a weakspot"
+    },
+    {
+        "name": "CA Lv. 1",
+        "release": 86,
+        "hitlag": 0,
+        "walk": 96
+    }],
+    "CA (in Skill)": [{
+        "name": "Load (1 to 6 Shells)",
+        "release": [21, 38, 56, 70, 91, 108],
+        "notes": [
+            "Add 11f of windup when not used after Normal Attacks, Charged Attacks, Skill or Burst",
+            "Shells hit 4f, 7f, 10f, 13f, 16f and 19f after release",
+            "Cancels are counted from release"
+        ]
+    },
+    {
+        "name": "After release",
+        "n1": 19,
+        "ca": 18,
+        "skill": 19,
+        "burst": 14,
+        "dash": 0
+    }],
+    "Plunge": {
+        "name": "Low Plunge (minimum height)",
+        "hitmark": 50,
+        "n1": 69,
+        "ca": 65,
+        "burst": 66,
+        "walk": 80,
+        "dash": 52,
+        "jump": 80,
+        "swap": 67
+    },
+    "Skill": [{
+        "name": "Cast",
+        "hitmark": 3,
+        "n1": 6,
+        "ca": 17,
+        "skill": 27,
+        "burst": 6,
+        "dash": 6,
+        "notes": [
+            "Nightsoul's Blessing lasts 586f without extra consumption",
+            "CD: When Nightsoul's Blessing ends"
+        ]
+    },
+    {
+        "name": "Recast (exits Nightsoul's Blessing)",
+        "n1": 38,
+        "ca": 38,
+        "burst": 39,
+        "walk": 38,
+        "dash": 40,
+        "jump": 40,
+        "swap": 37,
+        "notes": "Plunging Attack is available 2f after the recast"
+    }],
+    "Burst": [{
+        "name": "Cast",
+        "hitmark": 96,
+        "n1": 99,
+        "ca": 100,
+        "skill": 102,
+        "walk": 114,
+        "dash": 101,
+        "jump": 100,
+        "swap": 98,
+        "cd": 0,
+        "energy": 3,
+        "notes": "Soulseeker Shells hit at ~103f, 139f, 147f, 153f, 157f and 160f"
+    },
+    {
+        "name": "Cast (in Skill)",
+        "hitmark": 96,
+        "n1": 106,
+        "ca": 111,
+        "skill": 104,
+        "dash": 103,
+        "jump": 107,
+        "cd": 0,
+        "energy": 3
+    }],
+    "Other": [{
+        "name": "Dash",
+        "default": 22
+    },
+    {
+        "name": "Jump",
+        "default": 32
+    },
+    {
+        "name": "Dash (in Skill)",
+        "n1": 29,
+        "ca": 29,
+        "skill": 6,
+        "burst": 25,
+        "dash": 11
+    }]
+}
