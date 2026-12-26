@@ -1,0 +1,106 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 10,
+        "hitlag": 0,
+        "next_na": 17,
+        "ca": 15,
+        "walk": 19
+    },
+    {
+        "name": "N2",
+        "release": [12, 15],
+        "hitlag": [0, 0],
+        "next_na": 32,
+        "ca": 28,
+        "walk": 35
+    },
+    {
+        "name": "N3",
+        "release": 39,
+        "hitlag": 0,
+        "next_na": 60,
+        "walk": 69
+    }],
+    "CA": [{
+        "name": "Aimed Shot (0 Energy)",
+        "release": 17,
+        "hitlag": 0,
+        "n1": 26,
+        "skill": 26,
+        "burst": 26,
+        "swap": 26,
+        "notes": [
+            "Hitlag is 0.12s if it hits a weakspot",
+            "Aimed Shot is not possible with more than 0 Energy at A1"
+        ]
+    },
+    {
+        "name": "CA Lv. 1",
+        "release": 74,
+        "hitlag": 0,
+        "n1": 83,
+        "skill": 83,
+        "burst": 83,
+        "swap": 83
+    },
+    {
+        "name": "CA Lv. 1 (A1, above 0 Energy)",
+        "release": 15,
+        "hitlag": 0,
+        "n1": 24,
+        "skill": 24,
+        "burst": 24,
+        "swap": 24
+    },
+    {
+        "name": "CA Lv. 2",
+        "release": 368,
+        "hitlag": 0,
+        "n1": 379,
+        "skill": 379,
+        "burst": 379,
+        "swap": 379
+    },
+    {
+        "name": "CA Lv. 2 (A1, 20 Energy)",
+        "release": 29,
+        "hitlag": 0,
+        "n1": 37,
+        "skill": 37,
+        "burst": 37,
+        "swap": 37
+    }],
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 13,
+        "n1": 28,
+        "ca": 38,
+        "skill": 32,
+        "burst": 28,
+        "walk": 25,
+        "dash": 27,
+        "jump": 27,
+        "swap": 30,
+        "cd": 10
+    },
+    "Burst": {
+        "name": "Cast",
+        "n1": 53,
+        "skill": 51,
+        "walk": 41,
+        "dash": 46,
+        "jump": 42,
+        "swap": 45,
+        "cd": 0,
+        "energy": 7
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}
