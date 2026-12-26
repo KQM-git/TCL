@@ -43,61 +43,33 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1ZeZ9wSU_sicb6rmPEPPEq47SEFRi-e-lsF8Te4Ri_BQ/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Pure_Heart,_Pure_Dreams
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 88.87%    | 18     | 296.23%/s | 1U  | Standard | 9.80         | 1            |
+| 2-Hit  | 79.75%    | 37     | 129.32%/s | 1U  | Standard | 8.80         | 1            |
+| 3-Hit  | 121.33%   | 73     | 99.72%/s  | 1U  | Standard | 13.38        | 1            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              | 2 + 6        |
-| N1C    |           |        |      | -            | -            |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |           |        |      | 60           | 2            |
-| Final DMG    |           |        |      | 120          | 5            |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  | Poise Damage        | Impulse Type      |
-| :------------ | :-------- | :----- | :--- | :-- | :------------------ | :---------------- |
-| Aimed Shot    |           |        |      | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged |           |        |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
+| CA     | 221.00%   | 62     | 213.87%/s | 50           | 1U  | None | 90           | 1            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
@@ -112,21 +84,23 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute                       | Skill DMG                                       | Continuous Attack                               |
+| :------------------------------ | :---------------------------------------------- | :---------------------------------------------- |
+| DMG \(T9%\)                     | 98.16%                                          | 76.35%                                          |
+| Swirl DMG Bonus \(T9%\)         | 42% per 100 EM                                  | 42% per 100 EM                                  |
+| Stellar Swirl DMG Bonus \(T9%\) | 4.2% per 100 EM                                 | 4.2% per 100 EM                                 |
+| Particles                       | 1 \(-\) per hit \(0.5s ICD\), up to 4 per Skill | 1 \(-\) per hit \(0.5s ICD\), up to 4 per Skill |
+| GU                              | 1U                                              | 1U                                              |
+| ICD                             | None                                            | 1.2s                                            |
+| Damage Element                  | Anemo                                           | Anemo                                           |
+| Damage Type                     | Skill                                           | Skill                                           |
+| Interval                        | -                                               | 0.73s                                           |
+| Duration                        | -                                               | 5s                                              |
+| CD                              | 15s                                             | -                                               |
+| Poise Damage                    | 30                                              | 20                                              |
+| Impulse Type                    | 2                                               | 2                                               |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -141,21 +115,22 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute       | Burst   | Munen Shockwave                      |
+| :-------------- | :------ | :----------------------------------- |
+| DMG \(T9%\)     | 159.94% | 119.95%                              |
+| Healing \(T9%\) | -       | 221.95% EM + 640, doubled for Mizuki |
+| GU              | 2U      | 1U                                   |
+| ICD             | None    | Standard                             |
+| Damage Element  | Anemo   | Anemo                                |
+| Damage Type     | Burst   | Burst                                |
+| Energy Cost     | 60      | -                                    |
+| Interval        | -       | 1.5s                                 |
+| Duration        | -       | 12s                                  |
+| Cooldown        | 15s     | -                                    |
+| Poise Damage    | 100     | 30                                   |
+| Impulse Type    | 5       | 2                                    |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -168,12 +143,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Yumemizuki_Mizuki.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1ZeZ9wSU_sicb6rmPEPPEq47SEFRi-e-lsF8Te4Ri_BQ/edit" />
 
 ## Ascension Passives
 
