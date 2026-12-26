@@ -1,0 +1,89 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 15,
+        "hitlag": 0.03,
+        "next_na": 21,
+        "ca": 21,
+        "walk": 32
+    },
+    {
+        "name": "N2",
+        "hitmark": 12,
+        "hitlag": 0.03,
+        "next_na": 20,
+        "ca": 21,
+        "walk": 34
+    },
+    {
+        "name": "N3",
+        "hitmark": [14, 15],
+        "hitlag": [0.06, 0.06],
+        "next_na": 39,
+        "ca": 39,
+        "walk": 47
+    },
+    {
+        "name": "N4",
+        "hitmark": 21,
+        "hitlag": 0.09,
+        "next_na": 71,
+        "walk": 61
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": [10, 10],
+        "hitlag": [0, 0],
+        "n1": 67,
+        "skill": 42,
+        "burst": 42,
+        "walk": 42,
+        "dash": 10,
+        "jump": 10,
+        "swap": 42
+    },
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": 27,
+        "n1": 32,
+        "skill": 36,
+        "burst": 32,
+        "dash": 31,
+        "jump": 29,
+        "swap": 31,
+        "cd": 23
+    },
+    {
+        "name": "Hold",
+        "hitmark": 28,
+        "n1": 35,
+        "skill": 37,
+        "burst": 35,
+        "walk": 54,
+        "dash": 33,
+        "jump": 32,
+        "swap": 33,
+        "cd": 21
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 30,
+        "n1": 53,
+        "skill": 52,
+        "walk": 55,
+        "dash": 51,
+        "jump": 51,
+        "swap": 52,
+        "cd": 0,
+        "energy": 8,
+        "notes": "Shield is created at 31f"
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}
