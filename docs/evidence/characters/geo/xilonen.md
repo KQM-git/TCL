@@ -9,6 +9,21 @@
 ## Attack Mechanics
 
 ## Skill Mechanics
+### Xilo Gets Skill Cd After Nightsoul Transmission And Entering Dialogue
+
+**By:** @staryy_  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2026-12-26" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/xilo-gets-skill-cd-after-nightsoul-transmission-and-entering-dialogue)
+
+**Finding:**  
+Using Nightsoul transmission on Xilonen and entering dialogue puts her Elemental Skill cooldown when it shouldn't  
+  
+**Evidence:**  
+[Youtube](https://www.youtube.com/watch?v=FQzk_NqcvbI)  
+  
+**Significance:**  
+Reevaluates our understanding of Xilonen's strengths
 
 ## Burst Mechanics
 

@@ -110,9 +110,9 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Using Nightsoul transmission on Xilonen and entering dialogue puts her Elemental Skill cooldown when it shouldn't.  
 
 </TabItem>
 
