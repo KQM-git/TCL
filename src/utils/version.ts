@@ -1,59 +1,67 @@
-const exceptions = new Map<number, number>()
-exceptions.set(0, 1.0)
-exceptions.set(getWeeksSinceLaunch("2021-07-21"), 2.0)
-exceptions.set(getWeeksSinceLaunch("2022-05-31"), 2.7) // 2.6 was extended
-exceptions.set(getWeeksSinceLaunch("2022-07-13"), 2.8) // Resync to Wednesday
-exceptions.set(getWeeksSinceLaunch("2022-08-24"), 3.0)
-exceptions.set(getWeeksSinceLaunch("2022-09-28"), 3.1) // 5 week schedule
-exceptions.set(getWeeksSinceLaunch("2022-11-02"), 3.2) // 5 week schedule
-exceptions.set(getWeeksSinceLaunch("2022-12-07"), 3.3) // 5 week schedule
-exceptions.set(getWeeksSinceLaunch("2023-08-16"), 4.0)
-exceptions.set(getWeeksSinceLaunch("2024-08-28"), 5.0)
-exceptions.set(getWeeksSinceLaunch("2025-09-10"), 6.0)
+const LAUNCH_DATE = "2020-09-30"
+const DAYS_PER_RELEASE = 42
 
-const namedVersions = new Map<string, string>()
-namedVersions.set("6.0", "Luna I")
-namedVersions.set("6.1", "Luna II")
-namedVersions.set("6.2", "Luna III")
-namedVersions.set("6.3", "Luna IV")
-namedVersions.set("6.4", "Luna V")
-namedVersions.set("6.5", "Luna VI")
-namedVersions.set("6.6", "Luna VII")
-namedVersions.set("6.7", "Luna VIII")
+// Releases that break the 6-week, +0.1 pattern.
+// Versions are in tenths (27 = 2.7) to avoid floating-point errors.
+// Must stay in chronological order.
+const exceptions: ReadonlyArray<readonly [date: string, tenths: number]> = [
+  [LAUNCH_DATE, 10],
+  ["2021-07-21", 20],
+  ["2022-05-31", 27], // 2.6 was extended
+  ["2022-07-13", 28], // Resync to Wednesday
+  ["2022-08-24", 30],
+  ["2022-09-28", 31], // 5 week schedule
+  ["2022-11-02", 32], // 5 week schedule
+  ["2022-12-07", 33], // 5 week schedule
+  ["2023-08-16", 40],
+  ["2024-08-28", 50],
+  ["2025-09-10", 60],
+  ["2026-08-12", 70],
+]
+
+const namedVersions = new Map<string, string>([
+  ["6.0", "Luna I"],
+  ["6.1", "Luna II"],
+  ["6.2", "Luna III"],
+  ["6.3", "Luna IV"],
+  ["6.4", "Luna V"],
+  ["6.5", "Luna VI"],
+  ["6.6", "Luna VII"],
+  ["6.7", "Luna VIII"],
+])
+
+export function getWeeksSinceLaunch(date: string): number {
+  const ms = new Date(date).getTime() - new Date(LAUNCH_DATE).getTime()
+  return ms / (7 * 24 * 3600 * 1000)
+}
 
 export function getVersionNumber(weeksSinceLaunch: number): number {
-  let [lowerWeek, lowerVersion] = [0, 1.0]
+  // The epsilon guards against 41.9999999 flooring to 41
+  const day = Math.floor(weeksSinceLaunch * 7 + 1e-6)
 
-  for (const [weeks, version] of exceptions.entries()) {
-    if (weeks > weeksSinceLaunch) {
-      const interpolated = lowerVersion + (weeksSinceLaunch - lowerWeek) / 60
-      // console.log(weeksSinceLaunch, interpolated, [lowerWeek, lowerVersion], [weeks, version])
-      if (interpolated > version) {
-        // Next version is higher than interpolated date, return last week version - 0.1
-        return lowerVersion + (weeks - lowerWeek) / 60 - 0.1
-      }
+  let lowerDay = 0
+  let lowerTenths = 10
+  let cap = Infinity
 
-      return interpolated
+  for (const [date, tenths] of exceptions) {
+    const exceptionDay = Math.round(getWeeksSinceLaunch(date) * 7)
+    if (exceptionDay > day) {
+      cap = tenths - 1 // never reach the next exception early
+      break
     }
-
-    [lowerWeek, lowerVersion] = [weeks, version]
+    lowerDay = exceptionDay
+    lowerTenths = tenths
   }
 
-  // Extrapolated
-  return lowerVersion + (weeksSinceLaunch - lowerWeek) / 60
+  const releases = Math.floor((day - lowerDay) / DAYS_PER_RELEASE)
+  return Math.min(lowerTenths + releases, cap) / 10
 }
 
 export function version(date: string): string {
   const weeksSinceLaunch = getWeeksSinceLaunch(date)
-  // console.log(date, weeksSinceLaunch)
+  if (Number.isNaN(weeksSinceLaunch)) throw new Error(`Invalid date: ${date}`)
   if (weeksSinceLaunch < 0) return "1.0"
-  let versionString = (Math.floor(getVersionNumber(weeksSinceLaunch) * 10) / 10).toFixed(1)
-  if (namedVersions.has(versionString)) {
-    return namedVersions.get(versionString)!
-  }
-  return versionString
-}
 
-export function getWeeksSinceLaunch(date: string): number {
-  return (new Date(date).getTime() - new Date("2020-09-30").getTime()) / (24 * 7 * 3600 * 1000)
+  const versionString = getVersionNumber(weeksSinceLaunch).toFixed(1)
+  return namedVersions.get(versionString) ?? versionString
 }
