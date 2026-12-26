@@ -13,6 +13,29 @@ search: false
 * Frame data - [Google Sheets](https://docs.google.com/spreadsheets/d/1uS_n16mlfdfzjBiVG3w6TmR9H7YqSSFOoyox_9bn-Kk/edit?usp=sharing) - Kolibri\#7675
 * Burst frame data [Google Sheets](https://docs.google.com/spreadsheets/d/1zCwdd6_KYFqMD4OQ_llGLdDshoZTu_1pmAMysxGDQvs/edit?usp=sharing) - Kolibri\#7675
 
+## Skill Mechanics
+### Qiqi's Skill ICD changes
+**By:** @nickjr  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2026-07-05" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/ticketlink)  
+
+**Finding:** Qiqi's Elemental Skill cast damage no longer shares its ICD with her Herald of Frost hits, even when her new Seven Sacred Treasures passive is still locked.
+
+**Evidence:** Qiqi in Luna VIII with new passive still locked: [video](https://youtu.be/z_vI-DiBirU) (footage from a friend)
+Skill cast at 0:28, both the initial skill cast and her first Herald hit decrease the seed's GU.
+
+Qiqi no later than July 2023: [video](https://www.youtube.com/watch?v=eVAeLqfaKFY) (no idea who this is, but thanks to them lol)
+Skill cast at 0:08 Melts, first and third Herald hit both crit for 1618 dmg, second Herald hit crits for 2888 dmg. Herald hits should be the same damage without reactions and if they're all crits or they're all non-crits
+
+Discovered via datamining help from @f99shi, see image
+
+![https://i.imgur.com/rdvtDTy.png](https://i.imgur.com/rdvtDTy.png)
+
+**Significance:** Qiqi's Cryo application has been shifted forward (in the direction of frontloading app). If any teams were relying on unbuffed Qiqi to clear an aura, they can now run tighter rotations, I guess.
+
+On a meta level, this is also noteworthy because it's a change to the base kit, which very rarely happens (Zhongli, Venti, Klee, and attempted with Yae Miko and Neuvillette) 
+
 ## Burst Mechanics
 
 ### Talisman Healing Conditions
