@@ -1,0 +1,93 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0.06,
+        "next_na": 20,
+        "ca": 20,
+        "walk": 28
+    },
+    {
+        "name": "N2",
+        "hitmark": 16,
+        "hitlag": 0.06,
+        "next_na": 19,
+        "ca": 22,
+        "walk": 32
+    },
+    {
+        "name": "N3",
+        "hitmark": 33,
+        "hitlag": 0.06,
+        "next_na": 40,
+        "ca": 46,
+        "walk": 49
+    },
+    {
+        "name": "N4",
+        "hitmark": 34,
+        "hitlag": 0.09,
+        "next_na": 70,
+        "walk": 71
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 26,
+        "hitlag": 0.09,
+        "n1": 39,
+        "skill": 42,
+        "burst": 39,
+        "walk": 50,
+        "swap": 47
+    },
+    "Plunge": [{
+        "name": "Low Plunge",
+        "hitmark": 44,
+        "n1": 61,
+        "skill": 60,
+        "burst": 60,
+        "walk": 75,
+        "dash": 76,
+        "jump": 78,
+        "swap": 73
+    },
+    {
+        "name": "High Plunge",
+        "hitmark": 46,
+        "n1": 63,
+        "skill": 64,
+        "burst": 61,
+        "walk": 78,
+        "dash": 79,
+        "jump": 79,
+        "swap": 74
+    }],
+    "Skill": {
+        "name": "Cast (Skill, Spiritbreath Thorn)",
+        "hitmark": [37, 62],
+        "n1": 28,
+        "burst": 24,
+        "walk": 37,
+        "dash": 23,
+        "jump": 24,
+        "swap": 34,
+        "notes": [
+        "Lumidouce Case spawns at 16f",
+        "Lumidouce Case attacks every 89f, the 2nd hit at Level 2 lands 18f after the 1st"
+        ]
+    },
+    "Burst": {
+        "name": "Cast",
+        "n1": 108,
+        "skill": 111,
+        "walk": 96,
+        "dash": 97,
+        "jump": 98,
+        "swap": 105,
+        "cd": 0,
+        "energy": 9,
+        "notes": [
+        "Level 3 Lumidouce Case spawns at 96f and turns back into the previous Case at 306f"
+        ]
+    }
+}
