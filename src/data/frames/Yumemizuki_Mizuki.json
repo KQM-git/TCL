@@ -1,0 +1,85 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 7,
+        "hitlag": 0,
+        "next_na": 18,
+        "ca": 20,
+        "skill": 10,
+        "burst": 9,
+        "walk": 34,
+        "dash": 10,
+        "jump": 10,
+        "swap": 13
+    },
+    {
+        "name": "N2",
+        "release": 19,
+        "hitlag": 0,
+        "next_na": 37,
+        "ca": 36,
+        "skill": 21,
+        "burst": 20,
+        "walk": 38,
+        "dash": 21,
+        "jump": 21,
+        "swap": 21
+    },
+    {
+        "name": "N3",
+        "release": 37,
+        "hitlag": 0,
+        "next_na": 73,
+        "ca": 98,
+        "skill": 41,
+        "burst": 40,
+        "walk": 72,
+        "dash": 42,
+        "jump": 41,
+        "swap": 41
+    }],
+    "CA": {
+        "name": "CA",
+        "release": 39,
+        "hitlag": 0,
+        "n1": 62,
+        "ca": 62,
+        "skill": 62,
+        "burst": 60,
+        "walk": 81,
+        "dash": 37,
+        "jump": 37,
+        "swap": 64,
+        "notes": "Includes ~13f of windup"
+    },
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 2,
+        "skill": 50,
+        "burst": 34,
+        "swap": 30,
+        "cd": 23,
+        "notes": "Continuous Attacks are released every ~44f"
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 93,
+        "n1": 93,
+        "ca": 92,
+        "skill": 93,
+        "walk": 92,
+        "dash": 91,
+        "jump": 93,
+        "swap": 94,
+        "cd": 1,
+        "energy": 4
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 20
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}
