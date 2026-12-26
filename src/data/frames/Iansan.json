@@ -1,0 +1,77 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 14,
+        "hitlag": 0.01,
+        "next_na": 21,
+        "ca": 21,
+        "walk": 27
+    },
+    {
+        "name": "N2",
+        "hitmark": 7,
+        "hitlag": 0.06,
+        "next_na": 25,
+        "ca": 25,
+        "walk": 31
+    },
+    {
+        "name": "N3",
+        "hitmark": 22,
+        "hitlag": 0,
+        "next_na": 53,
+        "walk": 55
+    }],
+    "CA": [{
+        "name": "CA",
+        "hitmark": 21,
+        "hitlag": 0,
+        "n1": 52,
+        "skill": 51,
+        "burst": 50,
+        "walk": 55,
+        "swap": 49
+    },
+    {
+        "name": "Swift Stormflight",
+        "hitmark": 25,
+        "hitlag": 0.05,
+        "n1": 32,
+        "burst": 24,
+        "walk": 33,
+        "dash": 30,
+        "jump": 27,
+        "swap": 31
+    }],
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 9,
+        "n1": 32,
+        "skill": 137,
+        "burst": 31,
+        "walk": 38,
+        "dash": 27,
+        "jump": 32,
+        "swap": 33,
+        "notes": [
+        "Nightsoul's Blessing starts at 3f",
+        "Skill -> Skill exits Nightsoul's Blessing"
+        ]
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 38,
+        "n1": 43,
+        "skill": 42,
+        "walk": 45,
+        "dash": 44,
+        "jump": 43,
+        "swap": 41,
+        "cd": 0,
+        "energy": 6
+    },
+    "Other": {
+        "name": "Jump",
+        "default": 29
+    }
+}
