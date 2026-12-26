@@ -36,8 +36,8 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1jFoJ_Xyz5iidLfE4RnGotElXWZc8HivfQkYO3Na6RSM/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data, checked against https://genshin-impact.fandom.com/wiki/Cooling_Treatment
 -->
 
 | String | Talent 9% | Frames | MV/s      | GU | ICD      | Poise Damage | Impulse Type |
@@ -138,7 +138,7 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 import charFrames from '@site/src/data/frames/Mualani.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1jFoJ_Xyz5iidLfE4RnGotElXWZc8HivfQkYO3Na6RSM/edit" />
 
 ## Ascension Passives
 
