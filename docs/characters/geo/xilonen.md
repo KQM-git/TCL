@@ -116,9 +116,9 @@ the wiki lists 52 poise damage for Blade Roller 2-Hit and impulse type 3 for bot
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Using Nightsoul transmission on Xilonen and entering dialogue puts her Elemental Skill cooldown when it shouldn't.  
 
 </TabItem>
 
