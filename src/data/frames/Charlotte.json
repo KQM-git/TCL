@@ -1,0 +1,130 @@
+{
+    "NA": [
+        {
+            "name": "N1",
+            "hitmark": 13,
+            "next_na": 23,
+            "ca": 25,
+            "skill": 5,
+            "burst": 5,
+            "dash": 5,
+            "jump": 6,
+            "walk": 32,
+            "swap": 12
+        },
+        {
+            "name": "N2",
+            "hitmark": 25,
+            "next_na": 35,
+            "ca": 26,
+            "skill": 15,
+            "burst": 17,
+            "dash": 16,
+            "jump": 16,
+            "walk": 45,
+            "swap": 16
+        },
+        {
+            "name": "N3",
+            "hitmark": 31,
+            "next_na": 74,
+            "ca": 66,
+            "skill": 14,
+            "burst": 7,
+            "dash": 8,
+            "jump": 7,
+            "walk": 70,
+            "swap": 4
+        }
+    ],
+    "CA": {
+        "name": "CA",
+        "hitmark": 67,
+        "n1": 79,
+        "ca": 84,
+        "skill": 71,
+        "burst": 71,
+        "dash": 21,
+        "jump": 21,
+        "walk": 74,
+        "swap": 60
+    },
+    "Skill": [
+        {
+            "name": "Tap",
+            "hitmark": 31,
+            "n1": 42,
+            "ca": 49,
+            "skill": 48,
+            "burst": 42,
+            "dash": 42,
+            "jump": 42,
+            "walk": 42,
+            "swap": 41,
+            "cd": 29
+        },
+        {
+            "name": "Hold",
+            "hitmark": 111,
+            "n1": 132,
+            "ca": 132,
+            "skill": 130,
+            "burst": 130,
+            "dash": 137,
+            "jump": 137,
+            "walk": 136,
+            "swap": 134,
+            "cd": 110
+        }
+    ],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 53,
+        "n1": 68,
+        "ca": 68,
+        "skill": 69,
+        "dash": 57,
+        "jump": 58,
+        "walk": 70,
+        "swap": 68,
+        "cd": 0,
+        "energy": 7,
+        "notes": "The Kamera hits are at 95, 119, 143, 166, 179, 203, 226 and 249 frames"
+    },
+    "Plunge": [
+        {
+            "name": "Low Plunge",
+            "hitmark": 44,
+            "n1": 57,
+            "ca": 56,
+            "skill": 57,
+            "burst": 56,
+            "dash": 44,
+            "jump": 65,
+            "walk": 64,
+            "swap": 48
+        },
+        {
+            "name": "High Plunge",
+            "hitmark": 46,
+            "n1": 59,
+            "ca": 58,
+            "skill": 58,
+            "burst": 59,
+            "dash": 46,
+            "jump": 67,
+            "walk": 66,
+            "swap": 50
+        }
+    ],
+    "Other": [
+        {
+            "name": "Dash",
+            "default": 20
+        },
+        {
+            "name": "Jump",
+            "default": 31
+        }
+    ]
+}
