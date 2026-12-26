@@ -51,61 +51,34 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1TzEFkSrn0vZ08hBKUMvazkP1A1N82ZQBYrnV3lnvICU/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Favonius_Bladework_-_Ritual
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 80.00%          | 21     | 228.57%/s | 45.60        | 3            |
+| 2-Hit  | 73.67%          | 20     | 221.01%/s | 42.00        | 3            |
+| 3-Hit  | 43.62% + 53.31% | 39     | 149.12%/s | 27.60 ×2     | 3            |
+| 4-Hit  | 120.63%         | 71     | 101.94%/s | 68.70        | 4            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              | 2 + 6        |
-| N1C    |           |        |      | -            | -            |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |           |        |      | 60           | 2            |
-| Final DMG    |           |        |      | 120          | 5            |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  | Poise Damage        | Impulse Type      |
-| :------------ | :-------- | :----- | :--- | :-- | :------------------ | :---------------- |
-| Aimed Shot    |           |        |      | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged |           |        |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
--->
+| String | Talent 9%        | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :--------------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 73.26% + 101.17% | 67     | 156.21%/s | 20           | 60 ×2        | 2 + 6        |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
@@ -120,21 +93,19 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute      | Skill   |
+| :------------- | :------ |
+| DMG \(T9%\)    | 395.76% |
+| Particles      | 3 \(-\) |
+| GU             | 1U      |
+| ICD            | None    |
+| Damage Element | Hydro   |
+| Damage Type    | Skill   |
+| CD             | 9s      |
+| Poise Damage   | 80      |
+| Impulse Type   | 7       |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -149,21 +120,21 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute                 | Burst                                     |
+| :------------------------ | :---------------------------------------- |
+| DMG \(T9%\)               | 690.88%                                   |
+| Shield Absorption \(T9%\) | 5.71% Max HP + 658 \(250% against Hydro\) |
+| GU                        | 2U                                        |
+| ICD                       | None                                      |
+| Damage Element            | Hydro                                     |
+| Damage Type               | Burst                                     |
+| Energy Cost               | 60                                        |
+| Duration                  | 12s                                       |
+| Cooldown                  | 15s                                       |
+| Poise Damage              | 100                                       |
+| Impulse Type              | 4                                         |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -176,12 +147,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Dahlia.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1TzEFkSrn0vZ08hBKUMvazkP1A1N82ZQBYrnV3lnvICU/edit" />
 
 ## Ascension Passives
 
