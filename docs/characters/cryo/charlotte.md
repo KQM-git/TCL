@@ -122,14 +122,12 @@ import Skill from '@site/src/components/char/Skill'
 </TabItem>
 </Tabs>
 
-<!--
 ## Frames
 
 import charFrames from '@site/src/data/frames/Charlotte.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1gsiYO73cL5Xr7ZZa5FOK4p9hj7uDPo9Vlhq2TYsn2hY/edit" />
 
 ## Ascension Passives
 

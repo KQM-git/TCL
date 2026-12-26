@@ -1,0 +1,101 @@
+{
+    "NA": [
+        {
+            "name": "N1",
+            "hitmark": 25,
+            "hitlag": 0.1,
+            "next_na": 30,
+            "walk": 39
+        },
+        {
+            "name": "N2",
+            "hitmark": 18,
+            "hitlag": 0.09,
+            "next_na": 32,
+            "walk": 46
+        },
+        {
+            "name": "N3",
+            "hitmark": 34,
+            "hitlag": 0.12,
+            "next_na": 79,
+            "walk": 86
+        },
+        {
+            "name": "N4",
+            "hitmark": 48,
+            "hitlag": 0.12,
+            "next_na": 87,
+            "walk": 89
+        }
+    ],
+    "Skill": {
+        "name": "Cast",
+        "plunge": 23,
+        "n1": 63,
+        "burst": 64,
+        "dash": 64,
+        "jump": 62,
+        "walk": 62,
+        "swap": 63,
+        "cd": 4
+    },
+    "Skill Plunge": {
+        "name": "Special Plunge",
+        "hitmark": 32,
+        "n1": 51,
+        "skill": 52,
+        "burst": 52,
+        "dash": 30,
+        "jump": 99,
+        "walk": 74,
+        "swap": 69
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 60,
+        "n1": 63,
+        "skill": 63,
+        "dash": 66,
+        "jump": 65,
+        "walk": 63,
+        "swap": 77,
+        "cd": 0,
+        "energy": 7,
+        "notes": "The first Man Chai pickup is around 159 frames after the start of the Burst"
+    },
+    "Plunge": [
+        {
+            "name": "Low Plunge",
+            "hitmark": 43,
+            "n1": 56,
+            "skill": 56,
+            "burst": 56,
+            "dash": 43,
+            "jump": 84,
+            "walk": 84,
+            "swap": 67
+        },
+        {
+            "name": "High Plunge",
+            "hitmark": 46,
+            "n1": 58,
+            "skill": 57,
+            "burst": 57,
+            "dash": 46,
+            "jump": 87,
+            "walk": 86,
+            "swap": 69
+        }
+    ],
+    "Other": [
+        {
+            "name": "Dash",
+            "default": 21
+        },
+        {
+            "name": "Jump",
+            "default": 32
+        }
+    ]
+}
