@@ -11,7 +11,7 @@
 ## Skill Mechanics
 
 ### Mualani's Nightsoul Transmission Time Limit
-**By:** @nickjr 
+**By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-08-30" />  
 **Finding:**  
@@ -24,7 +24,7 @@ Mualani's Nightsoul Transmission has either no time limit or a pretty high time 
 Night Realm's Gift Passive Talent mechanics. You can surf away without needing to think about time.  
 
 ### Mualani's Skill Cooldown Starts When Her Nightsoul Blessing Ends
-**By:** @nickjr 
+**By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-08-30" />  
 **Finding:**  
@@ -37,7 +37,7 @@ Mualani's Skill cooldown starts when her Nightsoul Blessing (that's not from Nig
 Skill mechanics  
 
 ### Mualani's Shark Missiles Snapshot
-**By:** @astro_liber 
+**By:** @astro_liber  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-08-31" />  
 **Finding:** Mualani's Shark Missiles snapshot.  
@@ -118,7 +118,7 @@ Mualani must be moving in order to apply "Marked as Prey" and gain Wave Momentum
 
 ## Burst Mechanics
 ### Mualani's Burst Snapshots
-**By:** @trosalio
+**By:** @trosalio  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-09-15" />  
 **Finding:**  
@@ -184,7 +184,7 @@ When jumping using a Jet-Set Eddy, Mualani does not cover as much horizontal dis
 **Evidence:**  
 [YouTube](https://youtube.com/watch?v=6pSr6UdpzC0)  
   
-(You'll have to take me at my word when I say I was holding down a directional input the entire time I was jumping with Mualani)  
+(You'll have to take me at my word when I say I was holding down a directional input the entire time I was jumping with Mualani.)  
   
 **Significance:**  
 If you're having trouble completing a challenge with Mualani and there are Jet-Set Eddies involved, like in the version of the Cloud-Soaring Saurians commission shown in the video... use a Koholasaur Spiritsconce instead.

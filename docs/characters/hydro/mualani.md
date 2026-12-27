@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Mualani
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Mualani.png')} alt="Mualani's gacha art" />
@@ -102,9 +97,16 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Mualani's Shark Missiles snapshot.
+* Mualani's Skill Cooldown Starts When Her Nightsoul Blessing Ends
+* Mualani's Nightsoul Transmission has either no time limit or a pretty high time limit to refill her Nightsoul points with a Skill use.
+* Mualani's Shark's Surging Bite locks onto a target on Skill use, but will impact the first enemy it hits.
+* Shark Missiles will fire even if Sharky's Bite (or Sharky's Surging Bite) does not hit an opponent who is Marked as Prey.
+* Mualani must be moving in order to apply "Marked as Prey" and gain Wave Momentum stacks.
+* If Mualani is in her Skill state and in the air, when teleporting, but only if teleporting close enough to not cause a loading screen, she stays in her Nightsoul Blessing. This works both in and outside of Natlan.
+* When jumping using a Jet-Set Eddy, Mualani does not cover as much horizontal distance as an indwelled Koholasaur.
 
 </TabItem>
 
@@ -131,9 +133,9 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Mualani's Burst snapshots.
 
 </TabItem>
 </Tabs>
