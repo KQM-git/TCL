@@ -8,6 +8,66 @@ search: false
 
 <Card item={require('../../../combat-mechanics/tech/plunge-tech.md')} />
 
+## Plunge Collisions
+
+**By:** @cqlqrs  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2024-05-22" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/plunge-collisions)
+
+**Finding:**  
+Plunging actually has 2 separate instances of damage. One instance is from AOE damage after hitting the ground (labelled as "Low/High Plunge DMG" in game) and another instance from Collision damage (labelled as "Plunge DMG" in game). This ticket aims to go in-depth in exploring a few factors regarding collisions, namely:
+
+1. Trigger Consistency
+2. Which weapons can trigger collisions
+3. Miscellaneous Factors that can affect consistency
+
+Collisions are important as they add a significant bulk of damage to plunges, with their MVs being half of Low Plunge MVs and it being possible to trigger with every Plunge. Collisions unlike Plunges are by nature not AOE and are very restrictive, whereby they are only triggered every 0.3s in a 1m radius (1.5m radius for Catalysts only) around the Character executing the Plunge, making them more valuable and consistent in Single Target scenarios as opposed to Multi Target Scenarios.
+
+**Trigger Consistency**
+
+The basic principles of triggering collision is as the name suggests: collide with the enemy model while plunging. What this means is from the moment the controlled character starts plunging to the end of the animation, the character model needs to come into contact with the enemy model. This means that trigger consistency is directly affected by enemy model size as bigger models have a bigger area to collide with.
+
+The simplest way to achieve a single Plunge Collision is to make contact with the enemy model before jumping. For the case of Plunge Spamming which has become more accessible with Xianyun, players will need to use Plunge cancels. These cancels allow the player to trigger a subsequent plunge immediately after the initial plunge. They are done by dash jumping in the direction of the enemy model, which minimizes any distance that previous inputs might have created between the Character and Enemy, in turn maximizing the number of Collisions.
+
+**Weapons that can trigger Collisions**
+
+All Weapon types are all capable of causing Collisions.
+
+Claymores have the best control when executing Plunge Spams as their successive plunges are not too fast, which is a problem that Swords can face and not too slow either, which is a problem that Polearms face as they have a Plunge end lag animation that cannot be cancelled out of.
+
+**Miscellaneous Factors that can affect consistency**
+
+1. Enemy Size
+
+As mentioned previously the size of the Enemy model directly affects Collision consistency as the larger the model is, the easier it becomes to make contact with it while plunging.
+
+It is possible to trigger Collisions on all Enemies but bigger models such as Ruin Guards and Bosses have much better trigger consistency.
+
+2. Enemy Movement
+
+Some Enemies with more agile attack patterns such as the Consecrated Beasts and Cicin Mages can move out of the radius required to trigger Collision.
+
+3. Movement Speed Buffs
+
+Movement Speed buffs can be obtained from Characters' Talents, Constellations, Anemo Resonance and Weapons. Multiple sources of movement buffs can stack e.g C2 Jean with Anemo Resonance. Movement buffs affect the jump speed of Characters, specifically how long it takes for them to lift off before they plunge. This means that theoretically, Plunge Spamming can be more easily executed.
+
+However, this may not always be good as Movement Speed Buffs also affect the dash jump used to cancel Plunges to enable Plunge Spamming. Players will reach the peak jump height much faster and when combined with a dash cancel, they will have much more forward momentum. The distance in the plunge cancels increase as a result. This increases the chances of Characters using the Enemy model as a footstool, causing them to jump over the enemy model and subsequently Plunging in the wrong direction, missing the Collision entirely.
+
+**Evidence:**
+
+Weapons that can cause Collision  
+[YouTube](https://youtu.be/96BVAJsGO54)
+
+Enemy Movement affects Collision (Cicin Mage TPed out of Collision Radius resulting in only Plunge damage being recorded)  
+[YouTube](https://youtu.be/q5JYCYc9cNw)
+
+Movement Speed Buffs affect Collision (15% from C2 Jean and 10% from Anemo resonance)  
+[YouTube](https://youtu.be/ED0N6hvLhvQ)
+
+**Significance:**  
+Better understanding of collisions. Helpful for plunge playstyle accessible through Xianyun.
+
 ## Dash-Jump-Plunge
 
 **By:** Hatsuharufag#4291  
