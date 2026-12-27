@@ -4,6 +4,14 @@ description: Plunge Combo Tech
 
 # Plunge tech
 
+## Plunge Collisions
+
+Plunging Attacks have 2 separate instances of damage: the AoE damage when hitting the ground \(Low/High Plunge DMG\), and the collision damage on the way down \(Plunge DMG\).
+
+* Collision damage can trigger once every 0.3s, in a 1m radius around the character \(1.5m for Catalyst users\).
+* All weapon types can trigger it.
+* It is easier to trigger on large enemies, and can be missed if the enemy moves out of the radius.
+
 ## Dragon Strike
 
 **Dragon Strike \(DS\)**: Leveraging **anything** that generates sufficient hitlag to do the following \(at the precise moment of impact\):
