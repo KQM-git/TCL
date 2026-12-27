@@ -85,6 +85,9 @@ Repeatedly tapping swim underwater leads to faster travel speed than holding swi
 
 Fontanians (and the Traveler of any Element) can dolphin jump out of the waters of Fontaine while characters from other regions simply surface when they reach the top of the water.  
 
+## Saurian Indwelling
+- Tapping CTRL (or the descend button on mobile) in a rhythm while gliding with an indwelled Qucasaur will increase the speed and distance traveled.
+
 ## Infinite Dashing
 
 Double dashing with a pause in between to regain stamina can allow for a faster way to move continuously.
@@ -122,9 +125,6 @@ There are multiple ways the game keeps track of time, currently the following ar
     * It can get out of sync when pause spamming.
 4. Entity time is the time that passes for an entity/the player, gets paused by menus when not in Co-Op, has a max time that can get processed per frame, and it also gets affected by hitlag that gets applied to said entity. \(Not global, unique per enemy/the player\)
     * It depends on the player who is ticking said enemy, which might not always be the same player as the world host.
-
-## Saurian Indwelling
-- Tapping CTRL (or the descend button on mobile) in a rhythm while gliding with an indwelled Qucasaur will increase the speed and distance traveled.
 
 ## Evidence Vault
 
