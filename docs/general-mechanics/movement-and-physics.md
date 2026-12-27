@@ -85,6 +85,9 @@ Repeatedly tapping swim underwater leads to faster travel speed than holding swi
 
 Fontanians (and the Traveler of any Element) can dolphin jump out of the waters of Fontaine while characters from other regions simply surface when they reach the top of the water.  
 
+## Saurian Indwelling
+- Tapping CTRL (or the descend button on mobile) in a rhythm while gliding with an indwelled Qucasaur will increase the speed and distance traveled.
+
 ## Infinite Dashing
 
 Double dashing with a pause in between to regain stamina can allow for a faster way to move continuously.
