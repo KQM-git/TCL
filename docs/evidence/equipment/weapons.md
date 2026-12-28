@@ -1905,6 +1905,39 @@ Truncating decimals aside, the DMG number of "If additive" is the same as in-gam
 The DMG reduction of Rust passive is pretty negligible.
 
 ---
+### Sacrificial Staff
+#### Multiple enemies stacks
+**By:** @meow.jl  
+**Added:** <Version date="2026-12-28" />  
+**Last tested:** <VersionHl date="2026-03-14" />  
+
+**Finding:** Hitting multiple enemies with an single Elemental Skill hit gives you multiple stacks at once  
+
+**Evidence:**  
+Arle E three stacks at once  
+[Video](https://youtu.be/BRHNKHS71bk)  
+
+Flins Skill two stacks at once  
+[Video](https://youtu.be/4apoMl9jAzo)  
+
+Flins Skill two and three stacks at once  
+[Video](https://youtu.be/DSXnhJDG370)  
+
+**Significance:** Weapon mechanics  
+
+
+#### Hitting enemies gives stacks even if the enemy is immune
+**By:** @meow.jl  
+**Added:** <Version date="2026-12-28" />  
+**Last tested:** <VersionHl date="2026-03-14" />  
+**Finding:** Hitting enemies with an Elemental Skill gives you stacks, even if the enemy is immune  
+
+**Evidence:**  
+[Video](https://youtu.be/8ClYGaOFoVs)
+
+**Significance:** Weapon mechanics
+
+---
 
 ### Scion of the Blazing Sun
 

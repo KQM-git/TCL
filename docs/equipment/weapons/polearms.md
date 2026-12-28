@@ -222,7 +222,11 @@ import RoyalSeries from './\_common/royal_series.md';
 
 ### Sacrificer's Staff
 
-<Weapon weapon="Sacrificer's Staff" weapons={polearms} />
+<Weapon weapon="Sacrificer's Staff" weapons={polearms} >
+- Hitting enemies with an Elemental Skill gives you stacks, even if the enemy is immune.  
+- Hitting multiple enemies with an single Elemental Skill hit gives you multiple stacks at once.  
+
+</Weapon>
 
 ### Song of the Vigil
 

@@ -325,7 +325,10 @@ import Artifact from '@site/src/components/artifact/Artifact'
 
 ### Silken Moon's Serenade
 
-<Artifact artifact="Silken Moon's Serenade" />
+<Artifact artifact="Silken Moon's Serenade">
+- 
+- 
+</Artifact>
 
 ### Song of Days Past
 
