@@ -79,9 +79,25 @@ Use the original writer's wording and formatting as much as possible. **Don't re
 
 If the ticket is missing a section or can't be understood without rewording, ask the user. The front page summary is the only part you write yourself.
 
-### Updating an older finding
+### Outdated findings
 
-Don't edit or delete the old entry. Put the new entry above it, add `**Prior Finding With Error:**` below the new entry, and keep the whole old entry under that.
+When a new finding contradicts or replaces an older one, move the old entry to the [Outdated Entries](docs/evidence/general-mechanics/outdated-entries.md) page (`docs/evidence/general-mechanics/outdated-entries.md`) instead of deleting or correcting it:
+
+1. Put the new entry where the old one was on its evidence vault page.
+2. Move the whole old entry, with its wording unchanged, to the Outdated Entries page under a matching section (such as `## Artifacts`). Add the section if it doesn't exist.
+3. Directly under the old entry's heading, link to the new finding:
+
+   ```
+   :::info
+
+   Superseded by [this finding](../equipment/artifacts#4pc-gambler-proc-mechanics)
+
+   :::
+   ```
+
+4. Update the front page, and fix any links that pointed to the old entry.
+
+If the new finding only adds to the old one, keep both on the evidence vault page. If it's unclear whether the old one is really outdated, or only part of it is, ask the user.
 
 ## Filling in character data
 
