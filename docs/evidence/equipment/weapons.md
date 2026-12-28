@@ -1158,7 +1158,20 @@ Hakushin Ring does not buff Hydro party members when Hyperbloom is triggered.
 Despite Hyperbloom occurring from Hydro + Dendro and then Electro on top, Hakushin only considers the core (Dendro) and Electro when buffing.
 
 ---
+### Heretic's Molten Blade
 
+#### Heretic's Molten Blade accounts for Burst movement
+**By:** @acerbus144  
+**Added:** <Version date="2026-12-28" />  
+**Last tested:** <VersionHl date="2026-08-23" />  
+
+**Finding:** Heretic's Molten Blade's passive accounts for movement during Burst animation  
+
+**Evidence:** [Video](https://youtu.be/zna3EByDyzo)  
+
+**Significance:** Weapon mechanics  
+
+---
 ### Hunter's Path
 
 #### Hunters Passive Benefits From Percentage Based EM Buffs
