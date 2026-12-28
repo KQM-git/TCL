@@ -191,7 +191,11 @@ import FavSeries from './\_common/fav_series.md';
 
 ### Heretic's Molten Blade
 
-<Weapon weapon="Heretic's Molten Blade" weapons={swords} />
+<Weapon weapon="Heretic's Molten Blade" weapons={swords}>
+
+* Heretic's Molten Blade passive accounts for Burst movement.
+
+</Weapon>
 
 ### Iron Sting
 
