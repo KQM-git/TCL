@@ -78,6 +78,7 @@ poise damage and impulse type are from datamined ability data, checked against h
 | Particles      | 4~5 \(1:1\), once per Skill use                | Shared with Bite             | -                            | -                 |
 | GU             | 1U                                             | 1U                           | 1U                           | -                 |
 | ICD            | None                                           | None                         | None                         | None              |
+| Snapshot       | -                                              | -                            | Snapshot                     | -                 |
 | Damage Element | Hydro                                          | Hydro                        | Hydro                        | -                 |
 | Damage Type    | Normal \(Nightsoul-aligned\)                   | Normal \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | -                 |
 | CD             | 1.8s                                           | 1.8s                         | -                            | 0.7s per enemy    |
@@ -90,7 +91,7 @@ poise damage and impulse type are from datamined ability data, checked against h
 | Nightsoul Point Consumption | 10/s, +10 per dash, +16/s while holding sprint, +2 per jump, +24 per dash jump |
 | CD                          | 6s, starts when Nightsoul's Blessing ends                                      |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
+<!-- Snapshot of Sharky's Bite and Sharky's Surging Bite is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -117,14 +118,13 @@ poise damage and impulse type are from datamined ability data, checked against h
 | DMG \(T9%\)    | 99.35% Max HP               |
 | GU             | 1U                          |
 | ICD            | None                        |
+| Snapshot       | Snapshot                    |
 | Damage Element | Hydro                       |
 | Damage Type    | Burst \(Nightsoul-aligned\) |
 | Energy Cost    | 60                          |
 | Cooldown       | 15s                         |
 | Poise Damage   | 200                         |
 | Impulse Type   | 7                           |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
