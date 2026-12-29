@@ -95,7 +95,7 @@ When a new finding contradicts or replaces an older one, move the old entry to t
    :::
    ```
 
-4. Update the front page, and fix any links that pointed to the old entry.
+4. Update the front page, and fix any links in `docs/` that pointed to the old entry. Don't edit past newsletters (`newsletter/`).
 
 If the new finding only adds to the old one, keep both on the evidence vault page. If it's unclear whether the old one is really outdated, or only part of it is, ask the user.
 
