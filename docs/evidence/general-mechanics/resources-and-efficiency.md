@@ -169,6 +169,99 @@ Significance:
    * Which artifact should I upgrade? Should I fodder this artifact or keep it?
    * Should I continue farming artifacts or should I focus on levels/talents?
 
+### Inefficient Domain Vs Efficient Domain With Strongbox
+
+**By:** @_seee  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2022-12-04" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/inefficient-domain-vs-efficient-domain-with-strongbox-1023010784743264346)
+
+**Finding:**  
+A) Doing only crimson witch domain will result in 1,6x-2,2x faster time getting good crimson witch artifacts
+
+A1) Higher chance of good artifact in strongbox will reduce the effectiveness of running crimson witch domain
+
+B) Doing only emblem domain will result in 27%-33,4% more total good artifacts
+
+B1) Higher chance of good artifact in strongbox will reduce the % of emblem profit but it stays the same no matter what value we use for the percentage of a "good artifact"
+
+[Imgur](https://i.imgur.com/OUNH7Lp.png)  
+The highlited values are for our predetermined percentages of `1,856%`, `3,1552%` and `9,28%`
+
+**Update (2022-12-04):**  
+Okay I calculated it for values (for how much better the strongbox is)  ranging from 10%-90% instead of the hard coded 70.
+
+Final results
+
+A) Doing only inefficient domain will result in 1.53x-2.2x faster time getting good artifacts of one type
+
+B) Doing only efficient domain and converting to initial type via strongbox will result in 25.5%-33.4% more total good artifacts
+
+It's fair to assume that the actual values are somewhere in the middle of those ranges
+
+**Evidence:**
+
+**Question:** When you want 1 specific artifact that is part of the strongbox and that artifact's domain second option is bad, is it  
+1) Better for your resin to run the inefficient domain?
+2) Better for your resin to run a completely different (efficient) domain that has 2 (other) wanted artifacts?
+
+**Example:**  
+I want Crimson Witch artifacts.
+
+1) Do I run the Crimson Witch domain and strongbox every bad artifact + every lavawalker artifact?  
+[Imgur](https://i.imgur.com/Bgq8mis.png)  
+2) Do I run something like Emblem and strongbox all the bad pieces into Crimson Witch?  
+[Imgur](https://i.imgur.com/UC6bgPA.png)
+
+**Idea:**  
+Simulate a ton of runs + the strongboxing to find out how many good artifacts of each type you end up with in both cases and then compare.
+
+**Problem:**  
+What is the chance to get a "good" artifact?
+
+**Solution:**  
+Define a value for the percentage based on an educated guess:
+
+For this I assumed a very low standard for "good" artifacts. Why I did that and why it does not matter in the end I will explain later.
+
+From [Genshin Impact Wiki](https://genshin-impact.fandom.com/wiki/Artifact/Occurrence) we take the average percentage to get Crit rate + Crit damage in substats  
+or one of those + atk for a circlet which is
+
+`(9,2%+9,2%+8,3%+6,7%+13%)/5 = 9,28%`
+
+To find some more points of interest we can assume that every single "good" piece has to be a 4 stat piece.
+
+That results in
+
+`0.0928 * 0.2  = 1,856%` for domains  
+&  
+`0.0928 * 0.34 = 3,1552%` for strongbox,
+
+because strongboxing artifacts has a 70% higher chance to drop a 4 stat-piece than doing domains.  
+([Genshin Impact Wiki](https://genshin-impact.fandom.com/wiki/Loot_System/Artifact_Drop_Distribution#Initial_Sub_Stat_Number_Distribution))
+
+***Now this gives us different percentages based on the assumption we make***
+
+To solve this problem I simulated and plotted different percentages from 0.25%-10%  
+Additionally, for every percentage tested I did the same test for `*1,7` that value during the strongbox step to account for potential strongbox supremacy
+
+**Code**
+
+I wrote the simulation in matlab:
+
+domain + strongbox algorithm:  
+[GitHub Gist](https://gist.github.com/seeLelouch/79871cc1011abff9bd2b574479d11326)  
+domain + strongbox algorithm considering better strongbox odds:  
+[GitHub Gist](https://gist.github.com/seeLelouch/dfefc3f4c09eb054108c9794c55345ee)  
+loop to run simulation for different values:  
+[GitHub Gist](https://gist.github.com/seeLelouch/50ad7d21211e138dd639c1c29ccf04e7)
+
+**Significance:**
+
+When you need a specific artifact from an inefficient domain it is better for your resin to do an efficient one (that is one with 2 wanted artifacts) and use the strongbox to get the initial one.
+
+At the same time that method will be slower than just running the specifc artifact's domain
+
 ## Realm Currency
 
 ### Realm Currency Exchange Rate Analysis
