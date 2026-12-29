@@ -335,6 +335,27 @@ Diona suing Diluc for workplace injury: [YouTube](https://youtu.be/F5MNQ1p65dg)
 **Significance:**  
 Another strange place other than Leg Break Bridge where you can kill yourself with low plunge attacks. This means that there could be more places where you can hurt yourself somewhere in the world.
 
+### Deadly Short Plunge
+
+**By:** @mrgrgr  
+**Added:** <Version date="2026-12-26" />  
+**Last tested:** <VersionHl date="2024-10-05" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/deadly-short-plunge)
+
+**Finding:**  
+You take damage when you plunge on this spot at Mondstadt Library (Outside the Theater Lobby), this happens with any type of weapon.  
+The damage is likely counted as from plunge, as it is close to the max plunge DMG, and Xiao is unaffected.
+
+Similar to Leg Break bridge at Dainichi island bridge and the spot behind Angel's Share
+
+**Evidence:**  
+[YouTube](https://youtu.be/VF9Yln3cVyo?si=580BIcb1yr2q0W1c)  
+Clorinde & Sigewinne (Sword & Bow Character) Tested with all other weapon types, works the same.  
+Xiao - takes no damage.
+
+**Significance:**  
+Funny physics bug.
+
 ## Lag
 
 ### Netlimited Blade Works
