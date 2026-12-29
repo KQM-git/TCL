@@ -6,6 +6,8 @@
 
 ## Basic Mechanics
 
+[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
+
 ## Attack Mechanics
 
 ## Skill Mechanics
@@ -14,8 +16,6 @@
 **By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-08-30" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:**  
 Mualani's Nightsoul Transmission has either no time limit or a pretty high time limit to refill her Nightsoul points with a Skill use.  
   
@@ -29,8 +29,6 @@ Night Realm's Gift Passive Talent mechanics. You can surf away without needing t
 **By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-08-30" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:**  
 Mualani's Skill cooldown starts when her Nightsoul Blessing (that's not from Nightsoul Transmission) ends. Teleporting and switching characters will end her Nightsoul Blessing.  
   
@@ -44,8 +42,6 @@ Skill mechanics
 **By:** @astro_liber  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-08-31" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:** Mualani's Shark Missiles snapshot.  
   
 **Evidence:**  
@@ -61,7 +57,6 @@ Snapshot mechanics, just to be sure.
 **By:** @soul_fish  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-09-03" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
 
 **Finding:**  
 Mualani's Shark's Surging Bite locks onto a target on Skill use, but will impact the first enemy it hits.  
@@ -78,7 +73,6 @@ Skill mechanics, understanding Shark Missile targeting.
 **By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-12-13" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
 
 **Finding:**  
 The "Wave Momentum and Marked as Prey" section of Mualani's Elemental Skill description makes it sound like she only fires Shark Missiles if Sharky's Bite hits an opponent who is Marked as Prey, but this is *not* the case. Shark Missiles will fire even if Sharky's Bite (or Sharky's Surging Bite) does not hit an opponent who is Marked as Prey.  
@@ -94,7 +88,6 @@ Skill mechanics, relevant in speedruns like this one
 **By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2026-03-28" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
 
 **Finding:**  
 Mualani must be moving in order to apply "Marked as Prey" and gain Wave Momentum stacks.  
@@ -130,8 +123,6 @@ Mualani must be moving in order to apply "Marked as Prey" and gain Wave Momentum
 **By:** @trosalio  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-09-15" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:**  
 Mualani's Elemental Burst, Boomsharka-laka, takes a snapshot after it has been launched.  
   
@@ -155,8 +146,6 @@ Buff timing interaction with Mualani's Burst (e.g. Ring of Yaxche, Sacrificial J
 **By:** @ellieeeeeeeee  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-11-09" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:**  
 Mualani's Burst snapshots.  
   
@@ -177,8 +166,6 @@ Burst mechanics.
 **By:** @ellieeeeeeeee  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2024-09-24" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:**  
 If Mualani is in her Skill state and in the air, when teleporting, but only if teleporting close enough to not cause a loading screen, she stays in her Nightsoul Blessing. This works both in and outside of Natlan.  
   
@@ -193,8 +180,6 @@ Skill mechanics. Also partial evidence against the finding that teleporting ends
 **By:** @nickjr  
 **Added:** <Version date="2026-12-27" />  
 **Last tested:** <VersionHl date="2025-06-15" />  
-[Discussion](https://tickets.deeznuts.moe/transcripts/mualani-basic-mechanics)
-
 **Finding:**  
 When jumping using a Jet-Set Eddy, Mualani does not cover as much horizontal distance as an indwelled Koholasaur.  
   
