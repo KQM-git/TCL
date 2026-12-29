@@ -210,6 +210,7 @@ import Constellation from '@site/src/components/char/Constellation'
 **Notes**
 
 * In tight enemy groups, **Plasma Eruption** can quadratically increase the damage of **Lightning Rose** due to the AoE of each lightning bolt released.
+* The number of Discharges per Arc depends on the number of enemies and on the previous Arc, see [this finding](../../evidence/characters/electro/lisa.md#update-lisa-c4-probabilities) for the probabilities.
 
 </TabItem>
 
