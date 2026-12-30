@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Nicole.png')} alt="Nicole's gacha art" />
@@ -100,6 +95,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Particles                 | 5 \(-\)                                  |
 | GU                        | 1U                                       |
 | ICD                       | None                                     |
+| Snapshot                  | ATK Bonus: Snapshot                      |
 | Damage Element            | Pyro                                     |
 | Damage Type               | Skill                                    |
 | Duration                  | Shield: 20s <br/> ATK Bonus: 20s         |
@@ -107,13 +103,12 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Poise Damage              | 50                                       |
 | Impulse Type              | 2                                        |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The ATK Bonus calculation includes ATK% buffs and the ATK buff from Prune's C6, but not Nicole's own A1, C2 or Skill ATK buffs.
+* The Skill snapshots before triggering Rising Winds, so the set has to be triggered beforehand \(such as with a Normal Attack\) for its ATK% to be included in the ATK Bonus.
 
 </TabItem>
 
@@ -140,9 +135,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The coordinated attack activates when an attack hits, not when it is used.
 
 </TabItem>
 </Tabs>
