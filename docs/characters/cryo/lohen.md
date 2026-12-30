@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Lohen.png')} alt="Lohen's gacha art" />
@@ -122,9 +117,10 @@ Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim 
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Etched Into Bone and Soul is not used up if it doesn't hit anything. When it hits an enemy, it pulls Lohen to them.
+* Alternate Skill casts \(such as with the T key\) are disabled while Lohen does not have enough Joy.
 
 </TabItem>
 
@@ -176,6 +172,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='passive' label='Passive'>
 <Passive char={char} passive={2} />
+
+**Notes**
+
+* The comparison does not include the Skill level boost from this passive, but does include the other characters' talent level boosts from their Constellations and passives.
+
 </TabItem>
 
 <TabItem value='a1' label='Ascension 1'>
