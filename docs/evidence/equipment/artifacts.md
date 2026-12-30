@@ -1550,6 +1550,30 @@ Extra Razor, lisa, sayu, chongyun framecount: [YouTube](https://www.youtube.com/
 If a character can cast their Elemental Skill and then Burst in about less than 7 frame, they can spend the Energy before being drained, bypassing the large cost of using Shimenawa set. Childe walking E (thanks to Amadurim#8925) is currently the only Skill found to be fast enough for this tech to work, so this remains largely impractical in gameplay, but maybe future character can benefit more from Shimenawa with this finding. Also, with high ping (400-600ms) it is possible to extend the Energy drain delay long enough so other character can Burst before the drain.
 
 ---
+## Silken Moon's Serenade
+###  4pc SMS can be triggered by non damage hits  
+**By:** acerbus114  
+**Added:** <Version date="2026-12-28" />  
+**Last tested:** <VersionHl date="2025-10-30" />  
+**Finding:** 4pc SMS can be triggered by non damage hits
+  
+**Evidence:** [Video](https://youtu.be/AiIOuZaIKlM)  
+It's triggered by Flins's initial Skill cast, which only "applies" 0U Electro.  
+
+**Significance:** This set trigger condition is easy to fufill.  
+
+### 4pc SMS triggers on immune enemies  
+**By:** layluhwuh  
+**Added:** <Version date="2026-12-28" />  
+**Last tested:** <VersionHl date="2025-10-30" />  
+**Finding:** 4pc Silken Moon's Serenade triggers when dealing Elemental DMG to an enemy that is immune to said element.  
+
+**Evidence:** [Video](https://youtu.be/WgGcF5474Mo)  
+Gained 60 EM after dealing Hydro DMG to Hydro Tulpa.  
+
+**Significance:** Set mechanics.
+
+---
 
 ## Song of Days Past
 
