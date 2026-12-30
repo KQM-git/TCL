@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Chasca
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Chasca.png')} alt="Chasca's gacha art" />
@@ -94,6 +89,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Particles      | -                           | -                            | -                             | 5 \(-\), once per Nightsoul's Blessing |
 | GU             | 1U                          | 1U                           | 1U                            | 1U                                     |
 | ICD            | None                        | Standard                     | 1.5s                          | 1.5s/2 Hits                            |
+| Snapshot       | -                           | -                            | Dynamic                       | Dynamic                                |
 | Damage Element | Anemo                       | Anemo                        | Anemo                         | Pyro/Hydro/Cryo/Electro                |
 | Damage Type    | Skill \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | Charged \(Nightsoul-aligned\) | Charged \(Nightsoul-aligned\)          |
 | Poise Damage   | 50                          | 20                           | 20                            | 20                                     |
@@ -105,13 +101,15 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Nightsoul Point Consumption | 8/s, +13.3 per dash, 19.2/s while holding sprint, 21/s while ascending vertically, 35/s \(full\) or 15.75/s \(half\) while ascending diagonally |
 | CD                          | 6.5s, starts when Nightsoul's Blessing ends                                                                                                     |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Multitarget Fire is hitscan, so effects based on projectile flight time \(such as Amos' Bow\) do not work with it.
+* Shells do not snapshot when they are loaded. They use Chasca's stats at the moment of firing.
+* Shells lock onto enemies when loaded and are spread evenly among the enemies in the targeting circle. Locked enemies do not need to stay in view, and Shells on defeated enemies are lost.
+* Firing the charged Multitarget Fire with no Shells loaded uses the Tap multiplier, but deals Charged Attack DMG.
+* Chasca is immune to Freeze and Struggle during the Skill.
 
 </TabItem>
 
@@ -136,9 +134,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Galesplitting Soulseeker Shell hits first, directly followed by 1 Radiant Soulseeker Shell. The other Radiant Soulseeker Shells hit after a short delay, then the Soulseeker Shells.
 
 </TabItem>
 </Tabs>
@@ -165,6 +163,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* There can only be 3 different types of Shining Shadowhunt Shell at a time.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
