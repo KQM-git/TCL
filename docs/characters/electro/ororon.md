@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Ororon
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Ororon.png')} alt="Ororon's gacha art" />
@@ -79,6 +74,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+* The Charged Attack can interact with Iktomisaur buff items and several Phlogiston-related objects to increase Ororon's jump height. He does not release any arrows when doing so.
 
 </TabItem>
 
@@ -93,19 +89,14 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Particles      | 3 \(-\), once per Skill use |
 | GU             | 1U                          |
 | ICD            | Standard                    |
+| Snapshot       | Snapshot                    |
 | Damage Element | Electro                     |
 | Damage Type    | Skill \(Nightsoul-aligned\) |
 | CD             | 15s                         |
 | Poise Damage   | 30                          |
 | Impulse Type   | 2                           |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
-
-<!-- **Notes**
-
-*  -->
 
 </TabItem>
 
@@ -119,6 +110,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | DMG \(T9%\)    | 296.45%                     | 56.44%                      |
 | GU             | 1U                          | 1U                          |
 | ICD            | None                        | 3s                          |
+| Snapshot       | -                           | Dynamic                     |
 | Damage Element | Electro                     | Electro                     |
 | Damage Type    | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\) |
 | Energy Cost    | 60                          | -                           |
@@ -126,8 +118,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Cooldown       | 15s                         | -                           |
 | Poise Damage   | 100                         | 10                          |
 | Impulse Type   | 2                           | 2                           |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -156,6 +146,13 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='nightsoul' label="Night Realm's Gift">
 <Passive char={char} passive={2} />
+
+**Notes**
+
+* The hold jump makes Ororon enter his Nightsoul's Blessing state.
+* Outside of Natlan, the hold jump only needs more than 0 Stamina, not the full 75.
+* Stamina does not regenerate after a hold jump until Ororon lands or plunges.
+
 </TabItem>
 
 <TabItem value='a1' label='Ascension 1'>
