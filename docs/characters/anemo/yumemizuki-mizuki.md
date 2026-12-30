@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Yumemizuki Mizuki
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Yumemizuki_Mizuki.png')} alt="Yumemizuki Mizuki's gacha art" />
@@ -104,9 +99,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Skill deals 1 cast hit and 7 continuous hits, or 14 continuous hits with A1.
 
 </TabItem>
 
@@ -134,9 +129,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Burst deals 1 cast hit and 8 Munen Shockwave hits.
 
 </TabItem>
 </Tabs>
@@ -177,6 +172,11 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation char={char} constellation={1} buffedTitle="Witch's Revelation" />
+
+**Notes**
+
+* The Swirl that triggers this is replaced by a Swirl owned by Mizuki, which uses her level and Elemental Mastery.
+
 </TabItem>
 
 <TabItem value='c2' label='C2'>
