@@ -50,7 +50,7 @@
         "ca": 42,
         "burst": 42,
         "dash": 41,
-        "jump": 47,
+        "jump": 48,
         "walk": 44,
         "swap": 41,
         "cd": 1,
@@ -68,7 +68,7 @@
         "dash": 54,
         "jump": 54,
         "walk": 55,
-        "swap": 46,
+        "swap": 36,
         "cd": 1,
         "energy": 13,
         "notes": [
@@ -78,10 +78,10 @@
     },
     "Other": [{
         "name": "Dash",
-        "default": 17
+        "default": 20
     },
     {
         "name": "Jump",
-        "default": 29
+        "default": 31
     }]
 }

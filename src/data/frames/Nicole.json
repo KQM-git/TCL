@@ -1,11 +1,11 @@
 {
     "NA": [{
         "name": "N1",
-        "hitmark": 8,
+        "hitmark": 10,
         "hitlag": 0,
         "next_na": 18,
         "ca": 19,
-        "walk": 25,
+        "walk": 26,
         "notes": "Add ~7f of windup after N3, or 3f after CA"
     },
     {
@@ -29,7 +29,7 @@
         "hitmark": 66,
         "hitlag": 0,
         "n1": 99,
-        "ca": 98,
+        "ca": 99,
         "walk": 99
     },
     "Skill": {
@@ -56,15 +56,15 @@
         "walk": 128,
         "swap": 113,
         "cd": 0,
-        "energy": 16,
+        "energy": 12,
         "notes": "Arcane Projection hits ~30f after being triggered"
     },
     "Other": [{
         "name": "Dash",
-        "default": 19
+        "default": 22
     },
     {
         "name": "Jump",
-        "default": 30
+        "default": 32
     }]
 }

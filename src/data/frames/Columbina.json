@@ -3,9 +3,9 @@
         "name": "N1",
         "hitmark": 25,
         "hitlag": 0,
-        "next_na": 25,
-        "ca": 24,
-        "walk": 37,
+        "next_na": 26,
+        "ca": 26,
+        "walk": 38,
         "notes": "Counted after N3 or CA, 2f shorter otherwise"
     },
     {
@@ -32,20 +32,25 @@
         "ca": 101,
         "walk": 99,
         "notes": [
-            "Includes 3f of windup after another CA, windup is 15f from idle",
-            "Hitmark is 41f after Normal Attacks"
+            "Hitmark is without windup, add 15f from idle or 3f after another Charged Attack, and remove 2f after Normal Attacks"
         ]
     },
     {
         "name": "Moondew Cleanse",
-        "hitmark": [55, 63, 78],
+        "hitmark": [50, 58, 80],
         "n1": 82,
         "ca": 80,
         "walk": 124,
         "notes": [
-            "Add 12f of windup from idle (included for walk), or 3f after another Moondew Cleanse",
-            "Verdant Dew is consumed at 39f"
-        ]
+            "Hitmarks are without windup, add 12f from idle or 3f after another Charged Attack, and remove 5f after Normal Attacks",
+            "Verdant Dew is consumed at 43f, also without windup",
+            "Moondew Cleanse to normal Charged Attack is 89f"
+        ],
+        "skill": 43,
+        "burst": 43,
+        "dash": 43,
+        "jump": 43,
+        "swap": 43
     }],
     "Skill": [{
         "name": "Cast",
@@ -58,7 +63,8 @@
         "walk": 41,
         "swap": 26,
         "cd": 20,
-        "notes": "Gravity Ripple hits every ~117f"
+        "notes": "Gravity Ripple hits every ~117f",
+        "skill": 28
     },
     {
         "name": "Gravity Interference",
@@ -67,7 +73,7 @@
     }],
     "Burst": {
         "name": "Cast",
-        "hitmark": 111,
+        "hitmark": 110,
         "n1": 131,
         "ca": 130,
         "skill": 122,
@@ -77,5 +83,14 @@
         "swap": 122,
         "cd": 1,
         "energy": 6
-    }
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 20
+    },
+    {
+        "name": "Jump",
+        "default": 48,
+        "notes": "52f after a dash"
+    }]
 }

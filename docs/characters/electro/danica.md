@@ -55,15 +55,16 @@ frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Canon_of_Cleanliness
 Storm Anchor Normal Attack ICD is standard in the datamine and KQMsim, 2.5s/1 hit on the wiki
-Physical Normal Attack poise damage is from KQMsim, which has the 3rd attack as one hit, the wiki has 84.914, 77.678, 50.606 ×2 and 124.132
+Physical Normal Attack poise damage is from KQMsim, the wiki has 84.914, 77.678, 50.606 ×2 and 124.132
+The 3rd attack is 2 hits in game but KQMsim has it as one hit of 115.34 poise, so poise damage per hit is unknown (each of the 2 hits is 50.606 in the datamine for the Storm Anchor version)
 -->
 
-| String | Talent 9% | Poise Damage     | Impulse Type  |
-| :----- | :-------- | :--------------- | :------------ |
-| 1-Hit  | 116.66%   | 105.80           | 3             |
-| 2-Hit  | 106.72%   | 98.10            | 3             |
-| 3-Hit  | 69.60% ×2 | 115.34 \(total\) | 4             |
-| 4-Hit  | 170.55%   | 151.68           | Air, 400, 800 |
+| String | Talent 9% | Poise Damage | Impulse Type  |
+| :----- | :-------- | :----------- | :------------ |
+| 1-Hit  | 116.66%   | 105.80       | 3             |
+| 2-Hit  | 106.72%   | 98.10        | 3             |
+| 3-Hit  | 69.60% ×2 | ?            | 4             |
+| 4-Hit  | 170.55%   | 151.68       | Air, 400, 800 |
 
 </div>
 <div class='talent-columns'>

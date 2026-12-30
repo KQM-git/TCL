@@ -52,9 +52,10 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1fXUE-XpBd3EE3AIjH5flz0KRCG2PfueslfCZWqck_mk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1fXUE-XpBd3EE3AIjH5flz0KRCG2PfueslfCZWqck_mk/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Peregrination_of_Linnunrata
-Skill (Tap) hitmark is 31f in the frame sheet and 16f in KQMsim, the frame sheet is used here
+Skill hitmarks are from KQMsim, the frame sheet has 31f for Tap and 38f for Hold
+KQMsim lists Hold Skill to Burst as both 59f and 58f and has no dash, by the frame sheet 59f is Burst and 58f is dash
 -->
 
 | String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |

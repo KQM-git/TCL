@@ -54,7 +54,7 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/18YvIoV1Ym1jDhlcTK_DOnKoKFRjkCyElpFCD8p8jncY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/18YvIoV1Ym1jDhlcTK_DOnKoKFRjkCyElpFCD8p8jncY/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Strike_While_the_Arrow's_Hot
 Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki
 -->
@@ -69,11 +69,9 @@ Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- Aimed Shot frames are not in the sheet -->
-
 | Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage        | Impulse Type      |
 | :----------------------- | :-------- | :----- | :-------- | :-- | :--- | :------------------ | :---------------- |
-| Aimed Shot               | 80.58%    | -      | -         | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
+| Aimed Shot               | 80.58%    | 15     | 322.32%/s | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
 | Fully-Charged Aimed Shot | 210.80%   | 85     | 148.80%/s | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
 
 </div>

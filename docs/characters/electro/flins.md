@@ -52,9 +52,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1OME_OLISjpiGhp2e2O-YpkGDyQT7amWxXA8V0LqOAY4/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1OME_OLISjpiGhp2e2O-YpkGDyQT7amWxXA8V0LqOAY4/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Pocztowy_Demonspear
 Final Phase and Thunderous Symphony impulse type is Air, 0, 600 in the datamine, 7 and 4 on the wiki
+N5 to N1 is 68f and N5 to walk is 58f in KQMsim, the frame sheet has 58f and 68f
+KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f is N5 and 40f is CA
 -->
 
 | String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
@@ -63,7 +65,7 @@ Final Phase and Thunderous Symphony impulse type is Air, 0, 600 in the datamine,
 | 2-Hit  | 82.95%    | 16     | 311.06%/s | 45.00        | 3            |
 | 3-Hit  | 102.74%   | 23     | 268.02%/s | 55.60        | 3            |
 | 4-Hit  | 58.86% ×2 | 39     | 181.11%/s | 33.30 ×2     | 2            |
-| 5-Hit  | 141.09%   | 58     | 145.96%/s | 76.60        | 6            |
+| 5-Hit  | 141.09%   | 68     | 124.49%/s | 76.60        | 6            |
 
 </div>
 <div class='talent-columns'>
@@ -115,7 +117,7 @@ Final Phase and Thunderous Symphony impulse type is Air, 0, 600 in the datamine,
 | 2-Hit          | 99.96%    | 16     | 374.85%/s | 1U  | Standard | 45.00        | 3            |
 | 3-Hit          | 123.80%   | 23     | 322.96%/s | 1U  | Standard | 55.60        | 3            |
 | 4-Hit          | 70.93% ×2 | 39     | 218.25%/s | 1U  | Standard | 33.30 ×2     | 2            |
-| 5-Hit          | 170.02%   | 58     | 175.88%/s | 1U  | Standard | 76.60        | 6            |
+| 5-Hit          | 170.02%   | 68     | 150.02%/s | 1U  | Standard | 76.60        | 6            |
 | CA             | 195.43%   | 60     | 195.43%/s | 1U  | None     | 120          | 6            |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->

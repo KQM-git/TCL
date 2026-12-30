@@ -36,8 +36,8 @@
         "name": "N5",
         "hitmark": 29,
         "hitlag": 0.06,
-        "next_na": 58,
-        "walk": 68
+        "next_na": 68,
+        "walk": 58
     }],
     "CA": {
         "name": "CA",
@@ -45,7 +45,7 @@
         "hitlag": 0,
         "n1": 60,
         "walk": 52,
-        "swap": 35
+        "swap": 43
     },
     "Skill": [{
         "name": "Arcane Light",
@@ -72,16 +72,16 @@
     }],
     "Burst": [{
         "name": "Cometh the Night",
-        "hitmark": [93, 110, 119, 154],
-        "n1": 103,
+        "hitmark": [93, 110, 119, 164],
+        "n1": 102,
         "skill": 103,
         "dash": 103,
         "jump": 103,
         "walk": 130,
         "swap": 91,
         "cd": 0,
-        "energy": 9,
-        "notes": "With thunderclouds nearby at Moonsign: Ascendant Gleam the hits are at 93f, 110f, 119f, 128f, 137f and 164f"
+        "energy": 4,
+        "notes": "With thunderclouds nearby at Moonsign: Ascendant Gleam there are additional hits at 128f and 137f"
     },
     {
         "name": "Thunderous Symphony",
@@ -92,10 +92,14 @@
         "jump": 50,
         "walk": 58,
         "swap": 81,
-        "energy": 9,
+        "energy": 3,
         "notes": "Additional hit at 62f"
     }],
     "Other": [{
+        "name": "Dash",
+        "default": 19
+    },
+    {
         "name": "Jump",
         "default": 28
     }]

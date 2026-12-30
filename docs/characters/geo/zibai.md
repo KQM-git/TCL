@@ -51,9 +51,10 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1aHOBC33Q8ML4GTMPlgcmqc5TdkbZJk8pBtK3kgr_ALk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1aHOBC33Q8ML4GTMPlgcmqc5TdkbZJk8pBtK3kgr_ALk/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Golden_Blade's_Petaled_Touch
 Skill particles are 1 (2s ICD) in the datamine and on the wiki, KQMsim has a 67% chance of 1
+N2 to CA is 36f and N2 to walk is 29f in KQMsim, the frame sheet has 30f and 36f
 -->
 
 | String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |

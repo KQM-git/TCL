@@ -5,7 +5,7 @@
         "hitlag": 0.03,
         "next_na": 17,
         "ca": 25,
-        "walk": 24
+        "walk": 19
     },
     {
         "name": "N2",
@@ -81,7 +81,7 @@
         "jump": 109,
         "walk": 126,
         "swap": 106,
-        "energy": 4
+        "energy": 7
     },
     "Other": [{
         "name": "Dash",

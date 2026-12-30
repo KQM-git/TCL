@@ -108,7 +108,7 @@ import LumineCA from '../_common/lumine_ca.md'
 <Skill char={char} skill='e' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1AiGd5rDlKE22InFTKiRyqAKXMDg4qfvginvzWf_BwnA/edit and https://github.com/KQM-git/kqmsim
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1AiGd5rDlKE22InFTKiRyqAKXMDg4qfvginvzWf_BwnA/edit for what it does not have
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Ice_Fog_Piercer
 -->
 

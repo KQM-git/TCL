@@ -27,9 +27,11 @@
         "name": "Spirit Envoy (enter)",
         "n1": 61,
         "ca": 63,
-        "skill": 64,
+        "skill": 63,
         "burst": 63,
-        "notes": "ca is the frames until Spiritcall Prayer"
+        "notes": "ca is the frames until Spiritcall Prayer",
+        "swap": 49,
+        "jump": 49
     },
     {
         "name": "Spiritcall Prayer",
@@ -38,11 +40,16 @@
         "hitlag": 0,
         "n1": 67,
         "ca": 68,
-        "walk": 68
+        "walk": 68,
+        "skill": 67,
+        "burst": 67,
+        "dash": 67,
+        "jump": 67,
+        "swap": 67
     }],
     "Skill": [{
         "name": "Tap",
-        "hitmark": 31,
+        "hitmark": 16,
         "n1": 38,
         "ca": 38,
         "skill": 42,
@@ -55,11 +62,11 @@
     },
     {
         "name": "Hold",
-        "hitmark": 38,
+        "hitmark": 45,
         "n1": 57,
         "ca": 57,
         "skill": 64,
-        "burst": 58,
+        "burst": 59,
         "dash": 58,
         "jump": 57,
         "walk": 58,

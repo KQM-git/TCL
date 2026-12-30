@@ -51,7 +51,7 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1OmeqZLmcbfahfX2Q2BL-V722uSVJ2SNpLlMBIsKvzBQ/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1OmeqZLmcbfahfX2Q2BL-V722uSVJ2SNpLlMBIsKvzBQ/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Oathkeeper's_Spear
 -->
 

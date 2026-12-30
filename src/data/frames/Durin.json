@@ -21,11 +21,11 @@
         "hitlag": [0, 0.03],
         "next_na": 48,
         "ca": 43,
-        "walk": 54
+        "walk": 55
     },
     {
         "name": "N4",
-        "hitmark": 37,
+        "hitmark": 38,
         "hitlag": 0.05,
         "next_na": 66,
         "walk": 65
@@ -93,10 +93,10 @@
     },
     "Other": [{
         "name": "Dash",
-        "default": 19
+        "default": 21
     },
     {
         "name": "Jump",
-        "default": 28
+        "default": 31
     }]
 }

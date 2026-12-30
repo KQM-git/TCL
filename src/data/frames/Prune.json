@@ -11,8 +11,8 @@
         "name": "N2",
         "hitmark": 24,
         "hitlag": 0.03,
-        "next_na": 48,
-        "ca": 48,
+        "next_na": 49,
+        "ca": 50,
         "walk": 54
     },
     {
@@ -25,7 +25,7 @@
     "CA": {
         "name": "CA",
         "hitmark": 46,
-        "hitlag": 0,
+        "hitlag": 0.03,
         "n1": 96,
         "ca": 97,
         "skill": 97,
@@ -51,7 +51,7 @@
         "name": "Special Skill",
         "hitmark": 30,
         "n1": 65,
-        "ca": 75,
+        "ca": 76,
         "skill": 69,
         "burst": 67,
         "dash": 67,
@@ -65,7 +65,7 @@
         "n1": 73,
         "ca": 82,
         "skill": 72,
-        "dash": 73,
+        "dash": 74,
         "jump": 73,
         "walk": 73,
         "swap": 71,
@@ -75,10 +75,10 @@
     },
     "Other": [{
         "name": "Dash",
-        "default": 19
+        "default": 21
     },
     {
         "name": "Jump",
-        "default": 27
+        "default": 29
     }]
 }

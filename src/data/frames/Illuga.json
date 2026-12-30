@@ -76,10 +76,10 @@
     },
     "Other": [{
         "name": "Dash",
-        "default": 19
+        "default": 21
     },
     {
         "name": "Jump",
-        "default": 28
+        "default": 31
     }]
 }

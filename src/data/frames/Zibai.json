@@ -12,12 +12,12 @@
         "hitmark": 12,
         "hitlag": 0.02,
         "next_na": 18,
-        "ca": 30,
-        "walk": 36
+        "ca": 36,
+        "walk": 29
     },
     {
         "name": "N3",
-        "hitmark": [17, 28],
+        "hitmark": [17, 27],
         "hitlag": [0.02, 0.01],
         "next_na": 40,
         "ca": 45,
@@ -75,7 +75,15 @@
         "walk": 103,
         "swap": 96,
         "cd": 0,
-        "energy": 4,
+        "energy": 7,
         "notes": "Both hits land on the same frame"
-    }
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 22
+    },
+    {
+        "name": "Jump",
+        "default": 32
+    }]
 }

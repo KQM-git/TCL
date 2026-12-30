@@ -58,7 +58,7 @@
         "n1": 64,
         "ca": 74,
         "skill": 66,
-        "burst": 63,
+        "burst": 65,
         "walk": 75,
         "notes": "Add 14f of windup from idle"
     },
@@ -68,7 +68,7 @@
         "n1": 49,
         "burst": 44,
         "dash": 46,
-        "jump": 44,
+        "jump": 43,
         "walk": 55,
         "swap": 49,
         "cd": 39
@@ -81,9 +81,9 @@
         "skill": 56,
         "burst": 55,
         "dash": 56,
-        "jump": 56,
-        "walk": 68,
-        "swap": 65,
+        "jump": 55,
+        "walk": 65,
+        "swap": 68,
         "cd": 0
     }],
     "Burst": {
@@ -91,13 +91,13 @@
         "hitmark": [112, 131],
         "n1": 137,
         "ca": 152,
-        "skill": 139,
+        "skill": 138,
         "dash": 138,
-        "jump": 138,
+        "jump": 137,
         "walk": 140,
         "swap": 136,
         "cd": 0,
-        "energy": 9
+        "energy": 4
     },
     "Other": [{
         "name": "Dash",
@@ -105,6 +105,6 @@
     },
     {
         "name": "Jump",
-        "default": 29
+        "default": 28
     }]
 }

@@ -52,13 +52,13 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1dS2l7jwSQYMs6U9D8fBrq-foG2k3s1QV0fIC16uYJU4/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1dS2l7jwSQYMs6U9D8fBrq-foG2k3s1QV0fIC16uYJU4/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Moondew_Cascade
 -->
 
 | String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
 | :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 79.55%    | 25     | 190.92%/s | 1U  | Standard | 8.80         | 2            |
+| 1-Hit  | 79.55%    | 26     | 183.58%/s | 1U  | Standard | 8.80         | 2            |
 | 2-Hit  | 62.26%    | 20     | 186.78%/s | 1U  | Standard | 6.90         | 2            |
 | 3-Hit  | 99.42%    | 74     | 80.61%/s  | 1U  | Standard | 11.00        | 3            |
 

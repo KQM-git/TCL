@@ -54,10 +54,11 @@
         "walk": 60,
         "swap": 54,
         "cd": 0,
-        "energy": 9,
+        "energy": 5,
         "notes": [
         "Water Balls hit every ~42f at Moonsign: Ascendant Gleam"
-        ]
+        ],
+        "ca": 55
     },
     "Other": [{
         "name": "Dash",
@@ -65,6 +66,6 @@
     },
     {
         "name": "Jump",
-        "default": 30
+        "default": 29
     }]
 }

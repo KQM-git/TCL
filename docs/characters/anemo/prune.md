@@ -51,14 +51,14 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames are from https://docs.google.com/spreadsheets/d/1VuV6vKu9V6P6VUFYopiiJXx6eJmwP3fX_3j16NmGGqk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1VuV6vKu9V6P6VUFYopiiJXx6eJmwP3fX_3j16NmGGqk/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Prune
 -->
 
 | String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
 | :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
 | 1-Hit  | 82.66%    | 23     | 215.63%/s | 1U  | Standard | 54.70        | 3            |
-| 2-Hit  | 82.08%    | 48     | 102.60%/s | 1U  | Standard | 54.30        | 3            |
+| 2-Hit  | 82.08%    | 49     | 100.51%/s | 1U  | Standard | 54.30        | 3            |
 | 3-Hit  | 115.56%   | 63     | 110.06%/s | 1U  | Standard | 76.50        | 3            |
 
 </div>
