@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 -->
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Dahlia.png')} alt="Dahlia's gacha art" />
@@ -138,9 +133,11 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Normal Attacks that hit multiple enemies only count as one attack towards Benison stacks, but multi-hit Normal Attacks count as multiple attacks.
+* Attacks against immune enemies count towards Benison stacks.
+* Raiden's Burst attacks do not count towards Benison stacks.
 
 </TabItem>
 </Tabs>
@@ -163,6 +160,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* Hitting multiple enemies at once does not grant additional Benison stacks.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
