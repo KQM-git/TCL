@@ -27,143 +27,27 @@ search: false
 
 ## Attack Mechanics
 
-### Sethos Cannot Elemental ARCC
-
-**By:** @bowtae  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-07" />  
-
-**Finding:**  
-Sethos cannot Elemental ARCC, even when he has maximum charge time reduction from A1.
-
-**Evidence:**  
-[YouTube](https://youtu.be/EyWr35Hakm8)
-
-**Significance:**  
-~~I got nerfed~~ No electro machine gun shenanigans
-
-### Sethos's Piercing Shots Cannot Hit Cores
-
-**By:** @layluhwuh  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-08" />  
-
-**Finding:**  
-sethos's piercing shots cannot hit cores, and instead pierces through
-
-**Evidence:**  
-[YouTube](https://youtu.be/E3JgnxK3omo)  
-so far tested ruin guard, ruin hunter, and aeonblight drake, idk what other enemy has something like this  
-this should apply to his dusk bolts from burst but 1. too lazy to test and 2. they're too far up they probably can't target the cores anyway
-
-**Significance:**  
-first bow character who is bad against cores
-
-### Sethos's Shadowpiercing Shots Can Pierce Through Water
-
-**By:** @layluhwuh  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-12" />  
-
-**Finding:**  
-sethos's shadowpiercing shots can pierce through water
-
-**Evidence:**  
-[YouTube](https://youtu.be/XO92Qo2Mwys)
-
-**Significance:**  
-other bow users are frauds while sethos is not.
+* Sethos cannot Elemental ARCC, even when he has maximum charge time reduction from A1 - [YouTube](https://youtu.be/EyWr35Hakm8) - @bowtae
+* Sethos's piercing shots cannot hit cores, and instead pierces through - [YouTube](https://youtu.be/E3JgnxK3omo) - @layluhwuh
+  * So far tested Ruin Guard, Ruin Hunter, and Aeonblight Drake. This should apply to his Dusk Bolts from Burst, but it was not tested
+* Sethos's Shadowpiercing Shots can pierce through water - [YouTube](https://youtu.be/XO92Qo2Mwys) - @layluhwuh
 
 ## Skill Mechanics
 
-### Sethos Skill Does Not Give Energy on Elemental Reactions to Objects
-
-**By:** @bowtae  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-07" />  
-
-**Finding:**  
-Sethos Skill does not give energy on elemental reactions to objects
-
-**Evidence:**  
-[YouTube](https://youtu.be/zkUyR5B_50k)
-
-**Significance:**  
-Clarification on Skill Energy mechanics
+* Sethos Skill does not give energy on elemental reactions to objects - [YouTube](https://youtu.be/zkUyR5B_50k) - @bowtae
 
 ## Burst Mechanics
 
 ## Ascension Mechanics
 
-### A1 Charge Time Reduction Is Calculated When Entering Aim Mode
-
-**By:** @bowtae  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-07" />  
-
-**Finding:**  
-A1 charge time reduction is calculated at time of entering aim mode.
-
-**Evidence:**  
-[YouTube](https://youtu.be/An1kOHJRzEg)  
-Particles were gained after entering aim mode, putting Sethos at over 20 energy. The charge time of his CA was not reduced.
-
-**Significance:**  
-A1 mechanics
-
-### Evading the A1 Energy Tax
-
-**By:** @bowtae  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-07" />  
-
-**Finding:**  
-Using dash buffer Burst and a high enough ping (at least 28 ping so far), C0 Sethos can burst after firing a Shadowpiercing Shot, evading the A1 energy tax
-
-**Evidence:**  
-[YouTube](https://youtu.be/1h4LDgiXnCw?t=32)  
-To clarify the inputs for tax evasion, you want to dash immediately after shooting, and Burst immediately after pressing Dash. These are really fast inputs, so it can be hard to do.
-
-**Significance:**  
-Allows Non C6 Sethos to do CA Q without an energy penalty
-
-### Energy Needed for a Fast Lvl 1 CA
-
-**By:** @bowtae  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-10" />  
-
-**Finding:**  
-Sethos needs at least 4 energy to fire a fast lvl 1 CA
-
-**Evidence:**  
-[YouTube](https://youtu.be/DkkBOJbHCpY)  
-start at 0 energy  
-burst icon flashes 4 times before sethos can shoot a fast lvl 1 CA  
-after shooting a lvl 1 CA, burst icon flashes 2 more times before sethos can shoot a fast lvl 1 CA
-
-**Significance:**  
-knowing the limits for lvl 1 CA spam
+* A1 charge time reduction is calculated at time of entering aim mode - [YouTube](https://youtu.be/An1kOHJRzEg) - @bowtae
+* Using dash buffer Burst and a high enough ping (at least 28 ping so far), C0 Sethos can burst after firing a Shadowpiercing Shot, evading the A1 energy tax - [YouTube](https://youtu.be/1h4LDgiXnCw?t=32) - @bowtae
+  * To clarify the inputs for tax evasion, you want to dash immediately after shooting, and Burst immediately after pressing Dash
+* Sethos needs at least 4 energy to fire a fast lvl 1 CA - [YouTube](https://youtu.be/DkkBOJbHCpY) - @bowtae
 
 ## Constellation Mechanics
 
 ## Synergies/Interactions
 
-### Amos' Bow Ramps Up While Sethos's Arrows Pierce
-
-**By:** @layluhwuh  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2024-06-06" />  
-
-**Finding:**  
-amos' bow's passive ramps up while shadowpiercing shot is piercing through enemies  
-this also applies to the burst's dusk bolts
-
-**Evidence:**  
-Shadowpiercing Shot: [YouTube](https://youtu.be/pltdLJ5k2i0)  
-the damage is higher on the 2nd target compared to the 1st  
-Dusk Bolts: [YouTube](https://youtu.be/a7XLWh9Ehv0)
-
-**Significance:**  
-none amos is terrible on sethos don't use it  
-the arrows don't snapshot I suppose
+* Amos' Bow's passive ramps up while Shadowpiercing Shot is piercing through enemies - [YouTube](https://youtu.be/pltdLJ5k2i0) - @layluhwuh
+  * This also applies to the Burst's Dusk Bolts - [YouTube](https://youtu.be/a7XLWh9Ehv0) - @layluhwuh
