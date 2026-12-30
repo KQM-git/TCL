@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Vodyanitsa.png')} alt="Vodyanitsa's gacha art" />
@@ -100,6 +95,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Particles      | 1 \(-\) per hit \(0.2s ICD\) | 1 \(-\) per hit \(0.2s ICD\) |
 | GU             | 1U                           | 1U                           |
 | ICD            | Standard, shared             | Standard, shared             |
+| Snapshot       | -                            | Dynamic                      |
 | Damage Element | Hydro                        | Hydro                        |
 | Damage Type    | Skill                        | Skill                        |
 | Interval       | -                            | 3s                           |
@@ -112,15 +108,14 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | :---------------------------------- | :----------------- |
 | Healing \(T9%\)                     | 4.76% Max HP + 548 |
 | Healing Interval                    | 1.5s               |
+| Snapshot                            | Dynamic            |
 | Hydro and Cryo RES Decrease \(T9%\) | 28.5% \(6s\)       |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Each reaction Stellar Swirl DMG instance consumes both a Lead Vocal and a Chorus stack, but only one Chorus stack even with multiple off-field contributors.
 
 </TabItem>
 
