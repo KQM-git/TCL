@@ -16,11 +16,6 @@ Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Nefer.png')} alt="Nefer's gacha art" />
@@ -52,7 +47,7 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames and mv/s are left out: KQMsim does not have this character yet
+frames and mv/s are left out: the ticket's frame sheet has not been added to the site yet
 everything else is from https://genshin-impact.fandom.com/wiki/Nefer and datamined ability data
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Striking_Serpent
 -->
@@ -83,6 +78,10 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
+
+**Notes**
+
+- Nefer's Normal Attacks have an abnormally long window to input the next attack in the sequence.
 
 <!-- **Notes**
 
@@ -120,9 +119,10 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+- Nefer's Skill has standard ICD.
+- Dash cancelling a Phantasm Performance can stop Nefer's 2nd hit from connecting, while all Shade hits (including C6's) still hit.
 
 </TabItem>
 
@@ -148,14 +148,16 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+- Nefer's Burst likely has standard ICD.
 
 </TabItem>
 </Tabs>
 
 ## Frames
+
+- Frame counts by @caramielle.: [Google Sheets](https://docs.google.com/spreadsheets/d/1JMqNGKIXK8KM_rpP3eu8lYFnjYbIuX45f_QqxSBsTYY/edit)
 
 <!-- 
 import charFrames from '@site/src/data/frames/Nefer.json'
@@ -175,6 +177,10 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+- The A1 Base DMG Multiplier is separate from the Lunar-Bloom Base DMG Multiplier of Nefer's and Lauma's Moonsign Benediction passives, and does not multiply Additive Base DMG Bonus.
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
@@ -209,6 +215,10 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} />
+
+**Notes**
+
+- Nefer has a unique Charged Attack end animation at C6, with an extra chess piece due to the extra Shade.
 </TabItem>
 </Tabs>
 
