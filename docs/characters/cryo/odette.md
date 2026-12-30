@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Odette.png')} alt="Odette's gacha art" />
@@ -119,13 +114,11 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Poise Damage                | 15 \(10 for Stellar-Conduct and Stellar Swirl\) | 15 \(10 for Stellar-Conduct and Stellar Swirl\) |
 | Impulse Type                | 2                                               | 2                                               |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Cryo and Stellar hits of the Skill do not snapshot.
 
 </TabItem>
 
@@ -181,6 +174,12 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value="a4" label="Ascension 4">
 <Passive char={char} passive={1} />
+
+**Notes**
+
+* The DMG increase is a separate multiplier.
+* This does not affect Odette's reaction Stellar Swirl DMG.
+
 </TabItem>
 
 <TabItem value='stellar' label='Stellar Jubilee'>
