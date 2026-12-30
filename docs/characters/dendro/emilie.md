@@ -97,9 +97,10 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Lumidouce Case attacks 14 times in its full duration and generates 7 particles in total.
+* At Level 2, only the first hit of each attack can apply Dendro.
 
 </TabItem>
 
@@ -125,9 +126,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Scents can also be created while the Level 3 Lumidouce Case is present.
 
 </TabItem>
 </Tabs>
