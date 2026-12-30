@@ -51,66 +51,42 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1UVYs8kvZzwubh1BhsWSd63uW7RJVh7jlbLU5FEFFTAA/edit for what it does not have, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Favonius_Bladework:_Dancing_Radiance
+Four Winds' Ascension to walk is 65f and to swap is 68f in KQMsim, the frame sheet has 68f and 65f
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| 1-Hit  |           |        |      |
-| 2-Hit  |           |        |      |
-| 3-Hit  |           |        |      |
-| 4-Hit  |           |        |      |
-| 5-Hit  |           |        |      |
--->
+
+| String | Talent 9%        | Frames | MV/s      | Poise Damage  | Impulse Type |
+| :----- | :--------------- | :----- | :-------- | :------------ | :----------- |
+| 1-Hit  | 120.26%          | 23     | 313.72%/s | 87.53         | 3            |
+| 2-Hit  | 44.07% + 81.85%  | 29     | 260.52%/s | 32.08 + 59.57 | 2 + 3        |
+| 3-Hit  | 59.59% + 110.67% | 55     | 185.74%/s | 43.37 + 80.55 | 2 + 3        |
+| 4-Hit  | 101.84% + 54.84% | 40     | 235.02%/s | 74.12 + 39.91 | 2 + 3        |
+| 5-Hit  | 128.15% + 69.00% | 73     | 162.04%/s | 93.27 + 50.22 | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
-| N1C    |           |        |      |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s |
-| :----------- | :-------- | :----- | :--- |
-| Spinning DMG |           |        |      |
-| Final DMG    |           |        |      |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  |
-| :------------ | :-------- | :----- | :--- | :-- |
-| Aimed Shot    |           |        |      | -   |
-| Fully Charged |           |        |      | 1U  |
--->
+| String | Talent 9%        | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :--------------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 157.34% + 84.72% | 58     | 250.41%/s | 50           | 78 + 42      | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 137.03%   | 35           | 2            |
+| Low Plunge DMG  | 274.01%   | 150          | 4            |
+| High Plunge DMG | 342.25%   | 200          | 7            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -119,19 +95,38 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG               | Four Winds' Ascension           |
+| :------------- | :---------------------- | :------------------------------ |
+| DMG \(T9%\)    | 473.28%                 | 298.79% + 160.89%               |
+| Particles      | 6 \(-\)                 | -                               |
+| GU             | 1U                      | 1U                              |
+| ICD            | None                    | None                            |
+| Damage Element | Anemo                   | Pyro/Hydro/Electro/Cryo + Anemo |
+| Damage Type    | Skill                   | Skill                           |
+| Duration       | Sturm und Drang: 12s    | -                               |
+| CD             | Tap: 16s <br/> Hold: 8s | 11s, shared with Azure Devour   |
+| Poise Damage   | 100                     | 65 + 35                         |
+| Impulse Type   | 5                       | Air, 0, 600                     |
+
+| Sturm und Drang | Talent 9%         | Frames | MV/s      | Damage Element                  | Poise Damage  | Impulse Type |
+| :-------------- | :---------------- | :----- | :-------- | :------------------------------ | :------------ | :----------- |
+| 1-Hit           | 150.33%           | 23     | 392.17%/s | Pyro/Hydro/Electro/Cryo         | 87.53         | 3            |
+| 2-Hit           | 55.09% + 102.31%  | 29     | 325.66%/s | Anemo + Pyro/Hydro/Electro/Cryo | 32.08 + 59.57 | 2 + 3        |
+| 3-Hit           | 74.49% + 138.34%  | 55     | 232.18%/s | Anemo + Pyro/Hydro/Electro/Cryo | 43.37 + 80.55 | 2 + 3        |
+| 4-Hit           | 127.30% + 68.55%  | 40     | 293.77%/s | Pyro/Hydro/Electro/Cryo + Anemo | 74.12 + 39.91 | 2 + 3        |
+| 5-Hit           | 160.18% + 86.25%  | 73     | 202.55%/s | Pyro/Hydro/Electro/Cryo + Anemo | 93.27 + 50.22 | 6            |
+| CA              | 196.67% + 105.90% | 58     | 313.00%/s | Pyro/Hydro/Electro/Cryo + Anemo | 78 + 42       | 6            |
+
+| Special CA   | Talent 9%              | Frames | MV/s      | Damage Element                  | Poise Damage  | Impulse Type                                 |
+| :----------- | :--------------------- | :----- | :-------- | :------------------------------ | :------------ | :------------------------------------------- |
+| Azure Devour | 159.12% ×2 + 85.68% ×2 | 64     | 459.00%/s | Pyro/Hydro/Electro/Cryo + Anemo | 39 ×2 + 21 ×2 | 1st slash: 7 <br/> 2nd slash: Air, 200, -600 |
+
+| Attribute           | Normal Attacks                                           | Charged Attacks and Azure Devour                         |
+| :------------------ | :------------------------------------------------------- | :------------------------------------------------------- |
+| Sturm und Drang GU  | 1U                                                       | 1U                                                       |
+| Sturm und Drang ICD | Standard, separate for Anemo and Pyro/Hydro/Electro/Cryo | Standard, separate for Anemo and Pyro/Hydro/Electro/Cryo |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +141,19 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | 1-Hit                                                            | 2-Hit   |
+| :------------- | :--------------------------------------------------------------- | :------ |
+| DMG \(T9%\)    | 572.83%                                                          | 308.45% |
+| GU             | 1U                                                               | 1U      |
+| ICD            | None                                                             | None    |
+| Damage Element | Pyro/Hydro/Electro/Cryo \(Anemo if there are none in the party\) | Anemo   |
+| Damage Type    | Burst                                                            | Burst   |
+| Energy Cost    | 60                                                               | 60      |
+| Cooldown       | 15s                                                              | 15s     |
+| Poise Damage   | 130                                                              | 70      |
+| Impulse Type   | Air, 0, 600                                                      | 4       |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -171,12 +166,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Varka.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1UVYs8kvZzwubh1BhsWSd63uW7RJVh7jlbLU5FEFFTAA/edit" />
 
 ## Ascension Passives
 

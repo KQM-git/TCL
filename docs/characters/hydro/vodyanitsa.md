@@ -51,60 +51,35 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have a published frame source yet
+everything else is from https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Psyshkhwe_Arietta
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 73.75%    | 1U  | Standard | 8.10         | 2            |
+| 2-Hit  | 68.39%    | 1U  | Standard | 7.50         | 2            |
+| 3-Hit  | 83.81%    | 1U  | Standard | 9.20         | 2            |
+| 4-Hit  | 111.46%   | 1U  | Standard | 12.30        | 2            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String | Talent 9% | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
+| :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
+| CA     | 210.39%   | 50           | 1U  | None | 90           | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
@@ -119,19 +94,27 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG                    | Horn of Spring's Call        |
+| :------------- | :--------------------------- | :--------------------------- |
+| DMG \(T9%\)    | 5.56% Max HP                 | 5.56% Max HP                 |
+| Particles      | 1 \(-\) per hit \(0.2s ICD\) | 1 \(-\) per hit \(0.2s ICD\) |
+| GU             | 1U                           | 1U                           |
+| ICD            | Standard, shared             | Standard, shared             |
+| Damage Element | Hydro                        | Hydro                        |
+| Damage Type    | Skill                        | Skill                        |
+| Interval       | -                            | 3s                           |
+| Duration       | -                            | 16s                          |
+| CD             | 16s                          | -                            |
+| Poise Damage   | 50                           | 30                           |
+| Impulse Type   | 2                            | 2                            |
+
+| Attribute                           | Song of Ages Past  |
+| :---------------------------------- | :----------------- |
+| Healing \(T9%\)                     | 4.76% Max HP + 548 |
+| Healing Interval                    | 1.5s               |
+| Hydro and Cryo RES Decrease \(T9%\) | 28.5% \(6s\)       |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +129,20 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute                           | Burst         |
+| :---------------------------------- | :------------ |
+| DMG \(T9%\)                         | 77.65% Max HP |
+| Song of Ages Past DMG Bonus \(T9%\) | 81.6%         |
+| GU                                  | 2U            |
+| ICD                                 | None          |
+| Damage Element                      | Hydro         |
+| Damage Type                         | Burst         |
+| Energy Cost                         | 60            |
+| Cooldown                            | 15s           |
+| Poise Damage                        | 150           |
+| Impulse Type                        | 7             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

@@ -52,47 +52,41 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1iOPmOa6RcDB2yTt4lP2phoZ4gCHe0x217bP427Fl3vY/edit for what it does not have, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Radiant_Wingslash
+Denial of Darkness ICD is 0.3s in KQMsim, standard in the datamine and on the wiki, the result is the same for one Skill use
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| 1-Hit  |           |        |      |
-| 2-Hit  |           |        |      |
-| 3-Hit  |           |        |      |
-| 4-Hit  |           |        |      |
-| 5-Hit  |           |        |      |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 83.87%    | 19     | 264.85%/s | 47.80        | 3            |
+| 2-Hit  | 75.33%    | 14     | 322.84%/s | 42.90        | 3            |
+| 3-Hit  | 53.58% ×2 | 48     | 133.95%/s | 30.50 ×2     | 3            |
+| 4-Hit  | 130.72%   | 66     | 118.84%/s | 74.50        | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
-| N1C    |           |        |      |
--->
-
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 208.40%   | 53     | 235.92%/s | 20           | 120          | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -101,19 +95,21 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute          | Confirmation of Purity | Denial of Darkness         |
+| :----------------- | :--------------------- | :------------------------- |
+| DMG \(T9%\)        | 179.52%                | 122.81% + 90.44% + 109.89% |
+| Particles          | 4 \(-\)                | 4 \(-\)                    |
+| GU                 | 1U                     | 1U                         |
+| ICD                | None                   | Standard                   |
+| Damage Element     | Pyro                   | Pyro                       |
+| Damage Type        | Skill                  | Skill                      |
+| Energy Regenerated | 30 \(6s CD\)           | 30 \(6s CD\)               |
+| Duration           | 30s                    | 30s                        |
+| CD                 | 12s                    | 12s                        |
+| Poise Damage       | 100                    | 40 + 30 + 30               |
+| Impulse Type       | Air, 0, 600            | 3                          |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -128,19 +124,21 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | Principle of Purity         | Dragon of White Flame | Principle of Darkness                         | Dragon of Dark Decay |
+| :------------- | :-------------------------- | :-------------------- | :-------------------------------------------- | :------------------- |
+| DMG \(T9%\)    | 202.23% + 163.88% + 190.13% | 160.89%               | 213.25% + 172.99% + 190.13%                   | 220.73%              |
+| GU             | 1U                          | 1U                    | 1U                                            | 1U                   |
+| ICD            | Standard                    | 1.5s                  | Standard                                      | 2s                   |
+| Damage Element | Pyro                        | Pyro                  | Pyro                                          | Pyro                 |
+| Damage Type    | Burst                       | Burst                 | Burst                                         | Burst                |
+| Interval       | -                           | 0.98s                 | -                                             | 1.23s                |
+| Energy Cost    | 70                          | -                     | 70                                            | -                    |
+| Duration       | -                           | 20s                   | -                                             | 20s                  |
+| Cooldown       | 18s                         | -                     | 18s                                           | -                    |
+| Poise Damage   | 30 + 20 + 20                | 20                    | 30 + 20 + 20                                  | 20                   |
+| Impulse Type   | 3                           | 3                     | 1st hit: Air, 0, 600 <br/> 2nd and 3rd hit: 3 | 3                    |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -153,12 +151,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Durin.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1iOPmOa6RcDB2yTt4lP2phoZ4gCHe0x217bP427Fl3vY/edit" />
 
 ## Ascension Passives
 

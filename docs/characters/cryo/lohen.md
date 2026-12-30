@@ -51,60 +51,37 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have a published frame source yet
+everything else is from https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Lohen
+Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim has standard
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9%        | Poise Damage | Impulse Type |
+| :----- | :--------------- | :----------- | :----------- |
+| 1-Hit  | 99.19%           | 50.20        | 3            |
+| 2-Hit  | 103.70%          | 52.50        | 3            |
+| 3-Hit  | 46.70% ×3        | 24.00 ×3     | 2 + 3 + 3    |
+| 4-Hit  | 138.21%          | 70.00        | 3            |
+| 5-Hit  | 67.72% + 101.57% | 43.00 ×2     | 2 + 5        |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String | Talent 9%  | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :--------- | :----------- | :----------- | :----------- |
+| CA     | 121.03% ×2 | 25           | 60 ×2        | 2 + 4        |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
@@ -119,19 +96,29 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Etched Into Bone and Soul               |
+| :------------- | :-------------------------------------- |
+| DMG \(T9%\)    | 102.00% ×4                              |
+| Particles      | 1 \(-\) per Masterstroke hit \(2s ICD\) |
+| GU             | 1U                                      |
+| ICD            | Standard                                |
+| Damage Element | Cryo                                    |
+| Damage Type    | Skill                                   |
+| Duration       | Masterstroke: 13s                       |
+| CD             | 18s                                     |
+| Poise Damage   | 35 ×4                                   |
+| Impulse Type   | 1st to 3rd hit: 2 <br/> 4th hit: 5      |
+
+| Masterstroke      | Talent 9%         | GU  | ICD               | Poise Damage | Impulse Type |
+| :---------------- | :---------------- | :-- | :---------------- | :----------- | :----------- |
+| 1-Hit             | 148.79%           | 1U  | 5s/2 Hits, shared | 50.20        | 3            |
+| 2-Hit             | 155.55%           | 1U  | 5s/2 Hits, shared | 52.50        | 3            |
+| 3-Hit             | 70.05% ×3         | 1U  | 5s/2 Hits, shared | 24.00 ×3     | 2 + 3 + 3    |
+| 4-Hit             | 207.31%           | 1U  | 5s/2 Hits, shared | 70.00        | 3            |
+| 5-Hit             | 101.57% + 152.36% | 1U  | 5s/2 Hits, shared | 43.00 ×2     | 2 + 5        |
+| CA \(10 Stamina\) | 181.54% ×2        | 1U  | 5s/2 Hits, shared | 60 ×2        | 2 + 4        |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +133,19 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | Burst                              |
+| :------------- | :--------------------------------- |
+| DMG \(T9%\)    | 201.96% ×6                         |
+| GU             | 1U                                 |
+| ICD            | Standard                           |
+| Damage Element | Cryo                               |
+| Damage Type    | Burst                              |
+| Energy Cost    | 60                                 |
+| Cooldown       | 15s                                |
+| Poise Damage   | 40 ×6                              |
+| Impulse Type   | 1st to 5th hit: 2 <br/> 6th hit: 7 |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

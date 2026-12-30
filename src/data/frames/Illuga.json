@@ -1,0 +1,85 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 13,
+        "hitlag": 0.03,
+        "next_na": 14,
+        "ca": 21,
+        "walk": 30
+    },
+    {
+        "name": "N2",
+        "hitmark": 16,
+        "hitlag": 0.03,
+        "next_na": 21,
+        "ca": 21,
+        "walk": 33
+    },
+    {
+        "name": "N3",
+        "hitmark": [20, 32],
+        "hitlag": [0.06, 0],
+        "next_na": 45,
+        "ca": 52,
+        "walk": 57
+    },
+    {
+        "name": "N4",
+        "hitmark": 43,
+        "hitlag": 0.09,
+        "next_na": 66,
+        "walk": 80
+    }],
+    "CA": {
+        "name": "CA",
+        "release": 23,
+        "hitlag": 0,
+        "n1": 63,
+        "skill": 64,
+        "burst": 64,
+        "walk": 66,
+        "swap": 61
+    },
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": 27,
+        "n1": 38,
+        "burst": 38,
+        "dash": 37,
+        "jump": 39,
+        "walk": 47,
+        "swap": 36,
+        "cd": 24
+    },
+    {
+        "name": "Hold",
+        "hitmark": 36,
+        "n1": 50,
+        "burst": 50,
+        "dash": 50,
+        "jump": 49,
+        "walk": 58,
+        "swap": 49,
+        "cd": 33
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 48,
+        "n1": 65,
+        "skill": 65,
+        "dash": 64,
+        "jump": 64,
+        "walk": 64,
+        "swap": 62,
+        "cd": 0,
+        "energy": 6
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}

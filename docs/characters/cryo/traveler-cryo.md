@@ -107,21 +107,26 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
+<!--
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1AiGd5rDlKE22InFTKiRyqAKXMDg4qfvginvzWf_BwnA/edit for what it does not have
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Ice_Fog_Piercer
 -->
+
+| Attribute      | Skill DMG | Ice Crystal                                                                        |
+| :------------- | :-------- | :--------------------------------------------------------------------------------- |
+| DMG \(T9%\)    | 155.86%   | 36.37%                                                                             |
+| Particles      | 3 \(-\)   | -                                                                                  |
+| GU             | 1U        | 1U                                                                                 |
+| ICD            | Standard  | 2.5s                                                                               |
+| Damage Element | Cryo      | Cryo                                                                               |
+| Damage Type    | Skill     | Skill                                                                              |
+| Interval       | -         | 2 hits every 2.9s <br/> Stellar-Conduct: 0.2s, triggered by the Traveler's attacks |
+| Duration       | -         | 12s                                                                                |
+| CD             | 15s       | -                                                                                  |
+| Poise Damage   | 25        | 15                                                                                 |
+| Impulse Type   | 4         | 0                                                                                  |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -136,21 +141,21 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute                             | Ice Javelin                   | Ice Javelin \(Stellar-Conduct\) | Ice Javelin \(Stellar Swirl\) |
+| :------------------------------------ | :---------------------------- | :------------------------------ | :---------------------------- |
+| DMG \(T9%\)                           | 93.72% per hit                | 62.48% per hit                  | 93.72% per hit                |
+| DMG Bonus per Frostglow Stack \(T9%\) | 4.69%                         | 3.12%                           | 4.69%                         |
+| Hits                                  | 3 \(5 at 8 Frostglow stacks\) | 3 \(5 at 8 Frostglow stacks\)   | 3 \(5 at 8 Frostglow stacks\) |
+| GU                                    | 1U                            | 0U                              | 0U                            |
+| ICD                                   | Standard                      | None                            | None                          |
+| Damage Element                        | Cryo                          | Cryo                            | Cryo                          |
+| Damage Type                           | Burst                         | Stellar-Conduct                 | Stellar Swirl                 |
+| Energy Cost                           | 60                            | 60                              | 60                            |
+| Cooldown                              | 15s                           | 15s                             | 15s                           |
+| Poise Damage                          | 20                            | 20                              | 20                            |
+| Impulse Type                          | 4                             | 4                               | 4                             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -170,11 +175,12 @@ import Frames from '@site/src/components/char/Frames'
 import commonFrames from '@site/src/data/frames/Traveler_(Common).json'
 
 <Frames data={commonFrames} />
-<!--
+
 ### Cryo
-import anemoFrames from '@site/src/data/frames/Traveler_(Cryo).json'
-<Frames data={anemoFrames} />
--->
+
+import cryoFrames from '@site/src/data/frames/Traveler_(Cryo).json'
+
+<Frames data={cryoFrames} source="https://docs.google.com/spreadsheets/d/1AiGd5rDlKE22InFTKiRyqAKXMDg4qfvginvzWf_BwnA/edit" />
 
 ## Ascension Passives
 

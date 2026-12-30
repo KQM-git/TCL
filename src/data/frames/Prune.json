@@ -1,0 +1,84 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 19,
+        "hitlag": 0.03,
+        "next_na": 23,
+        "ca": 47,
+        "walk": 43
+    },
+    {
+        "name": "N2",
+        "hitmark": 24,
+        "hitlag": 0.03,
+        "next_na": 49,
+        "ca": 50,
+        "walk": 54
+    },
+    {
+        "name": "N3",
+        "hitmark": 42,
+        "hitlag": 0.03,
+        "next_na": 63,
+        "walk": 84
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 46,
+        "hitlag": 0.03,
+        "n1": 96,
+        "ca": 97,
+        "skill": 97,
+        "burst": 97,
+        "walk": 116,
+        "swap": 95,
+        "notes": "Includes ~10f of windup"
+    },
+    "Skill": [{
+        "name": "Cast",
+        "hitmark": 26,
+        "n1": 56,
+        "ca": 59,
+        "skill": 41,
+        "burst": 28,
+        "dash": 28,
+        "jump": 29,
+        "walk": 44,
+        "swap": 27,
+        "cd": 25
+    },
+    {
+        "name": "Special Skill",
+        "hitmark": 30,
+        "n1": 65,
+        "ca": 76,
+        "skill": 69,
+        "burst": 67,
+        "dash": 67,
+        "jump": 66,
+        "walk": 82,
+        "swap": 65
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 34,
+        "n1": 73,
+        "ca": 82,
+        "skill": 72,
+        "dash": 74,
+        "jump": 73,
+        "walk": 73,
+        "swap": 71,
+        "cd": 0,
+        "energy": 18,
+        "notes": "Witchlure Bell first hits ~137f after the Burst hit"
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 29
+    }]
+}

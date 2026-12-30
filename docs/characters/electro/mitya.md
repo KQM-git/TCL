@@ -51,60 +51,38 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have a published frame source yet
+everything else is from https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Chain_Reaction
+Gradient Detonation ICD is standard in the datamine and on the wiki, KQMsim has none
+Gradient Detonation Stellar-Conduct impulse type is left out: the datamine and wiki have both 3 and Heavy, 100, 600 without saying which hits use which, needs in-game testing
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 99.96%    | 1U  | Standard | 11.00        | 2            |
+| 2-Hit  | 82.11%    | 1U  | Standard | 9.10         | 2            |
+| 3-Hit  | 117.34%   | 1U  | Standard | 12.90        | 2            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String                                      | Talent 9%  | Stamina Cost | GU  | ICD      | Damage Type     | Poise Damage | Impulse Type |
+| :------------------------------------------ | :--------- | :----------- | :-- | :------- | :-------------- | :----------- | :----------- |
+| CA                                          | 232.70%    | 50           | 1U  | None     | Charged         | 80           | 2            |
+| Gradient Detonation                         | 285.60%    | -            | 1U  | Standard | Charged         | 30           | 2            |
+| Gradient Detonation \(per Gradient Beacon\) | 380.80% EM | -            | 0U  | None     | Stellar-Conduct | 40           | ?            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
@@ -119,19 +97,30 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Tap                 | Hold                |
+| :------------- | :------------------ | :------------------ |
+| DMG \(T9%\)    | 154.22%             | 220.32%             |
+| Particles      | 5 \(-\) \(6s ICD\)  | 5 \(-\) \(6s ICD\)  |
+| GU             | 1U                  | 1U                  |
+| ICD            | None                | None                |
+| Damage Element | Electro             | Electro             |
+| Damage Type    | Skill               | Skill               |
+| Duration       | Detection Core: 25s | Detection Core: 25s |
+| CD             | 18s                 | 18s                 |
+| Poise Damage   | 75                  | 100                 |
+| Impulse Type   | Light, 100, 600     | Light, 100, 600     |
+
+| Attribute      | Steady State Core | Gradient Beacon Consumption | Core Detonation                |
+| :------------- | :---------------- | :-------------------------- | :----------------------------- |
+| DMG \(T9%\)    | 122.40%           | 136.00% EM                  | 156.40% EM per Gradient Beacon |
+| GU             | 1U                | 0U                          | 0U                             |
+| ICD            | Standard          | None                        | None                           |
+| Damage Element | Electro           | Electro                     | Electro                        |
+| Damage Type    | Skill             | Stellar-Conduct             | Stellar-Conduct                |
+| Poise Damage   | 20                | 35                          | 35                             |
+| Impulse Type   | Light, 100, 600   | Heavy, 100, 600             | Heavy, 100, 600                |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +135,20 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute                  | Burst                     |
+| :------------------------- | :------------------------ |
+| DMG \(T9%\)                | 567.12% ATK + 1134.24% EM |
+| Gradient Beacons Generated | 3                         |
+| GU                         | 2U                        |
+| ICD                        | None                      |
+| Damage Element             | Electro                   |
+| Damage Type                | Burst                     |
+| Energy Cost                | 60                        |
+| Cooldown                   | 15s                       |
+| Poise Damage               | 150                       |
+| Impulse Type               | Air, 100, 600             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

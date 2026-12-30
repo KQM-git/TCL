@@ -1,0 +1,89 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0.01,
+        "next_na": 18,
+        "ca": 21,
+        "walk": 40
+    },
+    {
+        "name": "N2",
+        "hitmark": 12,
+        "hitlag": 0.02,
+        "next_na": 18,
+        "ca": 36,
+        "walk": 29
+    },
+    {
+        "name": "N3",
+        "hitmark": [17, 27],
+        "hitlag": [0.02, 0.01],
+        "next_na": 40,
+        "ca": 45,
+        "walk": 40
+    },
+    {
+        "name": "N4",
+        "hitmark": 27,
+        "hitlag": 0.03,
+        "next_na": 57,
+        "ca": 79,
+        "skill": 30,
+        "walk": 67,
+        "notes": "Lunar-Crystallize hit at ~47f during Lunar Phase Shift"
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": [32, 32],
+        "hitlag": [0, 0.06],
+        "n1": 72,
+        "skill": 70,
+        "burst": 70,
+        "walk": 72,
+        "swap": 69
+    },
+    "Skill": [{
+        "name": "Cast",
+        "n1": 28,
+        "skill": 28,
+        "burst": 29,
+        "dash": 27,
+        "jump": 27,
+        "walk": 41,
+        "swap": 52,
+        "cd": 18
+    },
+    {
+        "name": "Spirit Steed's Stride",
+        "hitmark": [30, 34],
+        "n1": 45,
+        "skill": 54,
+        "burst": 45,
+        "dash": 42,
+        "jump": 43,
+        "walk": 47,
+        "swap": 61
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 95,
+        "n1": 97,
+        "skill": 98,
+        "dash": 98,
+        "jump": 99,
+        "walk": 103,
+        "swap": 96,
+        "cd": 0,
+        "energy": 7,
+        "notes": "Both hits land on the same frame"
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 22
+    },
+    {
+        "name": "Jump",
+        "default": 32
+    }]
+}

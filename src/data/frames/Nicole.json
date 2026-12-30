@@ -1,0 +1,70 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 10,
+        "hitlag": 0,
+        "next_na": 18,
+        "ca": 19,
+        "walk": 26,
+        "notes": "Add ~7f of windup after N3, or 3f after CA"
+    },
+    {
+        "name": "N2",
+        "hitmark": 8,
+        "hitlag": 0,
+        "next_na": 22,
+        "ca": 17,
+        "walk": 34
+    },
+    {
+        "name": "N3",
+        "hitmark": 38,
+        "hitlag": 0,
+        "next_na": 52,
+        "ca": 52,
+        "walk": 67
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 66,
+        "hitlag": 0,
+        "n1": 99,
+        "ca": 99,
+        "walk": 99
+    },
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 9,
+        "n1": 40,
+        "ca": 40,
+        "skill": 33,
+        "burst": 32,
+        "dash": 34,
+        "jump": 32,
+        "walk": 42,
+        "swap": 31,
+        "cd": 0
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 108,
+        "n1": 117,
+        "ca": 120,
+        "skill": 116,
+        "dash": 118,
+        "jump": 117,
+        "walk": 128,
+        "swap": 113,
+        "cd": 0,
+        "energy": 12,
+        "notes": "Arcane Projection hits ~30f after being triggered"
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 22
+    },
+    {
+        "name": "Jump",
+        "default": 32
+    }]
+}

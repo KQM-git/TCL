@@ -1,0 +1,102 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0.02,
+        "next_na": 19,
+        "ca": 21,
+        "walk": 29
+    },
+    {
+        "name": "N2",
+        "hitmark": 9,
+        "hitlag": 0.03,
+        "next_na": 14,
+        "ca": 21,
+        "walk": 30
+    },
+    {
+        "name": "N3",
+        "hitmark": [14, 37],
+        "hitlag": [0, 0.03],
+        "next_na": 48,
+        "ca": 43,
+        "walk": 55
+    },
+    {
+        "name": "N4",
+        "hitmark": 38,
+        "hitlag": 0.05,
+        "next_na": 66,
+        "walk": 65
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 17,
+        "hitlag": 0,
+        "n1": 53,
+        "skill": 52,
+        "burst": 52,
+        "walk": 58,
+        "swap": 51
+    },
+    "Skill": [{
+        "name": "Cast",
+        "n1": 16,
+        "skill": 15,
+        "burst": 4,
+        "dash": 14,
+        "jump": 14,
+        "walk": 49,
+        "swap": 13,
+        "notes": "n1 is the frames until Denial of Darkness, skill until Confirmation of Purity"
+    },
+    {
+        "name": "Confirmation of Purity",
+        "hitmark": 35,
+        "n1": 62,
+        "skill": 53,
+        "burst": 50,
+        "dash": 46,
+        "jump": 47,
+        "walk": 83,
+        "swap": 48,
+        "cd": 0
+    },
+    {
+        "name": "Denial of Darkness",
+        "hitmark": [32, 37, 42],
+        "n1": 64,
+        "skill": 48,
+        "burst": 45,
+        "dash": 42,
+        "jump": 41,
+        "walk": 67,
+        "swap": 43,
+        "cd": 0
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [97, 121, 154],
+        "n1": 103,
+        "skill": 103,
+        "dash": 102,
+        "jump": 104,
+        "walk": 102,
+        "swap": 102,
+        "cd": 0,
+        "energy": 10,
+        "notes": [
+        "Dragon of White Flame: first hit 60f after the last Burst hit, then every ~59f (20 hits)",
+        "Dragon of Dark Decay: first hit 95f after the last Burst hit, then released every ~74f"
+        ]
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}

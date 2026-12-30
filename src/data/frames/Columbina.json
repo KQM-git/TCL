@@ -1,0 +1,96 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 25,
+        "hitlag": 0,
+        "next_na": 26,
+        "ca": 26,
+        "walk": 38,
+        "notes": "Counted after N3 or CA, 2f shorter otherwise"
+    },
+    {
+        "name": "N2",
+        "hitmark": 20,
+        "hitlag": 0,
+        "next_na": 20,
+        "ca": 33,
+        "walk": 37
+    },
+    {
+        "name": "N3",
+        "hitmark": 41,
+        "hitlag": 0,
+        "next_na": 74,
+        "ca": 71,
+        "walk": 76
+    }],
+    "CA": [{
+        "name": "CA",
+        "hitmark": 57,
+        "hitlag": 0,
+        "n1": 94,
+        "ca": 101,
+        "walk": 99,
+        "notes": [
+            "Hitmark is without windup, add 15f from idle or 3f after another Charged Attack, and remove 2f after Normal Attacks"
+        ]
+    },
+    {
+        "name": "Moondew Cleanse",
+        "hitmark": [50, 58, 80],
+        "n1": 82,
+        "ca": 80,
+        "walk": 124,
+        "notes": [
+            "Hitmarks are without windup, add 12f from idle or 3f after another Charged Attack, and remove 5f after Normal Attacks",
+            "Verdant Dew is consumed at 43f, also without windup",
+            "Moondew Cleanse to normal Charged Attack is 89f"
+        ],
+        "skill": 43,
+        "burst": 43,
+        "dash": 43,
+        "jump": 43,
+        "swap": 43
+    }],
+    "Skill": [{
+        "name": "Cast",
+        "hitmark": 21,
+        "n1": 41,
+        "ca": 40,
+        "burst": 28,
+        "dash": 27,
+        "jump": 32,
+        "walk": 41,
+        "swap": 26,
+        "cd": 20,
+        "notes": "Gravity Ripple hits every ~117f",
+        "skill": 28
+    },
+    {
+        "name": "Gravity Interference",
+        "hitmark": 43,
+        "notes": "Lunar-Bloom hits at 51f, 56f, 62f, 71f and 82f after Gravity is full"
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 110,
+        "n1": 131,
+        "ca": 130,
+        "skill": 122,
+        "dash": 122,
+        "jump": 124,
+        "walk": 131,
+        "swap": 122,
+        "cd": 1,
+        "energy": 6
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 20
+    },
+    {
+        "name": "Jump",
+        "default": 48,
+        "notes": "52f after a dash"
+    }]
+}

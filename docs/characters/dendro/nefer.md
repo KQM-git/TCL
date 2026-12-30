@@ -52,60 +52,35 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have this character yet
+everything else is from https://genshin-impact.fandom.com/wiki/Nefer and datamined ability data
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Striking_Serpent
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| 1-Hit  |           |        |      |
-| 2-Hit  |           |        |      |
-| 3-Hit  |           |        |      |
-| 4-Hit  |           |        |      |
-| 5-Hit  |           |        |      |
--->
+
+| String | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 64.72%    | 1U  | Standard | 39.40        | 3            |
+| 2-Hit  | 63.86%    | 1U  | Standard | 40.90        | 3            |
+| 3-Hit  | 42.91% ×2 | 1U  | Standard | 26.35 ×2     | 3            |
+| 4-Hit  | 103.69%   | 1U  | Standard | 63.40        | 4            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
-| N1C    |           |        |      |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s |
-| :----------- | :-------- | :----- | :--- |
-| Spinning DMG |           |        |      |
-| Final DMG    |           |        |      |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  |
-| :------------ | :-------- | :----- | :--- | :-- |
-| Aimed Shot    |           |        |      | -   |
-| Fully Charged |           |        |      | 1U  |
--->
+| String | Talent 9% | Stamina Cost                                      | GU  | ICD  | Poise Damage | Impulse Type |
+| :----- | :-------- | :------------------------------------------------ | :-- | :--- | :----------- | :----------- |
+| CA     | 222.50%   | 50 \(25 in Shadow Dance\), 18.15/s while charging | 1U  | None | 100          | 7            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
@@ -120,19 +95,28 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG                |
+| :------------- | :----------------------- |
+| DMG \(T9%\)    | 129.85% ATK + 259.71% EM |
+| Particles      | 2~3 \(1:2\)              |
+| GU             | 1U                       |
+| ICD            | Standard                 |
+| Damage Element | Dendro                   |
+| Damage Type    | Skill                    |
+| Duration       | Shadow Dance: 9s         |
+| CD             | 9s \(2 charges\)         |
+| Poise Damage   | 50                       |
+| Impulse Type   | 3                        |
+
+| Phantasm Performance | Talent 9%               | GU  | ICD              | Damage Type | Poise Damage | Impulse Type  |
+| :------------------- | :---------------------- | :-- | :--------------- | :---------- | :----------- | :------------ |
+| Nefer 1-Hit          | 41.89% ATK + 83.78% EM  | 1U  | Standard, shared | Charged     | 20           | 2             |
+| Nefer 2-Hit          | 54.45% ATK + 108.91% EM | 1U  | Standard, shared | Charged     | 30           | Heavy, 240, 0 |
+| Shades 1-Hit         | 163.20% EM              | 0U  | None             | Lunar-Bloom | 20           | Heavy, 140, 0 |
+| Shades 2-Hit         | 163.20% EM              | 0U  | None             | Lunar-Bloom | 20           | Heavy, 140, 0 |
+| Shades 3-Hit         | 217.60% EM              | 0U  | None             | Lunar-Bloom | 30           | Heavy, 240, 0 |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -147,19 +131,20 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute                                     | 1-Hit                    | 2-Hit                     |
+| :-------------------------------------------- | :----------------------- | :------------------------ |
+| DMG \(T9%\)                                   | 381.89% ATK + 763.78% EM | 572.83% ATK + 1145.66% EM |
+| DMG Bonus per Veil of Falsehood Stack \(T9%\) | 37%                      | 37%                       |
+| GU                                            | 1U                       | 1U                        |
+| ICD                                           | Standard, shared         | Standard, shared          |
+| Damage Element                                | Dendro                   | Dendro                    |
+| Damage Type                                   | Burst                    | Burst                     |
+| Energy Cost                                   | 60                       | 60                        |
+| Cooldown                                      | 15s                      | 15s                       |
+| Poise Damage                                  | 50                       | 100                       |
+| Impulse Type                                  | Heavy, 400, 0            | Air, 100, 700             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

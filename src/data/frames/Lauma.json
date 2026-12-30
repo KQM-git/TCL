@@ -1,0 +1,110 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 14,
+        "hitlag": 0,
+        "next_na": 29,
+        "ca": 17,
+        "walk": 26
+    },
+    {
+        "name": "N2",
+        "hitmark": 11,
+        "hitlag": 0,
+        "next_na": 33,
+        "ca": 19,
+        "walk": 28
+    },
+    {
+        "name": "N3",
+        "hitmark": 16,
+        "hitlag": 0,
+        "next_na": 38,
+        "ca": 33,
+        "walk": 38
+    }],
+    "CA": [{
+        "name": "Spirit Envoy (enter)",
+        "n1": 61,
+        "ca": 63,
+        "skill": 63,
+        "burst": 63,
+        "notes": "ca is the frames until Spiritcall Prayer",
+        "swap": 49,
+        "jump": 49
+    },
+    {
+        "name": "Spiritcall Prayer",
+        "release": 67,
+        "hitmark": 73,
+        "hitlag": 0,
+        "n1": 67,
+        "ca": 68,
+        "walk": 68,
+        "skill": 67,
+        "burst": 67,
+        "dash": 67,
+        "jump": 67,
+        "swap": 67
+    }],
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": 16,
+        "n1": 38,
+        "ca": 38,
+        "skill": 42,
+        "burst": 38,
+        "dash": 37,
+        "jump": 38,
+        "walk": 38,
+        "swap": 36,
+        "cd": 13
+    },
+    {
+        "name": "Hold",
+        "hitmark": 45,
+        "n1": 57,
+        "ca": 57,
+        "skill": 64,
+        "burst": 59,
+        "dash": 58,
+        "jump": 57,
+        "walk": 58,
+        "swap": 56,
+        "cd": 13,
+        "notes": [
+            "Verdant Dew is consumed at 29f"
+        ]
+    },
+    {
+        "name": "Frostgrove Sanctuary",
+        "hitmark": 62,
+        "notes": [
+            "First hit is 62f after the start of the Skill, then every ~117f (8 hits)"
+        ]
+    }],
+    "Burst": {
+        "name": "Cast",
+        "n1": 111,
+        "ca": 110,
+        "skill": 110,
+        "dash": 111,
+        "jump": 112,
+        "walk": 111,
+        "swap": 109,
+        "cd": 0,
+        "energy": 8,
+        "notes": [
+        "Pale Hymn is gained at ~99f",
+        "Burst -> Spirit Envoy is 115f"
+        ]
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 22
+    },
+    {
+        "name": "Jump",
+        "default": 32
+    }]
+}

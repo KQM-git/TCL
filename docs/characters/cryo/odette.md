@@ -51,66 +51,41 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1J1HoWicrDBr5rsnYc399OzKWH5V--1nC3LT8z_VGTEQ/edit for what it does not have, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Odette
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 95.27%          | 17     | 336.25%/s | 54.27        | 3            |
+| 2-Hit  | 94.64%          | 19     | 298.86%/s | 53.91        | 3            |
+| 3-Hit  | 59.91% + 70.33% | 54     | 144.71%/s | 37.09 ×2     | 3            |
+| 4-Hit  | 137.01%         | 53     | 155.11%/s | 78.04        | 3            |
+| 5-Hit  | 165.74%         | 62     | 160.39%/s | 94.41        | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 197.34%   | 83     | 142.66%/s | 20           | 120          | 4            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
--->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -119,19 +94,32 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG           | Coda at Dawn's Tolling DoT | Coda at Dawn's Tolling Final Hit                            |
+| :------------- | :------------------ | :------------------------- | :---------------------------------------------------------- |
+| DMG \(T9%\)    | 183.74%             | 162.93% ×3                 | 519.79% \(Stellar-Conduct\) <br/> 779.69% \(Stellar Swirl\) |
+| Particles      | 5 \(-\) \(12s ICD\) | -                          | -                                                           |
+| GU             | 1U                  | 1U                         | 0U                                                          |
+| ICD            | None                | 3s                         | None                                                        |
+| Damage Element | Cryo                | Cryo                       | Cryo                                                        |
+| Damage Type    | Skill               | Skill                      | Stellar-Conduct or Stellar Swirl                            |
+| CD             | 15s                 | 15s                        | -                                                           |
+| Poise Damage   | 20                  | 15                         | 35                                                          |
+| Impulse Type   | 1                   | Air, 5, 600                | Air, 20, 800                                                |
+
+| Attribute                   | "Plume" Dance Move                              | "Wing" Dance Move                               |
+| :-------------------------- | :---------------------------------------------- | :---------------------------------------------- |
+| DMG \(T9%\)                 | 73.17%                                          | 87.49%                                          |
+| Stellar-Conduct DMG \(T9%\) | 45.94%                                          | 54.93%                                          |
+| Stellar Swirl DMG \(T9%\)   | 68.90%                                          | 82.39%                                          |
+| GU                          | 1U \(0U for Stellar-Conduct and Stellar Swirl\) | 1U \(0U for Stellar-Conduct and Stellar Swirl\) |
+| ICD                         | None                                            | None                                            |
+| Damage Element              | Cryo                                            | Cryo                                            |
+| Damage Type                 | Skill, Stellar-Conduct or Stellar Swirl         | Skill, Stellar-Conduct or Stellar Swirl         |
+| Duration                    | Dance Double: 20s                               | Dance Double: 20s                               |
+| Poise Damage                | 15 \(10 for Stellar-Conduct and Stellar Swirl\) | 15 \(10 for Stellar-Conduct and Stellar Swirl\) |
+| Impulse Type                | 2                                               | 2                                               |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +134,21 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute                                  | Slash DMG        | Final Slash DMG  |
+| :----------------------------------------- | :--------------- | :--------------- |
+| DMG \(T9%\)                                | 187.30% ×3       | 289.46%          |
+| Stellar Glimmer Reaction DMG Bonus \(T9%\) | 46%              | 46%              |
+| GU                                         | 1U               | 1U               |
+| ICD                                        | Standard, shared | Standard, shared |
+| Damage Element                             | Cryo             | Cryo             |
+| Damage Type                                | Burst            | Burst            |
+| Energy Cost                                | 60               | 60               |
+| Duration                                   | 20s              | 20s              |
+| Cooldown                                   | 15s              | 15s              |
+| Poise Damage                               | 30 ×3            | 40               |
+| Impulse Type                               | 2                | Air, 0, 600      |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -171,12 +161,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Odette.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1J1HoWicrDBr5rsnYc399OzKWH5V--1nC3LT8z_VGTEQ/edit" />
 
 ## Ascension Passives
 

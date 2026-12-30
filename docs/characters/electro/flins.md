@@ -52,66 +52,44 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1OME_OLISjpiGhp2e2O-YpkGDyQT7amWxXA8V0LqOAY4/edit for what it does not have, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Pocztowy_Demonspear
+Final Phase and Thunderous Symphony impulse type is Air, 0, 600 in the datamine, 7 and 4 on the wiki
+N5 to N1 is 68f and N5 to walk is 58f in KQMsim, the frame sheet has 58f and 68f
+KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f is N5 and 40f is CA
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| 1-Hit  |           |        |      |
-| 2-Hit  |           |        |      |
-| 3-Hit  |           |        |      |
-| 4-Hit  |           |        |      |
-| 5-Hit  |           |        |      |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 82.17%    | 14     | 352.16%/s | 46.00        | 3            |
+| 2-Hit  | 82.95%    | 16     | 311.06%/s | 45.00        | 3            |
+| 3-Hit  | 102.74%   | 23     | 268.02%/s | 55.60        | 3            |
+| 4-Hit  | 58.86% ×2 | 39     | 181.11%/s | 33.30 ×2     | 2            |
+| 5-Hit  | 141.09%   | 68     | 124.49%/s | 76.60        | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
-| N1C    |           |        |      |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s |
-| :----------- | :-------- | :----- | :--- |
-| Spinning DMG |           |        |      |
-| Final DMG    |           |        |      |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  |
-| :------------ | :-------- | :----- | :--- | :-- |
-| Aimed Shot    |           |        |      | -   |
-| Fully Charged |           |        |      | 1U  |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 189.28%   | 60     | 189.28%/s | 25           | 120          | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -120,19 +98,29 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Arcane Light                                            | Northland Spearstorm |
+| :------------- | :------------------------------------------------------ | :------------------- |
+| DMG \(T9%\)    | -                                                       | 303.28%              |
+| Particles      | 1 \(-\) per Manifest Flame Normal Attack hit \(2s ICD\) | -                    |
+| GU             | 0U                                                      | 1U                   |
+| ICD            | None                                                    | None                 |
+| Damage Element | Electro                                                 | Electro              |
+| Damage Type    | -                                                       | Skill                |
+| Duration       | Manifest Flame: 10s                                     | -                    |
+| CD             | 16s                                                     | 6s                   |
+| Poise Damage   | 120                                                     | 75                   |
+| Impulse Type   | 3                                                       | 3                    |
+
+| Manifest Flame | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :------------- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit          | 99.02%    | 14     | 424.37%/s | 1U  | Standard | 46.00        | 3            |
+| 2-Hit          | 99.96%    | 16     | 374.85%/s | 1U  | Standard | 45.00        | 3            |
+| 3-Hit          | 123.80%   | 23     | 322.96%/s | 1U  | Standard | 55.60        | 3            |
+| 4-Hit          | 70.93% ×2 | 39     | 218.25%/s | 1U  | Standard | 33.30 ×2     | 2            |
+| 5-Hit          | 170.02%   | 68     | 150.02%/s | 1U  | Standard | 76.60        | 6            |
+| CA             | 195.43%   | 60     | 195.43%/s | 1U  | None     | 120          | 6            |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -147,19 +135,30 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | Initial Skill DMG | Middle Phase                                                            | Final Phase   |
+| :------------- | :---------------- | :---------------------------------------------------------------------- | :------------ |
+| DMG \(T9%\)    | 441.73%           | 27.61% ×2 \(×4 at Moonsign: Ascendant Gleam with thunderclouds nearby\) | 198.78%       |
+| GU             | 1U                | 0U                                                                      | 0U            |
+| ICD            | None              | None                                                                    | None          |
+| Damage Element | Electro           | Electro                                                                 | Electro       |
+| Damage Type    | Burst             | Lunar-Charged                                                           | Lunar-Charged |
+| Energy Cost    | 80                | -                                                                       | -             |
+| Cooldown       | 20s               | -                                                                       | -             |
+| Poise Damage   | 75                | 25                                                                      | 100           |
+| Impulse Type   | 2                 | 2                                                                       | Air, 0, 600   |
+
+| Attribute      | Thunderous Symphony | Thunderous Symphony Additional DMG                                 |
+| :------------- | :------------------ | :----------------------------------------------------------------- |
+| DMG \(T9%\)    | 121.48%             | 176.69% \(at Moonsign: Ascendant Gleam with thunderclouds nearby\) |
+| GU             | 0U                  | 0U                                                                 |
+| ICD            | None                | None                                                               |
+| Damage Element | Electro             | Electro                                                            |
+| Damage Type    | Lunar-Charged       | Lunar-Charged                                                      |
+| Energy Cost    | 30                  | -                                                                  |
+| Poise Damage   | 50                  | 50                                                                 |
+| Impulse Type   | Air, 0, 600         | Air, 0, 600                                                        |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -172,12 +171,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Flins.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1OME_OLISjpiGhp2e2O-YpkGDyQT7amWxXA8V0LqOAY4/edit" />
 
 ## Ascension Passives
 

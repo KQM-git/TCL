@@ -51,60 +51,36 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have a published frame source yet
+everything else is from https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Capture_Protocol
+Normal Attack poise damage and impulse type are not in any of these sources
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9% | Poise Damage | Impulse Type |
+| :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 108.39%   | ?            | ?            |
+| 2-Hit  | 93.98%    | ?            | ?            |
+| 3-Hit  | 149.97%   | ?            | ?            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| Type                     | Talent 9% | GU  | ICD  | Poise Damage        | Impulse Type      |
+| :----------------------- | :-------- | :-- | :--- | :------------------ | :---------------- |
+| Aimed Shot               | 80.58%    | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
+| Fully-Charged Aimed Shot | 210.80%   | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 10           | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 2            |
+| High Plunge DMG | 260.76%   | 100          | 3            |
 
 </div>
 
@@ -119,19 +95,20 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Pound-Pound Pummeler | Heavy Overdrive Hammer | Million Ton Crush  |
+| :------------- | :------------------- | :--------------------- | :----------------- |
+| DMG \(T9%\)    | 163.20% DEF ×2       | 170.00% DEF            | 680.00% DEF        |
+| Particles      | 3 \(-\) \(9s ICD\)   | 3 \(-\) \(9s ICD\)     | 3 \(-\) \(9s ICD\) |
+| GU             | 1U                   | 0U                     | 0U                 |
+| ICD            | Standard             | None                   | None               |
+| Damage Element | Geo                  | Geo                    | Geo                |
+| Damage Type    | Skill                | Lunar-Crystallize      | Lunar-Crystallize  |
+| Duration       | Lumi: 25s            | Lumi: 25s              | Lumi: 25s          |
+| CD             | 18s                  | 18s                    | 18s                |
+| Poise Damage   | 35                   | 70                     | 150                |
+| Impulse Type   | 3                    | 3                      | Air, 125, 700      |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +123,14 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute       | Initial            | Continuous       |
+| :-------------- | :----------------- | :--------------- |
+| Healing \(T9%\) | 272.00% DEF + 1567 | 54.40% DEF + 313 |
+| Energy Cost     | 60                 | 60               |
+| Duration        | -                  | 12s              |
+| Cooldown        | 15s                | 15s              |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

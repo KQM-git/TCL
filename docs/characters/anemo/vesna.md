@@ -51,60 +51,38 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have a published frame source yet
+everything else is from https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/The_Art_of_Victory
+Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage and impulse type for Spirit Blades from the Skill, are left out: the sources do not clearly say, needs in-game testing
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9% | Poise Damage | Impulse Type |
+| :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 74.26%    | 42.30        | 2            |
+| 2-Hit  | 89.43%    | 51.00        | 3            |
+| 3-Hit  | 51.59% ×2 | 29.40 ×2     | 2            |
+| 4-Hit  | 108.70%   | 61.90        | 3            |
+| 5-Hit  | 114.71%   | 65.30        | 3            |
+| 6-Hit  | 132.72%   | 75.60        | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 244.43%   | 20           | 120          | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
@@ -119,19 +97,30 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG                          | Windborne Sword Lv. 1              | Windborne Sword Lv. 2              | Wind Pinion                        |
+| :------------- | :--------------------------------- | :--------------------------------- | :--------------------------------- | :--------------------------------- |
+| DMG \(T9%\)    | 68.00%                             | 68.00%                             | 102.00%                            | 17.68%                             |
+| Particles      | 1 \(-\) per Skill hit \(2.5s ICD\) | 1 \(-\) per Skill hit \(2.5s ICD\) | 1 \(-\) per Skill hit \(2.5s ICD\) | 1 \(-\) per Skill hit \(2.5s ICD\) |
+| GU             | 1U                                 | 1U                                 | 1U                                 | 1U                                 |
+| ICD            | Standard                           | 2s, shared                         | 2s, shared                         | 2s, shared                         |
+| Damage Element | Anemo                              | Anemo                              | Anemo                              | Anemo                              |
+| Damage Type    | Skill                              | Skill                              | Skill                              | Skill                              |
+| Duration       | Armed for Action: 15s              | -                                  | -                                  | -                                  |
+| CD             | 18s                                | -                                  | -                                  | -                                  |
+| Poise Damage   | 50                                 | 50                                 | 30                                 | 20                                 |
+| Impulse Type   | 3                                  | 3                                  | 3                                  | 2                                  |
+
+| Attribute      | Lv. 2 Spirit Blade                                         | Lv. 3 Spirit Blade                                         | Lv. 3 Spirit Blade Final Hit                               |
+| :------------- | :--------------------------------------------------------- | :--------------------------------------------------------- | :--------------------------------------------------------- |
+| DMG \(T9%\)    | 190.40%                                                    | 76.16% ×4                                                  | 266.56%                                                    |
+| GU             | 1U \(0U for Stellar Swirl\)                                | 1U \(0U for Stellar Swirl\)                                | 1U \(0U for Stellar Swirl\)                                |
+| ICD            | 2s, shared with Windborne Sword \(None for Stellar Swirl\) | 2s, shared with Windborne Sword \(None for Stellar Swirl\) | 2s, shared with Windborne Sword \(None for Stellar Swirl\) |
+| Damage Element | Anemo                                                      | Anemo                                                      | Anemo                                                      |
+| Damage Type    | Skill or Stellar Swirl                                     | Skill or Stellar Swirl                                     | Skill or Stellar Swirl                                     |
+| Poise Damage   | ?                                                          | 30 \(Stellar Swirl: ?\)                                    | 40 \(Stellar Swirl: ?\)                                    |
+| Impulse Type   | ?                                                          | 1 \(Stellar Swirl: ?\)                                     | 3 \(Stellar Swirl: ?\)                                     |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +135,19 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | Spirit Blade  | Spirit Blade \(Stellar Swirl\) |
+| :------------- | :------------ | :----------------------------- |
+| DMG \(T9%\)    | 447.44%       | 447.44%                        |
+| GU             | 1U            | 0U                             |
+| ICD            | None          | None                           |
+| Damage Element | Anemo         | Anemo                          |
+| Damage Type    | Burst         | Stellar Swirl                  |
+| Energy Cost    | 60            | 60                             |
+| Cooldown       | 15s           | 15s                            |
+| Poise Damage   | 125           | 150                            |
+| Impulse Type   | Air, 250, 600 | Air, 250, 600                  |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
