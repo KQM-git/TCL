@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Linnea.png')} alt="Linnea's gacha art" />
@@ -101,6 +96,7 @@ Normal Attack poise damage and impulse type are not in any of these sources
 | Particles      | 3 \(-\) \(9s ICD\)   | 3 \(-\) \(9s ICD\)     | 3 \(-\) \(9s ICD\) |
 | GU             | 1U                   | 0U                     | 0U                 |
 | ICD            | Standard             | None                   | None               |
+| Snapshot       | Dynamic              | Dynamic                | -                  |
 | Damage Element | Geo                  | Geo                    | Geo                |
 | Damage Type    | Skill                | Lunar-Crystallize      | Lunar-Crystallize  |
 | Duration       | Lumi: 25s            | Lumi: 25s              | Lumi: 25s          |
@@ -108,13 +104,11 @@ Normal Attack poise damage and impulse type are not in any of these sources
 | Poise Damage   | 35                   | 70                     | 150                |
 | Impulse Type   | 3                    | 3                      | Air, 125, 700      |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Lumi's maximum distance for mining ores is shorter than the distance Linnea can mark them from.
 
 </TabItem>
 
@@ -126,11 +120,10 @@ Normal Attack poise damage and impulse type are not in any of these sources
 | Attribute       | Initial            | Continuous       |
 | :-------------- | :----------------- | :--------------- |
 | Healing \(T9%\) | 272.00% DEF + 1567 | 54.40% DEF + 313 |
+| Snapshot        | -                  | Dynamic          |
 | Energy Cost     | 60                 | 60               |
 | Duration        | -                  | 12s              |
 | Cooldown        | 15s                | 15s              |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -175,6 +168,12 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation char={char} constellation={1} />
+
+**Notes**
+
+* The DMG increase is Additive Base DMG Bonus.
+* For Million Ton Crush, the 150% multiplier per stack replaces the 75% multiplier, it is not added to it.
+
 </TabItem>
 
 <TabItem value='c2' label='C2'>
