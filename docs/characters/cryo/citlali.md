@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Citlali
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Citlali.png')} alt="Citlali's gacha art" />
@@ -92,6 +87,7 @@ the wiki lists impulse type 4 for High Plunge DMG instead of 3
 | Particles                 | 5 \(-\)                                | -                           |
 | GU                        | 1U                                     | 1U                          |
 | ICD                       | None                                   | 1.5s                        |
+| Snapshot                  | -                                      | Dynamic                     |
 | Damage Element            | Cryo                                   | Cryo                        |
 | Damage Type               | Skill \(Nightsoul-aligned\)            | Skill \(Nightsoul-aligned\) |
 | Interval                  | -                                      | 1s                          |
@@ -105,13 +101,11 @@ the wiki lists impulse type 4 for High Plunge DMG instead of 3
 | Nightsoul Points            | 100, gains 24 per Skill use                           |
 | Nightsoul Point Consumption | 8/s in the Opal Fire state, which starts at 50 points |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Particles are generated on cast.
 
 </TabItem>
 
