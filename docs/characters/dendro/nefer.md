@@ -84,9 +84,11 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* Nefer's NAs have an abnormally long amount of time for when you can input the next NA in the sequence, much more than the typical character.
+* Dash cancelling the CA stops the 2nd Nefer hit of the CA from connecting, while all shade hits, including C6, still hit.
+* At C6, the CA has a unique end animation, with an extra chess piece due to the extra Shade.
 
 </TabItem>
 
@@ -120,9 +122,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Nefer's Skill has standard ICD.
 
 </TabItem>
 
@@ -148,9 +150,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Nefer's Burst has likely standard ICD.
 
 </TabItem>
 </Tabs>
