@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Varesa
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Varesa.png')} alt="Varesa's gacha art" />
@@ -83,6 +78,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+* Varesa's Charged and Plunging Attacks are blunt attacks. Her Normal Attacks are non-blunt melee attacks.
 
 </TabItem>
 
@@ -113,9 +109,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Varesa's Skill is a non-blunt melee attack.
 
 </TabItem>
 
@@ -140,9 +136,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Varesa's Burst is a blunt attack, including Volcano Kablam. The Fiery Passion version of Flying Kick was not tested.
 
 </TabItem>
 </Tabs>
