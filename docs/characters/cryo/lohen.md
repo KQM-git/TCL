@@ -46,27 +46,26 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-frames and mv/s are left out: KQMsim does not have a published frame source yet
-everything else is from https://github.com/KQM-git/kqmsim
+frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1OO3sBuskFb85A0kq3cL_QKiXlXtDlgQQvaXgGIEeCPM/edit for what it does not have, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Lohen
 Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim has standard
 -->
 
-| String | Talent 9%        | Poise Damage | Impulse Type |
-| :----- | :--------------- | :----------- | :----------- |
-| 1-Hit  | 99.19%           | 50.20        | 3            |
-| 2-Hit  | 103.70%          | 52.50        | 3            |
-| 3-Hit  | 46.70% ×3        | 24.00 ×3     | 2 + 3 + 3    |
-| 4-Hit  | 138.21%          | 70.00        | 3            |
-| 5-Hit  | 67.72% + 101.57% | 43.00 ×2     | 2 + 5        |
+| String | Talent 9%        | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :--------------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 99.19%           | 12     | 495.95%/s | 50.20        | 3            |
+| 2-Hit  | 103.70%          | 23     | 270.52%/s | 52.50        | 3            |
+| 3-Hit  | 46.70% ×3        | 37     | 227.19%/s | 24.00 ×3     | 2 + 3 + 3    |
+| 4-Hit  | 138.21%          | 30     | 276.42%/s | 70.00        | 3            |
+| 5-Hit  | 67.72% + 101.57% | 69     | 147.21%/s | 43.00 ×2     | 2 + 5        |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%  | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :--------- | :----------- | :----------- | :----------- |
-| CA     | 121.03% ×2 | 25           | 60 ×2        | 2 + 4        |
+| String | Talent 9%  | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :--------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 121.03% ×2 | 32     | 453.86%/s | 25           | 60 ×2        | 2 + 4        |
 
 </div>
 <div class='talent-columns'>
@@ -80,9 +79,9 @@ Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim 
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
--->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -104,14 +103,14 @@ Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim 
 | Poise Damage   | 35 ×4                                   |
 | Impulse Type   | 1st to 3rd hit: 2 <br/> 4th hit: 5      |
 
-| Masterstroke      | Talent 9%         | GU  | ICD               | Poise Damage | Impulse Type |
-| :---------------- | :---------------- | :-- | :---------------- | :----------- | :----------- |
-| 1-Hit             | 148.79%           | 1U  | 5s/2 Hits, shared | 50.20        | 3            |
-| 2-Hit             | 155.55%           | 1U  | 5s/2 Hits, shared | 52.50        | 3            |
-| 3-Hit             | 70.05% ×3         | 1U  | 5s/2 Hits, shared | 24.00 ×3     | 2 + 3 + 3    |
-| 4-Hit             | 207.31%           | 1U  | 5s/2 Hits, shared | 70.00        | 3            |
-| 5-Hit             | 101.57% + 152.36% | 1U  | 5s/2 Hits, shared | 43.00 ×2     | 2 + 5        |
-| CA \(10 Stamina\) | 181.54% ×2        | 1U  | 5s/2 Hits, shared | 60 ×2        | 2 + 4        |
+| Masterstroke      | Talent 9%         | Frames | MV/s      | GU | ICD               | Poise Damage | Impulse Type |
+| :---------------- | :---------------- | :----- | :-------- | :- | :---------------- | :----------- | :----------- |
+| 1-Hit             | 148.79%           | 12     | 743.95%/s | 1U | 5s/2 Hits, shared | 50.20        | 3            |
+| 2-Hit             | 155.55%           | 23     | 405.78%/s | 1U | 5s/2 Hits, shared | 52.50        | 3            |
+| 3-Hit             | 70.05% ×3         | 37     | 340.78%/s | 1U | 5s/2 Hits, shared | 24.00 ×3     | 2 + 3 + 3    |
+| 4-Hit             | 207.31%           | 30     | 414.62%/s | 1U | 5s/2 Hits, shared | 70.00        | 3            |
+| 5-Hit             | 101.57% + 152.36% | 69     | 220.81%/s | 1U | 5s/2 Hits, shared | 43.00 ×2     | 2 + 5        |
+| CA \(10 Stamina\) | 181.54% ×2        | 32     | 680.77%/s | 1U | 5s/2 Hits, shared | 60 ×2        | 2 + 4        |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -154,12 +153,10 @@ Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim 
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Lohen.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1OO3sBuskFb85A0kq3cL_QKiXlXtDlgQQvaXgGIEeCPM/edit" />
 
 ## Ascension Passives
 

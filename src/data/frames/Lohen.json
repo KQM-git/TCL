@@ -1,0 +1,92 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 8,
+        "hitlag": 0.03,
+        "next_na": 12,
+        "ca": 12,
+        "walk": 26,
+        "notes": "Frames are the same in Masterstroke"
+    },
+    {
+        "name": "N2",
+        "hitmark": 16,
+        "hitlag": 0.03,
+        "next_na": 23,
+        "ca": 18,
+        "walk": 39
+    },
+    {
+        "name": "N3",
+        "hitmark": [13, 24, 35],
+        "hitlag": [0, 0, 0.03],
+        "next_na": 37,
+        "ca": 36,
+        "walk": 55
+    },
+    {
+        "name": "N4",
+        "hitmark": 10,
+        "hitlag": 0.03,
+        "next_na": 30,
+        "ca": 16,
+        "walk": 46
+    },
+    {
+        "name": "N5",
+        "hitmark": [18, 38],
+        "hitlag": [0, 0.09],
+        "next_na": 69,
+        "walk": 73
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": [18, 26],
+        "n1": 32,
+        "skill": 27,
+        "burst": 27,
+        "walk": 39,
+        "swap": 30
+    },
+    "Skill": [{
+        "name": "Unforeseen Strike",
+        "hitmark": 19,
+        "n1": 20,
+        "burst": 22,
+        "dash": 24,
+        "jump": 23,
+        "walk": 22,
+        "swap": 21,
+        "cd": 19
+    },
+    {
+        "name": "Etched Into Bone and Soul",
+        "hitmark": [28, 35, 45, 52],
+        "n1": 78,
+        "burst": 80,
+        "dash": 79,
+        "jump": 79,
+        "walk": 80,
+        "swap": 79,
+        "notes": "Etched Into Bone and Soul: cancel frames include hitlag"
+    }],
+    "Burst": {
+        "name": "Burst",
+        "hitmark": [101, 122, 128, 137, 137, 162],
+        "n1": 129,
+        "skill": 129,
+        "dash": 130,
+        "jump": 130,
+        "walk": 130,
+        "swap": 129,
+        "cd": 0
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}

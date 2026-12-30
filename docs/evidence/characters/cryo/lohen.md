@@ -8,6 +8,8 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/lohen-basic-mechanics)
 
+* Frames - [Google Sheets](https://docs.google.com/spreadsheets/d/1OO3sBuskFb85A0kq3cL_QKiXlXtDlgQQvaXgGIEeCPM/edit) - @caramielle.
+
 ## Attack Mechanics
 
 ## Skill Mechanics
