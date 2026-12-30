@@ -115,7 +115,9 @@ import Artifact from '@site/src/components/artifact/Artifact'
 
 ### Epochal Advent
 
-<Artifact artifact="Epochal Advent" />
+<Artifact artifact="Epochal Advent">
+- Epochal Advent's Normal Attack stack is granted partway into the attack animation, not on hit or at the start of the attack.
+</Artifact>
 
 ### Empyrean Sojourn
 

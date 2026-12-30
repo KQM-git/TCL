@@ -794,6 +794,30 @@ So, it seems like EoSF excludes percentage-based buffs (at least, all the curren
 Synergy (or lackthereof) between EoSF and various ER buffs
 
 ---
+## Epochal Advent
+### Epochal Advent's Normal Attack stack is granted partway into the attack animation
+
+**By:** @abababao2010  
+**Added:** <Version date="2026-12-30" />  
+**Last tested:** <VersionHl date="2026-12-22" />  
+[Discussion](https://tickets.deeznuts.moe/transcripts/73-equipment-basic-mechanic-1584923276642095159-1798489758591)
+
+**Finding:**  
+Epochal's buff from normal attack is given partway into normal attack animation, without the need for the attack to hit.  
+It is not given the instant you start the attack.  
+It is not tied to when normal attack's hitbox appears either.  
+For Sandrone, the buff is given before n1's hitbox appears, but it happens later than when you cancel the attack when doing EN0C.
+
+**Evidence:**  
+See in videos. The buff icon around Sandrone is visible for 3 seconds when you gain 1 stack, and 6 seconds when you gain 2 stacks. The EN0C only gets 3 seconds from E. 2 normal attacks hitting air gets 6 seconds.
+
+Video 1: [YouTube](https://www.youtube.com/watch?v=XLkv7qUscLo)  
+Video 2: [YouTube](https://www.youtube.com/watch?v=k2t-GnyZBdw)  
+
+**Significance:**  
+Not a good set for Sandrone.  
+
+---
 
 ## Fragment of Harmonic Whimsy
 
