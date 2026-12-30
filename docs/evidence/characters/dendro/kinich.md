@@ -34,6 +34,8 @@
 * Kinich can enter Nightsoul's Blessing state by holding a Flamegranate - [YouTube](https://youtu.be/g3K15VYbwOg) - @acerbus114
   * He gains the 15% DMG Bonus from 4pc Obsidian Codex, attacking for 2359 (2115 without the buff)
 * Kinich can do "more vertical" jumps with his Skill - [YouTube](https://youtu.be/jqqjPVwOChs) - @srredo
+* Kinich can "walk" on water as long as he is attacking in his Nightsoul's Blessing state - [YouTube](https://youtu.be/x4jk4C5Z5Nc) - @acerbus114
+* Kinich can also "walk" on Liquid Phlogiston and takes no damage while looping around with his NA. However, holding Skill will not prevent him from taking damage - [YouTube](https://youtu.be/TtAUYM1mC0Y) - @acerbus114
 
 ## Burst Mechanics
 
