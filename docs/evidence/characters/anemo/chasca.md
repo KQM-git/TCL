@@ -51,11 +51,10 @@
 
 * The hitting order of Soulseeker Shells is random - [YouTube](https://youtu.be/CaQ9uTNM5W8), [YouTube](https://youtu.be/IXaTzT7roNg), [YouTube](https://youtu.be/lS8WYjSFIJU) - @lesterberne
 * The Anemo Galesplitting Soulseeker Shell hits first, directly followed by 1 PHEC converted Soulseeker Shell (if it exists). After a short delay, the rest of the PHEC converted Shells (up to 5) hit the target in random order. Non-converted Shells hit after another short delay - [YouTube (6 converted - 3 PHEC)](https://youtu.be/lS8WYjSFIJU), [Imgur (4 converted - 2 PHEC)](https://i.imgur.com/TsCDeiD.mp4), [Imgur (2 converted - 1 PHEC)](https://i.imgur.com/LqcX5zS.mp4), [Imgur (0 converted - 0 PHEC)](https://i.imgur.com/tAYnPG5.mp4) - @lesterberne
+* Chasca's Burst targets random enemies within range of the target of the Galesplitting Soulseeker Shell, with replacement. In AoE, it is possible but not guaranteed that each bullet hits a different enemy - [YouTube (Multiple enemies)](https://youtu.be/YSZWDCbA7Tk), [YouTube (Range)](https://www.youtube.com/watch?v=1xoXSav2WNs) - @jwalk511, @lesterberne
+  * Unsure what "within range of the target" actually is, but the range is significantly less than the range of the Galesplitting Soulseeker Shell itself. In the second video, every bullet hits only the vishap the Galesplitting bullet hit, and not the other vishap within the arena
 
 ## Ascension Mechanics
-
-* There can only be 3 different Shining Shadowhunt Shell types at a time - [Ticket images](https://tickets.deeznuts.moe/transcripts/chasca-basic-mechanics#1330442879868469310) - @ironiv
-  * Could not get 4 different Shining Shadowhunt Shells in the Seven-Hued Ruins with 5 elemental types in the party. (Tried 30-40 times)
 
 ## Constellation Mechanics
 

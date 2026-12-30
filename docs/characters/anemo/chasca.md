@@ -137,6 +137,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 **Notes**
 
 * The Galesplitting Soulseeker Shell hits first, directly followed by 1 Radiant Soulseeker Shell. The other Radiant Soulseeker Shells hit after a short delay, then the Soulseeker Shells.
+* The other shells target random enemies near the target of the Galesplitting Soulseeker Shell. The same enemy can be targeted multiple times.
 
 </TabItem>
 </Tabs>
@@ -163,10 +164,6 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
-
-**Notes**
-
-* There can only be 3 different types of Shining Shadowhunt Shell at a time.
 
 </TabItem>
 
