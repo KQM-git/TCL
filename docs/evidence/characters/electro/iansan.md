@@ -10,7 +10,7 @@
 
 * Frames - [Google Sheets](https://docs.google.com/spreadsheets/d/14Cz9g01vOPr2_Zj-n2sjhLazUQgIiKiepfASyASwYks/edit) - @caramielle.
 * Gauges and ICD:
-  * Swift Stormflight is 1U - [Quick](https://youtu.be/Jo2ZzjtmyO8), [Normal](https://youtu.be/b1g6mCaz5Z8) - @nickjr
+  * Swift Stormflight is 1U - [YouTube (Quick)](https://youtu.be/Jo2ZzjtmyO8), [YouTube (Normal)](https://youtu.be/b1g6mCaz5Z8) - @nickjr
   * Swift Stormflight doesn't appear to have any ICD - [YouTube](https://youtu.be/ssqFRuxG55g) - @nickjr
     * Every time Iansan does a Swift Stormflight, there's the Overloaded text + some of the ward is eaten
     * If there is an ICD then it's shorter than the amount of time it takes to do another Swift Stormflight
