@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Escoffier
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Escoffier.png')} alt="Escoffier's gacha art" />
@@ -91,6 +86,7 @@ Burst impulse type is Air, 50, 800 in the datamine and 5 on the wiki, needs in-g
 | Particles      | 4 \(-\)                 | -              | -             |
 | GU             | 1U                      | 1U             | 0U            |
 | ICD            | 1.5s, shared            | 1.5s, shared   | None          |
+| Snapshot       | -                       | Dynamic        | -             |
 | Damage Element | Cryo                    | Cryo           | Cryo          |
 | Damage Type    | Skill                   | Skill          | Skill         |
 | Interval       | -                       | 0.98s          | 10s           |
@@ -99,13 +95,13 @@ Burst impulse type is Air, 50, 800 in the datamine and 5 on the wiki, needs in-g
 | Poise Damage   | 100                     | 30             | 20            |
 | Impulse Type   | 1                       | 1              | 3             |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Cooking Mek from Hold can hold auras and trigger reactions, including Swirl and Shatter.
+* Furina's Skill summons can move the Cooking Mek from Hold.
+* The Cooking Mek from Hold can make up to 10 dishes per week, which count towards the Battle Pass cooking task.
 
 </TabItem>
 
@@ -156,6 +152,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* The healing does not snapshot.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
