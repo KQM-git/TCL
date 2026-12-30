@@ -74,7 +74,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
-* The Charged Attack can interact with Iktomisaur buff items and several Phlogiston-related objects to increase Ororon's jump height.
+* The Charged Attack can interact with Iktomisaur buff items and several Phlogiston-related objects to increase Ororon's jump height. He does not release any arrows when doing so.
 
 </TabItem>
 
@@ -97,10 +97,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Impulse Type   | 2                           |
 
 </div>
-
-**Notes**
-
-* The Skill has a very long range and homes in on enemies.
 
 </TabItem>
 

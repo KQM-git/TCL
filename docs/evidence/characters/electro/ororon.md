@@ -12,11 +12,11 @@
 
 * Ororon uses his Aimed Shot to interact with certain Iktomisaur buff items, enabling him to jump higher with his enhanced leap and move faster, which affects both sprinting and gliding - [YouTube](https://youtu.be/gPJuu_bscP0) - @alphaflyte
   * He can also interact with several Phlogiston-related objects to receive the jumping buff, including Candlecap Mushrooms, Embercore Flowers, Crystal Beetles, Flamegranates, Phlogiston Crystals, and Activated Phlogiston Regen Spots
+* When Ororon interacts with these objects, he doesn't release any arrows - [YouTube](https://youtu.be/gPJuu_bscP0) - @nickjr
 * Ororon can infinitely ascend by spamming his CA when out of Phlogiston/Stamina. This mechanic also works outside of Natlan - [YouTube](https://youtu.be/CmhVY_LV7MA), [YouTube](https://youtu.be/XRrYmF4Cf3A) - @juslin
 
 ## Skill Mechanics
 
-* Skill has an incredibly long range and homing effect, well outside what the animation would suggest - [Ticket video](https://tickets.deeznuts.moe/transcripts/ororon-basic-mechanics#1309106817250627595) - @madeofseaglass
 * Ororon's Elemental Skill snapshots - [YouTube](https://youtu.be/Y9ySURx9TOQ) - @meow.jl
   * Ororon sends out his Elemental Skill into the group of Mini Mandragoras. After swapping to Ningguang who holds TTDS and back, the damage does not change
 
