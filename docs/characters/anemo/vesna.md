@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Vesna.png')} alt="Vesna's gacha art" />
@@ -124,9 +119,9 @@ Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The 3rd Skill hit can be jump cancelled.
 
 </TabItem>
 
@@ -151,9 +146,9 @@ Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Burst can be walk cancelled.
 
 </TabItem>
 </Tabs>
@@ -178,6 +173,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* Disciplinary Action stacks are gained on cast but DMG is calculated on hit, so a stack from the next action can apply to the previous one if it is used quickly enough.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
