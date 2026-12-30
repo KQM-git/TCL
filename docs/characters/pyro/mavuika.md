@@ -86,6 +86,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Particles      | 5 \(-\)                     | 5 \(-\)                     | -                           |
 | GU             | 1U                          | 1U                          | 1U                          |
 | ICD            | None                        | None                        | None                        |
+| Snapshot       | -                           | -                           | Dynamic                     |
 | Damage Element | Pyro                        | Pyro                        | Pyro                        |
 | Damage Type    | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\) |
 | Interval       | -                           | -                           | 2s                          |
@@ -110,8 +111,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Nightsoul Points            | 80                   | -                        | -                                                                                                                                                        |
 | Nightsoul Point Consumption | -                    | 5/s, +3 per attack       | 9/s, +2/s during Charged Attack, +1 per Normal Attack hit, +10 per dash, +20/s while sprinting, +8/s while climbing, +5/s over water, +3/s while gliding |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
 **Notes**
@@ -120,6 +119,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 * The Flamestrider Charged Attack can be extended up to about 21 spins by releasing the attack button during its startup and tapping it. The hitbox disappears after the 14th hit.
 * The startup of the Flamestrider Charged Attack can trigger the Bursts of Yelan and Xingqiu.
 * The Normal Attack string continues when the Flamestrider ends \(N4 is followed by another N4\).
+* Dashing during a Flamestrider Normal Attack does not reset the Normal Attack string, but dashing during the transition between Normal Attacks does.
 
 </TabItem>
 

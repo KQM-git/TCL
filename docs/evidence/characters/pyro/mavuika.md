@@ -28,6 +28,11 @@
   * ~21 spins seems to be the upper limit with this method
 * Mavuika's actual position while doing her Charged Attack is at the center of the donut - [YouTube](https://youtu.be/d1GM4pucx3A) - @yuvx
   * When Mavuika's body is above Diona's Burst, she isn't getting the EM buff until her donut is centered above the circle
+* Mavuika's tap E doesn't snapshot - [YouTube](https://youtu.be/_h1XsrzmWGM) - @pys6
+* Mavuika's Flamestrider NA string does not reset on dash - [Imgur](https://imgur.com/a/mavuika-flamestrider-normal-attack-string-conservation-p3kb2sm) - @aftermathrar
+  * Jump and Skill reset it as usual. Canceling the startup will skip to the next NA, such as N2 > N3 start > Dash > N4
+* By dashing during the transition frames between Normal Attacks, it's possible to reset the Flamestrider NA string without delay - [Imgur](https://imgur.com/a/cWucXOt) - @aftermathrar
+  * Resetting after N4 has the same result as dashing out of N5, both starting N1
 
 ## Burst Mechanics
 
