@@ -22,7 +22,7 @@
 
 * Lan Yan generates 3 anemo particles - [YouTube](https://youtu.be/4t_oXB_KTOA) - @aureba
 * Lan Yan only generates particles with the follow up attack after initial E cast - [YouTube](https://youtu.be/00nQJJ7zloA) - @aureba
-* Lan Yan's shield does snapshot - [without Bennett](https://youtu.be/3yubjMnJHkA), [with Bennett](https://youtu.be/vEB05Muagz0) - @aureba
+* Lan Yan's shield does snapshot - [YouTube (without Bennett)](https://youtu.be/3yubjMnJHkA), [YouTube (with Bennett)](https://youtu.be/vEB05Muagz0) - @aureba
 * Lan Yan's E hits 3 times, but it's not mentioned in the talent page - [YouTube](https://youtu.be/TlBRLi5kIaw) - @bombolones
 
 ## Burst Mechanics
