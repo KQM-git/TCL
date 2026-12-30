@@ -116,6 +116,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Healing \(T9%\) | -       | 221.95% EM + 640, doubled for Mizuki |
 | GU              | 2U      | 1U                                   |
 | ICD             | None    | Standard                             |
+| Snapshot        | -       | Dynamic                              |
 | Damage Element  | Anemo   | Anemo                                |
 | Damage Type     | Burst   | Burst                                |
 | Energy Cost     | 60      | -                                    |
@@ -124,8 +125,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Cooldown        | 15s     | -                                    |
 | Poise Damage    | 100     | 30                                   |
 | Impulse Type    | 5       | 2                                    |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

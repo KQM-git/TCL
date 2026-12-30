@@ -17,6 +17,8 @@
 ## Burst Mechanics
 
 * Mizuki's Q deals 1 cast damage instance and 8 DoT ticks - [YouTube](https://youtu.be/rBJLkytVPK4) - @acerbus114
+* Mizuki's snacks don't snapshot - [YouTube](https://youtu.be/Evzb3_tJHrk) - @pys6
+* Mizuki's Munen Shockwave doesn't snapshot - [YouTube](https://youtu.be/RUD_tj5EIw0) - @pys6
 
 ## Ascension Mechanics
 
