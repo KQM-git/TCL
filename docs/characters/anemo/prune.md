@@ -51,66 +51,39 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://docs.google.com/spreadsheets/d/1VuV6vKu9V6P6VUFYopiiJXx6eJmwP3fX_3j16NmGGqk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Prune
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 82.66%    | 23     | 215.63%/s | 1U  | Standard | 54.70        | 3            |
+| 2-Hit  | 82.08%    | 48     | 102.60%/s | 1U  | Standard | 54.30        | 3            |
+| 3-Hit  | 115.56%   | 63     | 110.06%/s | 1U  | Standard | 76.50        | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
+| CA     | 226.98%   | 96     | 141.86%/s | 50           | 1U  | None | 120          | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
--->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -119,19 +92,19 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG | Special Skill DMG       |
+| :------------- | :-------- | :---------------------- |
+| DMG \(T9%\)    | 284.65%   | 347.75%                 |
+| Particles      | 5 \(-\)   | 5 \(-\)                 |
+| GU             | 1U        | 1U                      |
+| ICD            | None      | None                    |
+| Damage Element | Anemo     | Pyro/Hydro/Electro/Cryo |
+| Damage Type    | Skill     | Skill                   |
+| CD             | 15s       | 15s                     |
+| Poise Damage   | 50        | 75                      |
+| Impulse Type   | 3         | 4                       |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +119,21 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | Skill DMG | Witchlure Bell |
+| :------------- | :-------- | :------------- |
+| DMG \(T9%\)    | 164.83%   | 119.75%        |
+| GU             | 1U        | 1U             |
+| ICD            | None      | None           |
+| Damage Element | Anemo     | Anemo          |
+| Damage Type    | Burst     | Burst          |
+| Interval       | -         | 2s             |
+| Energy Cost    | 70        | 70             |
+| Duration       | -         | 12s            |
+| Cooldown       | 18s       | 18s            |
+| Poise Damage   | 30        | 10             |
+| Impulse Type   | 4         | 2              |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -171,12 +146,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Prune.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1VuV6vKu9V6P6VUFYopiiJXx6eJmwP3fX_3j16NmGGqk/edit" />
 
 ## Ascension Passives
 

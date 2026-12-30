@@ -52,66 +52,40 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://docs.google.com/spreadsheets/d/1dS2l7jwSQYMs6U9D8fBrq-foG2k3s1QV0fIC16uYJU4/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Moondew_Cascade
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| 1-Hit  |           |        |      |
-| 2-Hit  |           |        |      |
-| 3-Hit  |           |        |      |
-| 4-Hit  |           |        |      |
-| 5-Hit  |           |        |      |
--->
+
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 79.55%    | 25     | 190.92%/s | 1U  | Standard | 8.80         | 2            |
+| 2-Hit  | 62.26%    | 20     | 186.78%/s | 1U  | Standard | 6.90         | 2            |
+| 3-Hit  | 99.42%    | 74     | 80.61%/s  | 1U  | Standard | 11.00        | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
-| N1C    |           |        |      |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s |
-| :----------- | :-------- | :----- | :--- |
-| Spinning DMG |           |        |      |
-| Final DMG    |           |        |      |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  |
-| :------------ | :-------- | :----- | :--- | :-- |
-| Aimed Shot    |           |        |      | -   |
-| Fully Charged |           |        |      | 1U  |
--->
+| String          | Talent 9%       | Frames | MV/s           | Stamina Cost        | GU  | ICD  | Damage Type | Poise Damage | Impulse Type |
+| :-------------- | :-------------- | :----- | :------------- | :------------------ | :-- | :--- | :---------- | :----------- | :----------- |
+| CA              | 197.34%         | 94     | 125.96%/s      | 50                  | 1U  | None | Charged     | 100          | 3            |
+| Moondew Cleanse | 2.57% Max HP ×3 | 82     | 5.64%/s Max HP | 0 \(1 Verdant Dew\) | 0U  | None | Lunar-Bloom | 20           | 3            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -120,19 +94,32 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG     | Gravity Ripple                 |
+| :------------- | :------------ | :----------------------------- |
+| DMG \(T9%\)    | 28.42% Max HP | 15.91% Max HP                  |
+| Particles      | -             | 1~2 \(2:1\) per hit \(3s ICD\) |
+| GU             | 1U            | 1U                             |
+| ICD            | None          | None                           |
+| Damage Element | Hydro         | Hydro                          |
+| Damage Type    | Skill         | Skill                          |
+| Interval       | -             | 1.95s                          |
+| Duration       | -             | 25s                            |
+| CD             | 17s           | -                              |
+| Poise Damage   | 50            | 30                             |
+| Impulse Type   | 3             | 2                              |
+
+| Attribute                        | Lunar-Charged                               | Lunar-Bloom                                 | Lunar-Crystallize                           |
+| :------------------------------- | :------------------------------------------ | :------------------------------------------ | :------------------------------------------ |
+| Gravity Interference DMG \(T9%\) | 8.00% Max HP                                | 2.39% Max HP ×5                             | 15.00% Max HP                               |
+| Trigger                          | Every 60 Gravity, up to 20 Gravity every 2s | Every 60 Gravity, up to 20 Gravity every 2s | Every 60 Gravity, up to 20 Gravity every 2s |
+| GU                               | 0U                                          | 0U                                          | 0U                                          |
+| ICD                              | None                                        | None                                        | None                                        |
+| Damage Element                   | Electro                                     | Dendro                                      | Geo                                         |
+| Damage Type                      | Lunar-Charged                               | Lunar-Bloom                                 | Lunar-Crystallize                           |
+| Poise Damage                     | 50                                          | 10                                          | 50                                          |
+| Impulse Type                     | 3                                           | 2                                           | 3                                           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -147,19 +134,21 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute                        | Burst         |
+| :------------------------------- | :------------ |
+| DMG \(T9%\)                      | 54.81% Max HP |
+| Lunar Reaction DMG Bonus \(T9%\) | 37%           |
+| GU                               | 2U            |
+| ICD                              | None          |
+| Damage Element                   | Hydro         |
+| Damage Type                      | Burst         |
+| Energy Cost                      | 60            |
+| Duration                         | 20s           |
+| Cooldown                         | 15s           |
+| Poise Damage                     | 100           |
+| Impulse Type                     | 4             |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -172,12 +161,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Columbina.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1dS2l7jwSQYMs6U9D8fBrq-foG2k3s1QV0fIC16uYJU4/edit" />
 
 ## Ascension Passives
 

@@ -1,0 +1,70 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 23,
+        "hitlag": 0.1,
+        "next_na": 32,
+        "walk": 48
+    },
+    {
+        "name": "N2",
+        "hitmark": 20,
+        "hitlag": 0.1,
+        "next_na": 43,
+        "walk": 75
+    },
+    {
+        "name": "N3",
+        "hitmark": [35, 43],
+        "hitlag": [0, 0.08],
+        "next_na": 62,
+        "walk": 93
+    }],
+    "Skill": [{
+        "name": "Tap",
+        "hitmark": [15, 33],
+        "n1": 50,
+        "skill": 52,
+        "burst": 50,
+        "dash": 39,
+        "jump": 38,
+        "walk": 50,
+        "swap": 49,
+        "cd": 13
+    },
+    {
+        "name": "Hold (shortest)",
+        "hitmark": [25, 38],
+        "n1": 80,
+        "skill": 69,
+        "burst": 80,
+        "dash": 79,
+        "jump": 79,
+        "walk": 80,
+        "swap": 78,
+        "cd": 22
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 123,
+        "n1": 55,
+        "skill": 55,
+        "dash": 56,
+        "jump": 56,
+        "walk": 60,
+        "swap": 54,
+        "cd": 0,
+        "energy": 9,
+        "notes": [
+        "Water Balls hit every ~42f at Moonsign: Ascendant Gleam"
+        ]
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 21
+    },
+    {
+        "name": "Jump",
+        "default": 30
+    }]
+}

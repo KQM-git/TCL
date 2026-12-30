@@ -51,60 +51,37 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames and mv/s are left out: KQMsim does not have a published frame source yet
+everything else is from https://github.com/KQM-git/kqmsim
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Canon_of_Cleanliness
+Storm Anchor Normal Attack ICD is standard in the datamine and KQMsim, 2.5s/1 hit on the wiki
 -->
-<!-- 
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| 1-Hit  |           |        |
-| 2-Hit  |           |        |
-| 3-Hit  |           |        |
-| 4-Hit  |           |        |
-| 5-Hit  |           |        |
--->
+
+| String | Talent 9% | Poise Damage | Impulse Type  |
+| :----- | :-------- | :----------- | :------------ |
+| 1-Hit  | 116.66%   | 84.91        | 3             |
+| 2-Hit  | 106.72%   | 77.68        | 3             |
+| 3-Hit  | 69.60% ×2 | 50.61 ×2     | 4             |
+| 4-Hit  | 170.55%   | 124.13       | Air, 400, 800 |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
-| N1C    |           |        |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames |
-| :----------- | :-------- | :----- |
-| Spinning DMG |           |        |
-| Final DMG    |           |        |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames |
-| :----- | :-------- | :----- |
-| CA     |           |        |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | GU  |
-| :------------ | :-------- | :----- | :-- |
-| Aimed Shot    |           |        | -   |
-| Fully Charged |           |        | 1U  |
--->
+| String       | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
+| :----------- | :-------- | :----------- | :----------- | :----------- |
+| Spinning DMG | 114.87%   | 40/s         | 60           | 3            |
+| Final DMG    | 207.77%   | -            | 120          | 6            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 137.03%   | 35           | 2            |
+| Low Plunge DMG  | 274.01%   | 150          | 4            |
+| High Plunge DMG | 342.25%   | 200          | 7            |
 
 </div>
 
@@ -119,19 +96,32 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Skill DMG           | Will to Protect | Will to Purge   | Coordinated Attack |
+| :------------- | :------------------ | :-------------- | :-------------- | :----------------- |
+| DMG \(T9%\)    | 72.68%              | 115.33%         | 135.67%         | 64.74%             |
+| Particles      | 5 \(-\) \(14s ICD\) | -               | -               | -                  |
+| GU             | 1U                  | 0U              | 0U              | 1U                 |
+| ICD            | None                | None            | None            | None               |
+| Damage Element | Electro             | Electro         | Electro         | Electro            |
+| Damage Type    | Skill               | Stellar-Conduct | Stellar-Conduct | Skill              |
+| Interval       | -                   | -               | -               | 1.5s               |
+| Duration       | Storm Anchor: 25s   | -               | -               | -                  |
+| CD             | 18s                 | 16s             | -               | -                  |
+| Poise Damage   | 50                  | 100             | 100             | 30                 |
+| Impulse Type   | 3                   | 5               | 5               | 2                  |
+
+| Storm Anchor | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
+| :----------- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit        | 125.24%   | 1U  | Standard | 84.91        | 3            |
+| 2-Hit        | 114.57%   | 1U  | Standard | 77.68        | 3            |
+| 3-Hit        | 74.71% ×2 | 1U  | Standard | 50.61 ×2     | 3            |
+| 4-Hit        | 183.09%   | 1U  | Standard | 124.13       | 5            |
+
+| Attribute                 | Royal Aegis        |
+| :------------------------ | :----------------- |
+| Shield Absorption \(T9%\) | 396.90% ATK + 2976 |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +136,26 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute                   | 1-Hit                      | 2/3/4-Hit                           | 5-Hit                      |
+| :-------------------------- | :------------------------- | :---------------------------------- | :------------------------- |
+| DMG \(T9%\)                 | 127.13%                    | 20.07%                              | 147.21%                    |
+| Stellar-Conduct DMG \(T9%\) | 75.17%                     | -                                   | 112.70%                    |
+| GU                          | 1U \(Stellar-Conduct: 0U\) | 2-Hit and 4-Hit: 0U <br/> 3-Hit: 1U | 1U \(Stellar-Conduct: 0U\) |
+| ICD                         | None                       | None                                | None                       |
+| Damage Element              | Electro                    | Electro                             | Electro                    |
+| Damage Type                 | Burst \(Stellar-Conduct\)  | Burst                               | Burst \(Stellar-Conduct\)  |
+| Energy Cost                 | 60                         | 60                                  | 60                         |
+| Cooldown                    | 18s                        | 18s                                 | 18s                        |
+| Poise Damage                | 60 \(Stellar-Conduct: 20\) | 10                                  | 90 \(Stellar-Conduct: 20\) |
+| Impulse Type                | 5                          | 2                                   | Air, 100, 900              |
+
+| Attribute                          | Maid: Royal Guard               | Maid: Cleaner |
+| :--------------------------------- | :------------------------------ | :------------ |
+| ATK Bonus \(T9%\)                  | 9.5% of Danica's ATK, up to 380 | -             |
+| Will to Purge DMG Increase \(T9%\) | -                               | 66.37%        |
+| Duration                           | 20s                             | 20s           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 

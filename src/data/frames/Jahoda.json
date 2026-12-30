@@ -1,0 +1,87 @@
+{
+    "NA": [{
+        "name": "N1",
+        "release": 14,
+        "hitlag": 0,
+        "next_na": 30,
+        "ca": 30,
+        "walk": 35
+    },
+    {
+        "name": "N2",
+        "release": [15, 29],
+        "hitlag": [0, 0],
+        "next_na": 48,
+        "ca": 47,
+        "walk": 52
+    },
+    {
+        "name": "N3",
+        "release": 40,
+        "hitlag": 0,
+        "next_na": 88,
+        "ca": 89,
+        "walk": 99
+    }],
+    "CA": [{
+        "name": "Aimed Shot",
+        "release": 15,
+        "hitlag": 0,
+        "notes": "Hitlag is 0.12s if it hits a weakspot"
+    },
+    {
+        "name": "CA Lv. 1",
+        "release": 85,
+        "hitlag": 0,
+        "n1": 85
+    }],
+    "Skill": [{
+        "name": "Cast (enters Shadow Pursuit)",
+        "skill": 42,
+        "notes": [
+            "Shadow Pursuit starts at 30f and lasts up to 334f",
+            "The Flask is filled at 7f into Shadow Pursuit at the earliest, then every ~30f (5 in total)"
+        ]
+    },
+    {
+        "name": "Recast (exits Shadow Pursuit)",
+        "hitmark": 4,
+        "n1": 43,
+        "ca": 42,
+        "burst": 42,
+        "dash": 41,
+        "jump": 47,
+        "walk": 44,
+        "swap": 41,
+        "cd": 1,
+        "notes": [
+            "Filled Flask hits at 2f",
+            "Meowballs hit at ~129f, then every ~116f"
+        ]
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": 43,
+        "n1": 48,
+        "ca": 55,
+        "skill": 53,
+        "dash": 54,
+        "jump": 54,
+        "walk": 55,
+        "swap": 46,
+        "cd": 1,
+        "energy": 13,
+        "notes": [
+        "Coordinated Assistance Robots hit ~41f after converting, then each one hits every ~140f",
+        "Healing every ~87f"
+        ]
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 17
+    },
+    {
+        "name": "Jump",
+        "default": 29
+    }]
+}

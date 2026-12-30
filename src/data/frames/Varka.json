@@ -1,0 +1,110 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 19,
+        "hitlag": 0.03,
+        "next_na": 23,
+        "ca": 22,
+        "walk": 46,
+        "notes": "Frames are the same during Sturm und Drang"
+    },
+    {
+        "name": "N2",
+        "hitmark": [18, 28],
+        "hitlag": [0, 0.06],
+        "next_na": 29,
+        "ca": 30,
+        "walk": 46
+    },
+    {
+        "name": "N3",
+        "hitmark": [27, 43],
+        "hitlag": [0, 0.06],
+        "next_na": 55,
+        "ca": 48,
+        "walk": 60
+    },
+    {
+        "name": "N4",
+        "hitmark": [19, 24],
+        "hitlag": [0, 0.09],
+        "next_na": 40,
+        "ca": 28,
+        "walk": 47
+    },
+    {
+        "name": "N5",
+        "hitmark": [44, 45],
+        "hitlag": [0, 0.1],
+        "next_na": 73,
+        "ca": 48,
+        "walk": 82
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": [41, 41],
+        "hitlag": [0, 0.09],
+        "n1": 58,
+        "skill": 59,
+        "burst": 58,
+        "walk": 49,
+        "swap": 49,
+        "notes": "CA -> Azure Devour is 67f"
+    },
+    "CA (in Skill)": {
+        "name": "Azure Devour",
+        "hitmark": [40, 40, 60, 60],
+        "hitlag": [0, 0.09, 0, 0.09],
+        "n1": 64,
+        "ca": 74,
+        "skill": 66,
+        "burst": 63,
+        "walk": 75,
+        "notes": "Add 14f of windup from idle"
+    },
+    "Skill": [{
+        "name": "Cast",
+        "hitmark": 40,
+        "n1": 49,
+        "burst": 44,
+        "dash": 46,
+        "jump": 44,
+        "walk": 55,
+        "swap": 49,
+        "cd": 39
+    },
+    {
+        "name": "Four Winds' Ascension",
+        "hitmark": [34, 43],
+        "n1": 55,
+        "ca": 64,
+        "skill": 56,
+        "burst": 55,
+        "dash": 56,
+        "jump": 56,
+        "walk": 68,
+        "swap": 65,
+        "cd": 0
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [112, 131],
+        "n1": 137,
+        "ca": 152,
+        "skill": 139,
+        "dash": 138,
+        "jump": 138,
+        "walk": 140,
+        "swap": 136,
+        "cd": 0,
+        "energy": 9
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 19
+    },
+    {
+        "name": "Jump",
+        "default": 29
+    }]
+}

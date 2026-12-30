@@ -51,66 +51,41 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
+frames are from https://docs.google.com/spreadsheets/d/1aHOBC33Q8ML4GTMPlgcmqc5TdkbZJk8pBtK3kgr_ALk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Golden_Blade's_Petaled_Touch
+Skill particles are 1 (2s ICD) in the datamine and on the wiki, KQMsim has a 67% chance of 1, needs in-game testing
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| 1-Hit  |           |        |      |
-| 2-Hit  |           |        |      |
-| 3-Hit  |           |        |      |
-| 4-Hit  |           |        |      |
-| 5-Hit  |           |        |      |
--->
+
+| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
+| 1-Hit  | 92.88%    | 18     | 309.60%/s | 52.90        | 3            |
+| 2-Hit  | 85.53%    | 18     | 285.10%/s | 48.70        | 3            |
+| 3-Hit  | 56.75% ×2 | 40     | 170.25%/s | 32.30 ×2     | 3            |
+| 4-Hit  | 143.11%   | 57     | 150.64%/s | 81.50        | 5            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-<!-- sword
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
-| N1C    |           |        |      |
--->
-
-<!-- claymore
-| String       | Talent 9% | Frames | MV/s |
-| :----------- | :-------- | :----- | :--- |
-| Spinning DMG |           |        |      |
-| Final DMG    |           |        |      |
--->
-
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s |
-| :----- | :-------- | :----- | :--- |
-| CA     |           |        |      |
--->
-
-<!-- bow
-| Type          | Talent 9% | Frames | MV/s | GU  |
-| :------------ | :-------- | :----- | :--- | :-- |
-| Aimed Shot    |           |        |      | -   |
-| Fully Charged |           |        |      | 1U  |
--->
+| String | Talent 9%  | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
+| :----- | :--------- | :----- | :-------- | :----------- | :----------- | :----------- |
+| CA     | 135.33% ×2 | 72     | 225.55%/s | 20           | 60 ×2        | 2 + 5        |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
-| Damage Type     | Talent 9% |
-| :-------------- | :-------- |
-| Plunge DMG      |           |
-| Low Plunge DMG  |           |
-| High Plunge DMG |           |
--->
+| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
+| :-------------- | :-------- | :----------- | :----------- |
+| Plunge DMG      | 117.46%   | 25           | 2            |
+| Low Plunge DMG  | 234.86%   | 100          | 4            |
+| High Plunge DMG | 293.36%   | 150          | 7            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -119,19 +94,29 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
--->
+| Attribute      | Spirit Steed's Stride 1-Hit                         | Spirit Steed's Stride 2-Hit                         |
+| :------------- | :-------------------------------------------------- | :-------------------------------------------------- |
+| DMG \(T9%\)    | 293.30% DEF                                         | 239.65% DEF                                         |
+| Particles      | 1 \(-\) per hit during Lunar Phase Shift \(2s ICD\) | 1 \(-\) per hit during Lunar Phase Shift \(2s ICD\) |
+| GU             | 1U                                                  | 0U                                                  |
+| ICD            | None                                                | None                                                |
+| Damage Element | Geo                                                 | Geo                                                 |
+| Damage Type    | Skill                                               | Lunar-Crystallize                                   |
+| Duration       | Lunar Phase Shift: 15s                              | Lunar Phase Shift: 15s                              |
+| CD             | 18s                                                 | 18s                                                 |
+| Poise Damage   | 75                                                  | 50                                                  |
+| Impulse Type   | 3                                                   | 0                                                   |
+
+| Lunar Phase Shift                      | Talent 9%      | Frames | MV/s          | GU  | ICD      | Poise Damage | Impulse Type |
+| :------------------------------------- | :------------- | :----- | :------------ | :-- | :------- | :----------- | :----------- |
+| 1-Hit                                  | 96.18% DEF     | 18     | 320.60%/s DEF | 1U  | Standard | 52.90        | 3            |
+| 2-Hit                                  | 88.57% DEF     | 18     | 295.23%/s DEF | 1U  | Standard | 48.70        | 3            |
+| 3-Hit                                  | 58.77% ×2 DEF  | 40     | 176.31%/s DEF | 1U  | Standard | 32.30 ×2     | 3            |
+| 4-Hit                                  | 148.20% DEF    | 57     | 156.00%/s DEF | 1U  | Standard | 81.50        | 5            |
+| 4-Hit Additional \(Lunar-Crystallize\) | 50.08% DEF     | -      | -             | 0U  | None     | 30           | 2            |
+| CA                                     | 112.12% ×2 DEF | 72     | 186.87%/s DEF | 1U  | Standard | 60 ×2        | 2 + 5        |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -146,19 +131,19 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
--->
+| Attribute      | 1-Hit       | 2-Hit             |
+| :------------- | :---------- | :---------------- |
+| DMG \(T9%\)    | 215.83% DEF | 302.16% DEF       |
+| GU             | 1U          | 0U                |
+| ICD            | None        | None              |
+| Damage Element | Geo         | Geo               |
+| Damage Type    | Burst       | Lunar-Crystallize |
+| Energy Cost    | 60          | 60                |
+| Cooldown       | 15s         | 15s               |
+| Poise Damage   | 75          | 100               |
+| Impulse Type   | 5           | 0                 |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -171,12 +156,10 @@ take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spr
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Zibai.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1aHOBC33Q8ML4GTMPlgcmqc5TdkbZJk8pBtK3kgr_ALk/edit" />
 
 ## Ascension Passives
 

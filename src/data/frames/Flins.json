@@ -1,0 +1,102 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 11,
+        "hitlag": 0.02,
+        "next_na": 14,
+        "ca": 25,
+        "walk": 31,
+        "notes": "Frames are the same in Manifest Flame"
+    },
+    {
+        "name": "N2",
+        "hitmark": 11,
+        "hitlag": 0.02,
+        "next_na": 16,
+        "ca": 27,
+        "walk": 31
+    },
+    {
+        "name": "N3",
+        "hitmark": 16,
+        "hitlag": 0.03,
+        "next_na": 23,
+        "ca": 25,
+        "walk": 45
+    },
+    {
+        "name": "N4",
+        "hitmark": [20, 29],
+        "hitlag": [0, 0],
+        "next_na": 39,
+        "ca": 40,
+        "walk": 67
+    },
+    {
+        "name": "N5",
+        "hitmark": 29,
+        "hitlag": 0.06,
+        "next_na": 58,
+        "walk": 68
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 28,
+        "hitlag": 0,
+        "n1": 60,
+        "walk": 52,
+        "swap": 35
+    },
+    "Skill": [{
+        "name": "Arcane Light",
+        "hitmark": 19,
+        "n1": 19,
+        "skill": 22,
+        "burst": 19,
+        "dash": 17,
+        "jump": 18,
+        "walk": 44,
+        "swap": 17,
+        "cd": 19
+    },
+    {
+        "name": "Northland Spearstorm",
+        "hitmark": 23,
+        "n1": 28,
+        "burst": 28,
+        "dash": 26,
+        "jump": 26,
+        "walk": 32,
+        "swap": 42,
+        "cd": 0
+    }],
+    "Burst": [{
+        "name": "Cometh the Night",
+        "hitmark": [93, 110, 119, 154],
+        "n1": 103,
+        "skill": 103,
+        "dash": 103,
+        "jump": 103,
+        "walk": 130,
+        "swap": 91,
+        "cd": 0,
+        "energy": 9,
+        "notes": "With thunderclouds nearby at Moonsign: Ascendant Gleam the hits are at 93f, 110f, 119f, 128f, 137f and 164f"
+    },
+    {
+        "name": "Thunderous Symphony",
+        "hitmark": 44,
+        "n1": 53,
+        "skill": 53,
+        "dash": 51,
+        "jump": 50,
+        "walk": 58,
+        "swap": 81,
+        "energy": 9,
+        "notes": "Additional hit at 62f"
+    }],
+    "Other": [{
+        "name": "Jump",
+        "default": 28
+    }]
+}

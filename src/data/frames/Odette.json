@@ -1,0 +1,94 @@
+{
+    "NA": [{
+        "name": "N1",
+        "hitmark": 9,
+        "hitlag": 0.03,
+        "next_na": 17,
+        "ca": 25,
+        "walk": 24
+    },
+    {
+        "name": "N2",
+        "hitmark": 9,
+        "hitlag": 0.03,
+        "next_na": 19,
+        "ca": 21,
+        "walk": 23
+    },
+    {
+        "name": "N3",
+        "hitmark": [16, 31],
+        "hitlag": [0, 0.03],
+        "next_na": 54,
+        "ca": 69,
+        "walk": 63
+    },
+    {
+        "name": "N4",
+        "hitmark": 15,
+        "hitlag": 0.05,
+        "next_na": 53,
+        "ca": 73,
+        "walk": 85
+    },
+    {
+        "name": "N5",
+        "hitmark": 15,
+        "hitlag": 0,
+        "next_na": 62,
+        "walk": 70
+    }],
+    "CA": {
+        "name": "CA",
+        "hitmark": 30,
+        "hitlag": 0,
+        "n1": 83,
+        "skill": 57,
+        "burst": 58,
+        "walk": 82
+    },
+    "Skill": [{
+        "name": "Cast",
+        "hitmark": 23,
+        "n1": 41,
+        "skill": 41,
+        "burst": 41,
+        "dash": 40,
+        "jump": 42,
+        "walk": 41,
+        "swap": 40,
+        "cd": 14,
+        "notes": [
+            "Dance Double first attacks ~134f after the Skill, then after ~109f and ~125f in turn"
+        ]
+    },
+    {
+        "name": "Coda at Dawn's Tolling",
+        "hitmark": [11, 20, 28, 62],
+        "n1": 75,
+        "burst": 76,
+        "dash": 74,
+        "jump": 75,
+        "walk": 75,
+        "swap": 74
+    }],
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [112, 128, 140, 144],
+        "n1": 108,
+        "skill": 107,
+        "dash": 108,
+        "jump": 109,
+        "walk": 126,
+        "swap": 106,
+        "energy": 4
+    },
+    "Other": [{
+        "name": "Dash",
+        "default": 20
+    },
+    {
+        "name": "Jump",
+        "default": 31
+    }]
+}

@@ -1,0 +1,33 @@
+{
+    "Skill": {
+        "name": "Cast",
+        "hitmark": 19,
+        "n1": 32,
+        "burst": 33,
+        "dash": 33,
+        "jump": 33,
+        "walk": 66,
+        "swap": 32,
+        "cd": 17,
+        "notes": [
+        "Frames are from Lumine",
+        "Ice Crystals hit in pairs ~13f apart, first at ~187f, then every ~176f"
+        ]
+    },
+    "Burst": {
+        "name": "Cast",
+        "hitmark": [42, 75, 80],
+        "n1": 75,
+        "skill": 74,
+        "dash": 75,
+        "jump": 74,
+        "walk": 75,
+        "swap": 73,
+        "cd": 0,
+        "energy": 7,
+        "notes": [
+        "Frames are from Lumine",
+        "At 8 Frostglow stacks the hits are at 42f, 75f, 77f, 80f and 84f"
+        ]
+    }
+}

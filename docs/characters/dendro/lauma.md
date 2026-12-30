@@ -52,46 +52,46 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 <!--
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
+frames are from https://docs.google.com/spreadsheets/d/1fXUE-XpBd3EE3AIjH5flz0KRCG2PfueslfCZWqck_mk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
+poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Peregrination_of_Linnunrata
+Skill (Tap) hitmark is 31f in the frame sheet and 16f in KQMsim, the frame sheet is used here
 -->
-<!-- 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| 1-Hit  |           |        |      |              |              |
-| 2-Hit  |           |        |      |              |              |
-| 3-Hit  |           |        |      |              |              |
-| 4-Hit  |           |        |      |              |              |
-| 5-Hit  |           |        |      |              |              |
--->
+
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
+| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
+| 1-Hit  | 57.29%    | 29     | 118.53%/s | 1U  | Standard | 7.40         | 2            |
+| 2-Hit  | 54.07%    | 33     | 98.31%/s  | 1U  | Standard | 7.32         | 2            |
+| 3-Hit  | 75.64%    | 38     | 119.43%/s | 1U  | Standard | 10.00        | 2            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
+| String            | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
+| :---------------- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
+| Spiritcall Prayer | 219.37%   | 67     | 196.45%/s | 50           | 1U  | None | 80           | 2            |
 
-<!-- polearm/catalyst
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     |           |        |      |              |              |
--->
+| Attribute    | Spirit Envoy      |
+| :----------- | :---------------- |
+| Stamina Cost | 25/s, 10 per jump |
+| Max Duration | 10s               |
+| CD           | 4s                |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-<!-- 
 | Damage Type     | Talent 9% | Poise Damage | Impulse Type |
 | :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |           |              |              |
-| Low Plunge DMG  |           |              |              |
-| High Plunge DMG |           |              |              |
--->
+| Plunge DMG      | 104.41%   | 5            | 2            |
+| Low Plunge DMG  | 208.77%   | 50           | 3            |
+| High Plunge DMG | 260.76%   | 100          | 4            |
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames). -->
+* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 
 </TabItem>
 
@@ -100,21 +100,26 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-<!-- 
-| Attribute      | Tap       | Hold      |
-| :------------- | :-------- | :-------- |
-| DMG \(T9%\)    |           |           |
-| Particles      |           |           |
-| GU             |           |           |
-| ICD            |           |           |
-| Snapshot       |           |           |
-| Damage Element |           |           |
-| Damage Type    |           |           |
-| Duration       |           |           |
-| CD             |           |           |
-| Poise Damage   |           |           |
-| Impulse Type   |           |           |
--->
+| Attribute      | Tap     | Hold 1-Hit | Hold 2-Hit                 | Frostgrove Sanctuary     |
+| :------------- | :------ | :--------- | :------------------------- | :----------------------- |
+| DMG \(T9%\)    | 206.72% | 268.74%    | 258.40% EM per Verdant Dew | 163.20% ATK + 326.40% EM |
+| Particles      | -       | -          | -                          | 1~2 \(2:1\) \(3.3s ICD\) |
+| GU             | 1U      | 1U         | 0U                         | 1U                       |
+| ICD            | None    | None       | None                       | None                     |
+| Damage Element | Dendro  | Dendro     | Dendro                     | Dendro                   |
+| Damage Type    | Skill   | Skill      | Lunar-Bloom                | Skill                    |
+| Interval       | -       | -          | -                          | 1.95s                    |
+| Duration       | -       | -          | -                          | 15s                      |
+| CD             | 12s     | 12s        | -                          | -                        |
+| Poise Damage   | 50      | 50         | 30                         | 30                       |
+| Impulse Type   | 3       | 3          | 1                          | 1                        |
+
+| Attribute                             | RES Shred |
+| :------------------------------------ | :-------- |
+| Dendro and Hydro RES Decrease \(T9%\) | 22.5%     |
+| Duration                              | 10s       |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -129,21 +134,16 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-<!-- 
-| Attribute         | Primary   | Secondary |
-| :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |           |           |
-| GU                |           |           |
-| ICD               |           |           |
-| Snapshot          |           |           |
-| Damage Element    |           |           |
-| Damage Type       |           |           |
-| Energy Cost       |           |           |
-| Duration          |           |           |
-| Cooldown          |           |           |
-| Poise Damage      |           |           |
-| Impulse Type      |           |           |
--->
+| Attribute                                          | Pale Hymn                     |
+| :------------------------------------------------- | :---------------------------- |
+| Bloom, Hyperbloom and Burgeon DMG Increase \(T9%\) | 472.19% EM                    |
+| Lunar-Bloom DMG Increase \(T9%\)                   | 377.81% EM                    |
+| Stacks Gained                                      | 18, +6 per stack of Moon Song |
+| Energy Cost                                        | 60                            |
+| Duration                                           | 15s                           |
+| Cooldown                                           | 15s                           |
+
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -156,12 +156,10 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 ## Frames
 
-<!-- 
 import charFrames from '@site/src/data/frames/Lauma.json'
 import Frames from '@site/src/components/char/Frames'
 
-<Frames data={charFrames} />
--->
+<Frames data={charFrames} source="https://docs.google.com/spreadsheets/d/1fXUE-XpBd3EE3AIjH5flz0KRCG2PfueslfCZWqck_mk/edit" />
 
 ## Ascension Passives
 
