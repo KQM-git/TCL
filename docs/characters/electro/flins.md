@@ -16,11 +16,6 @@ Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Flins.png')} alt="Flins's gacha art" />
@@ -124,9 +119,9 @@ KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f 
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The initial Skill does not trigger the passives of Staff of the Scarlet Sands or Sacrificer's Staff. Northland Spearstorm does trigger Sacrificer's Staff.
 
 </TabItem>
 
