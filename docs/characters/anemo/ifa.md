@@ -89,7 +89,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | :-------------- | :----------------------------------------- |
 | DMG \(T9%\)     | 226.71%                                    |
 | Healing \(T9%\) | 34.27% EM + 97.91 per hit                  |
-| Particles       | 4~5 \(7:3\), once per Nightsoul's Blessing |
+| Particles       | 4~5 \(1:1\), once per Nightsoul's Blessing |
 | GU              | 1U                                         |
 | ICD             | 12s/2 Hits                                 |
 | Damage Element  | Anemo                                      |

@@ -74,7 +74,7 @@ import Skill from '@site/src/components/char/Skill'
 | Attribute         | Skill       |
 | :---------------- | :---------- |
 | Skill DMG \(T9%\) | 248.88%     |
-| Particles         | 3~4 \(3:2\) |
+| Particles         | 3~4 \(1:1\) |
 | GU                | 1U          |
 | ICD               | -           |
 | Snapshot          | -           |

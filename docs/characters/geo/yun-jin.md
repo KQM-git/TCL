@@ -75,7 +75,7 @@ import Skill from '@site/src/components/char/Skill'
 | Attribute         | Tap        | Charge Level 1 | Charge Level 2 |
 | :---------------- | :--------- | :------------- | :------------- |
 | Skill DMG \(T9%\) | 253.5% DEF | 443.63% DEF    | 633.76% DEF    |
-| Particles         | 2 \(-\)    | 2~3 \(3:2\)    | 3 \(-\)        |
+| Particles         | 2 \(-\)    | 2~3 \(1:1\)    | 3 \(-\)        |
 | GU                | 2U         | 2U             | 4U             |
 | ICD               | -          | -              | -              |
 | Snapshot          | -          | -              | -              |

@@ -85,7 +85,7 @@ import Skill from '@site/src/components/char/Skill'
 | Attribute      | Indomitable Flame       | Ranging Flame      | Fiery Sanctum Field         |
 | :------------- | :---------------------- | :----------------- | :-------------------------- |
 | DMG \(T9%\)    |         191.90%         |      225.76%       | 102.34% ATK + 1.75% Max HP  | 
-| Particles      |         -               |      -             |         3 (-)               |
+| Particles      |         -               |      -             |         1 (-) per tick      |
 | GU             |         1U              |      1U            |         1U                  |
 | ICD            |         None            |      None          |         None                |
 | Snapshot       |         Snapshot        |      Snapshot      |         Snapshot            |
