@@ -14,44 +14,10 @@
 
 ## Attack Mechanics
 
-### Varesa's Blunt Attacks
-
-**By:** @nickjr  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2025-04-22" />  
-
-**Finding:**  
-Varesa's CAs, PAs, and Elemental Bursts are blunt attacks. Her E cast is not blunt.
-
-**Evidence:**  
-Triggering and not triggering Shatter:
-* E casts (no Shatter), CAs, PAs, and mini Q (all Shatter): [YouTube](https://youtu.be/fSDfbnPl9Bc) (video has chapters)
-* full Q, not in Fiery Passion state (Shatters): [YouTube](https://youtu.be/jFcbhs6UdfA)
-
-didn't test full Q in the Fiery Passion state, but I can't be bothered since I have no reason to believe it's different from the full Q that's not in the Fiery Passion state
-
-**Significance:**  
-attack property  
-and Varesa isn't an easy subject for unconventional/meme 4pc Blizzard Strayer usage
-
-### Varesa's NAs and E Cast Are Non-Blunt Melee Attacks
-
-**By:** @nickjr  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2025-04-22" />  
-
-**Finding:**  
-Varesa's NAs and E cast are non-blunt melee attacks. She's also a great miner.
-
-**Evidence:**  
-[YouTube](https://youtu.be/g4WZL5gw0-g)
-* First half: Shatter never triggered by her NAs when the Kairagi is Frozen, both in and out of her Fiery Passion state; therefore, not blunt
-* Second half: Ores get damaged by her NAs and E casts, both in and out of her Fiery Passion state; therefore, melee
-* Also second half: Varesa's E CA PA combo is devastating to ores (and the Large Geo Slime's Geo Ward)
-
-**Significance:**  
-attack properties, and Varesa joins the ranks of Genshin's not-instant-but-otherwise-very-efficient miners  
-this also means 4pc Blizzard Strayer can be an option for NA spam Varesa
+* Varesa's CAs, PAs, and Elemental Bursts are blunt attacks. Her E cast is not blunt - [E, CA, PA, and mini Q](https://youtu.be/fSDfbnPl9Bc), [full Q](https://youtu.be/jFcbhs6UdfA) - @nickjr
+  * Full Q in the Fiery Passion state was not tested
+* Varesa's NAs and E cast are non-blunt melee attacks, both in and out of her Fiery Passion state - [YouTube](https://youtu.be/g4WZL5gw0-g) - @nickjr
+  * Ores get damaged by her NAs and E casts. Her E CA PA combo is devastating to ores (and the Large Geo Slime's Geo Ward)
 
 ## Skill Mechanics
 
