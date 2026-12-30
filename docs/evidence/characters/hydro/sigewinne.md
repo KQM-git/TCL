@@ -12,21 +12,6 @@ search: false
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/sigewinne-basic-mechanics)
 
-### Clearing Bond of Life Gives Energy
-
-**By:** @pys6  
-**Added:** <Version date="2026-12-30" />  
-**Last tested:** <VersionHl date="2026-07-17" />
-
-**Finding:**  
-Clearing Bond of Life gives Energy on Sigewinne.
-
-**Evidence:**  
-[YouTube](https://youtu.be/3aqxpYFvBRA)
-
-**Significance:**  
-Better understanding & confirming in-game description.
-
 ## Attack Mechanics
 
 ### Physical Charged Attack Shares ICD with the Fully-Charged Aimed Shot
@@ -136,6 +121,21 @@ Sige healing doesn't snapshot.
 **Significance:**  
 Snapshotting.
 
+### Clearing Bond of Life Gives Energy
+
+**By:** @pys6  
+**Added:** <Version date="2026-12-30" />  
+**Last tested:** <VersionHl date="2026-07-17" />
+
+**Finding:**  
+Clearing Bond of Life gives Energy on Sigewinne.
+
+**Evidence:**  
+[YouTube](https://youtu.be/3aqxpYFvBRA)
+
+**Significance:**  
+Better understanding & confirming in-game description.
+
 ## Burst Mechanics
 
 ### Sigewinne's C0 Burst Hits 6 Times
@@ -192,7 +192,7 @@ Snapshotting.
 
 **By:** @emmaus  
 **Added:** <Version date="2026-12-30" />  
-**Last tested:** <VersionHl date="2024-06-27" />
+**Last tested:** <VersionHl date="2026-07-17" />
 
 **Finding:**  
 Sigewinne's C1 extends the number of hits of her Skill to 8, for both Tap and Hold.

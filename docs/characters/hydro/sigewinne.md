@@ -67,8 +67,8 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 
 **Notes**
 
-* MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
-* Sigewinne's physical CA shares ICD with the fully charged Hydro CA. If you accidentally shoot a physical CA you might miss a Hydro application on the next full CA.
+- MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+- Sigewinne's physical CA shares ICD with the fully charged Hydro CA. If you accidentally shoot a physical CA you might miss a Hydro application on the next full CA.
 
 </TabItem>
 
@@ -97,11 +97,11 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 
 **Notes**
 
-* Sigewinne's C0 Skill hits 5 times, for both Tap and Hold versions.
-* Sigewinne's Skill can hit weak spots.
-* Sigewinne's Skill healing range is determined by the character's position, not the bubble. The vertical range seems to be really large or unlimited, while the horizontal range is between 39m to 40m.
-* Sigewinne's Skill can clip upwards to hit enemies.
-* Clearing Bond of Life gives Energy.
+- Sigewinne's C0 Skill hits 5 times, for both Tap and Hold versions.
+- Sigewinne's Skill can hit weak spots.
+- Sigewinne's Skill healing range is determined by the character's position, not the bubble. The vertical range seems to be really large or unlimited, while the horizontal range is between 39m to 40m.
+- Sigewinne's Skill can clip upwards to hit enemies.
+- Clearing Bond of Life gives Energy.
 
 </TabItem>
 
@@ -129,7 +129,7 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 
 **Notes**
 
-* C0 Sigewinne Burst hits 6 times, roughly every 26 frames @60fps.
+- C0 Sigewinne Burst hits 6 times, roughly every 26 frames @60fps.
 
 </TabItem>
 </Tabs>
@@ -152,16 +152,16 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+- Sigewinne's A1 doesn't snapshot.
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
 <Passive char={char} passive={1} />
 </TabItem>
 </Tabs>
-
-**Notes**
-
-* Sigewinne's A1 doesn't snapshot.
 
 ## Constellations
 
@@ -170,6 +170,10 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation char={char} constellation={1} />
+
+**Notes**
+
+- Sigewinne's C1 extends the number of hits of her Skill to 8, for both Tap and Hold.
 </TabItem>
 
 <TabItem value='c2' label='C2'>
@@ -192,10 +196,6 @@ import Constellation from '@site/src/components/char/Constellation'
 <Constellation char={char} constellation={6} />
 </TabItem>
 </Tabs>
-
-**Notes**
-
-* Sigewinne's C1 extends the number of hits of her Skill to 8, for both Tap and Hold.
 
 ## Full Talent Values
 
