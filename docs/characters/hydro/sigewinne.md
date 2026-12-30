@@ -7,12 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Sigewinne
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Sigewinne.png')} alt="Sigewinne's gacha art" />
@@ -55,7 +49,7 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 
 | Type                                            | Talent 9%        | Frames | MV/s      | GU  | ICD        | Poise Damage             | Impulse Type          |
 | :---------------------------------------------- | :--------------- | :----- | :-------- | :-- | :--------- | :----------------------- | :-------------------- |
-| Aimed Shot                                      | 80.58%           | 23     | 210.21%/s | -   | -          | 10 \(Headshot: 30\)      | 2 \(Headshot: 5\)     |
+| Aimed Shot                                      | 80.58%           | 23     | 210.21%/s | -   | 2s         | 10 \(Headshot: 30\)      | 2 \(Headshot: 5\)     |
 | Fully-Charged Aimed Shot                        | 210.80%          | 94     | 134.55%/s | 1U  | 2s         | 20 \(Headshot: 60\)      | 2 \(Headshot: 5\)     |
 | Fully-Charged Aimed Shot + Mini-Stration Bubble | 210.80% + 42.16% | 112    | 135.51%/s | 1U  | 2s, shared | 20 \(Headshot: 60\) + 10 | 2 \(Headshot: 5\) + 2 |
 
@@ -74,6 +68,7 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+* Sigewinne's physical CA shares ICD with the fully charged Hydro CA. If you accidentally shoot a physical CA you might miss a Hydro application on the next full CA.
 
 </TabItem>
 
@@ -89,20 +84,24 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 | Particles       | 4 \(-\), once per Skill use                                                     | -             |
 | GU              | 1U                                                                              | 0U            |
 | ICD             | 2s                                                                              | None          |
+| Snapshot        | Snapshot \(healing doesn't snapshot\)                                           | -             |
 | Damage Element  | Hydro                                                                           | Hydro         |
 | Damage Type     | Skill                                                                           | Skill         |
 | Interval        | 1.8s                                                                            | 10s           |
-| Duration        | 5 bounces                                                                       | -             |
+| Duration        | 5 bounces \(8 at C1\)                                                           | -             |
 | CD              | 18s                                                                             | -             |
 | Poise Damage    | Large: 200 <br/> Medium: 150 <br/> Small: 100                                   | 50            |
 | Impulse Type    | 1                                                                               | 2             |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
 **Notes**
 
+* Sigewinne's C0 Skill hits 5 times, for both Tap and Hold versions.
+* Sigewinne's Skill can hit weak spots.
+* Sigewinne's Skill healing range is determined by the character's position, not the bubble. The vertical range seems to be really large or unlimited, while the horizontal range is between 39m to 40m.
+* Sigewinne's Skill can clip upwards to hit enemies.
+* Clearing Bond of Life gives Energy.
 
 </TabItem>
 
@@ -116,6 +115,7 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 | DMG \(T9%\)    | 20.01% Max HP per hit         |
 | GU             | 1U                            |
 | ICD            | 1.9s                          |
+| Snapshot       | Snapshot                      |
 | Damage Element | Hydro                         |
 | Damage Type    | Burst                         |
 | Interval       | 0.4s                          |
@@ -125,12 +125,11 @@ the wiki lists 20 poise damage for the Mini-Stration Bubble instead of 10
 | Poise Damage   | 100 \(50 on hits within ICD\) |
 | Impulse Type   | 2                             |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
 **Notes**
 
+* C0 Sigewinne Burst hits 6 times, roughly every 26 frames @60fps.
 
 </TabItem>
 </Tabs>
@@ -159,6 +158,10 @@ import Passive from '@site/src/components/char/Passive'
 <Passive char={char} passive={1} />
 </TabItem>
 </Tabs>
+
+**Notes**
+
+* Sigewinne's A1 doesn't snapshot.
 
 ## Constellations
 
@@ -190,6 +193,10 @@ import Constellation from '@site/src/components/char/Constellation'
 </TabItem>
 </Tabs>
 
+**Notes**
+
+* Sigewinne's C1 extends the number of hits of her Skill to 8, for both Tap and Hold.
+
 ## Full Talent Values
 
 import TalentsFull from '@site/src/components/char/TalentsFull'
@@ -198,4 +205,4 @@ import TalentsFull from '@site/src/components/char/TalentsFull'
 
 ## Evidence Vault
 
-<!-- <Card item={require('../../evidence/characters/hydro/Sigewinne.md')} /> -->
+<Card item={require('../../evidence/characters/hydro/sigewinne.md')} />
