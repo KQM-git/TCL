@@ -55,6 +55,7 @@ frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Chain_Reaction
 Gradient Detonation ICD is standard in the datamine and on the wiki, KQMsim has none
+Gradient Detonation Stellar-Conduct impulse type is left out: the datamine and wiki have both 3 and Heavy, 100, 600 without saying which hits use which, needs in-game testing
 -->
 
 | String | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
@@ -67,11 +68,11 @@ Gradient Detonation ICD is standard in the datamine and on the wiki, KQMsim has 
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String                                      | Talent 9%  | Stamina Cost | GU  | ICD      | Damage Type     | Poise Damage | Impulse Type         |
-| :------------------------------------------ | :--------- | :----------- | :-- | :------- | :-------------- | :----------- | :------------------- |
-| CA                                          | 232.70%    | 50           | 1U  | None     | Charged         | 80           | 2                    |
-| Gradient Detonation                         | 285.60%    | -            | 1U  | Standard | Charged         | 30           | 2                    |
-| Gradient Detonation \(per Gradient Beacon\) | 380.80% EM | -            | 0U  | None     | Stellar-Conduct | 40           | 3 or Heavy, 100, 600 |
+| String                                      | Talent 9%  | Stamina Cost | GU  | ICD      | Damage Type     | Poise Damage | Impulse Type |
+| :------------------------------------------ | :--------- | :----------- | :-- | :------- | :-------------- | :----------- | :----------- |
+| CA                                          | 232.70%    | 50           | 1U  | None     | Charged         | 80           | 2            |
+| Gradient Detonation                         | 285.60%    | -            | 1U  | Standard | Charged         | 30           | 2            |
+| Gradient Detonation \(per Gradient Beacon\) | 380.80% EM | -            | 0U  | None     | Stellar-Conduct | 40           | ?            |
 
 </div>
 <div class='talent-columns'>

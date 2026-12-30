@@ -54,7 +54,7 @@ import Skill from '@site/src/components/char/Skill'
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Lohen
-Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim has standard, needs in-game testing
+Masterstroke ICD is from the datamine (Lohen_ElementalArt) and the wiki, KQMsim has standard
 -->
 
 | String | Talent 9%        | Poise Damage | Impulse Type |

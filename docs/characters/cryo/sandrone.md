@@ -57,14 +57,15 @@ frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Sandrone
 Prism Shot ICD is standard in the datamine and on the wiki, KQMsim has none
+Normal Attack poise damage is from KQMsim, the wiki has 102, 89.9 and 137.5
 Prism Shot 2nd hit is the one that turns into Stellar-Conduct or Stellar Swirl
 -->
 
 | String | Talent 9% | Poise Damage | Impulse Type |
 | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 140.15%   | 102.00       | 3            |
-| 2-Hit  | 123.45%   | 89.90        | 3            |
-| 3-Hit  | 188.87%   | 137.50       | 3            |
+| 1-Hit  | 140.15%   | 93.33        | 3            |
+| 2-Hit  | 123.45%   | 92.72        | 3            |
+| 3-Hit  | 188.87%   | 143.17       | 3            |
 
 </div>
 <div class='talent-columns'>

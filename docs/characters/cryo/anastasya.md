@@ -54,7 +54,7 @@ import Skill from '@site/src/components/char/Skill'
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Polestar's_Divine_Judgment
-Fully-Charged Aimed Shot ICD is standard in the datamine, one per 2.5s on the wiki and none in KQMsim, needs in-game testing
+Fully-Charged Aimed Shot ICD is standard in the datamine, one per 2.5s on the wiki and none in KQMsim
 Blessing of Honor ICD is 2.5s with every 2nd hit applying in the datamine and KQMsim, one per 2.5s on the wiki
 -->
 

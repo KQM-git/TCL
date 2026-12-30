@@ -56,7 +56,7 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames are from https://docs.google.com/spreadsheets/d/18YvIoV1Ym1jDhlcTK_DOnKoKFRjkCyElpFCD8p8jncY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Strike_While_the_Arrow's_Hot
-Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki, needs in-game testing
+Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki
 -->
 
 | String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |

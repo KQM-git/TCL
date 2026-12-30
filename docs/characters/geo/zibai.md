@@ -53,7 +53,7 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1aHOBC33Q8ML4GTMPlgcmqc5TdkbZJk8pBtK3kgr_ALk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
 poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Golden_Blade's_Petaled_Touch
-Skill particles are 1 (2s ICD) in the datamine and on the wiki, KQMsim has a 67% chance of 1, needs in-game testing
+Skill particles are 1 (2s ICD) in the datamine and on the wiki, KQMsim has a 67% chance of 1
 -->
 
 | String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
