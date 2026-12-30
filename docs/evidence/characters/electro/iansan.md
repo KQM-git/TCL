@@ -8,6 +8,7 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/iansan-basic-mechanics-1354268625988751640)
 
+* Frames - [Google Sheets](https://docs.google.com/spreadsheets/d/14Cz9g01vOPr2_Zj-n2sjhLazUQgIiKiepfASyASwYks/edit) - @caramielle.
 * Swift Stormflight and Iansan's third NA are blunt attacks. Her E cast and Q cast are not blunt - [YouTube](https://youtu.be/cIaKxIhldTY) - @nickjr
 
 ## Attack Mechanics
