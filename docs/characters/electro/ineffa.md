@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 -->
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Ineffa.png')} alt="Ineffa's gacha art" />
@@ -100,6 +95,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Particles                 | 0~1 \(1:2\) per hit \(0.3s ICD\)            | 0~1 \(1:2\) per hit \(0.3s ICD\) |
 | GU                        | 1U                                          | 1U                               |
 | ICD                       | None                                        | None                             |
+| Snapshot                  | -                                           | Dynamic                          |
 | Damage Element            | Electro                                     | Electro                          |
 | Damage Type               | Skill                                       | Skill                            |
 | Interval                  | -                                           | 2s                               |
@@ -108,13 +104,11 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Poise Damage              | 50                                          | 30                               |
 | Impulse Type              | 2                                           | 2                                |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* If Birgitta is summoned close enough to an object, it can get stuck inside.
 
 </TabItem>
 
@@ -160,18 +154,40 @@ import Passive from '@site/src/components/char/Passive'
 <Tabs queryString="passive">
 <TabItem value='passive' label='Passive'>
 <Passive char={char} passive={3} />
+
+**Notes**
+
+* Ineffa needs to be the one eating the food, but she does not need to be on field.
+
 </TabItem>
 
 <TabItem value='moonsign' label='Moonsign Benediction'>
 <Passive char={char} passive={2} />
+
+**Notes**
+
+* The Base DMG bonus takes Bennett's ATK buff into account.
+
 </TabItem>
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* This damage does not snapshot.
+* This damage benefits from Kujou Sara's C6.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
 <Passive char={char} passive={1} />
+
+**Notes**
+
+* The Elemental Mastery bonus does not snapshot Ineffa's ATK, it updates over time.
+* This does not increase the ATK bonus from Staff of the Scarlet Sands.
+
 </TabItem>
 </Tabs>
 
