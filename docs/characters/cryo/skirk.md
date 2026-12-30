@@ -15,11 +15,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 -->
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Skirk.png')} alt="Skirk's gacha art" />
@@ -117,9 +112,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Landing a Charged Attack just before Seven-Phase Flash ends keeps the Serpent's Subtlety points gained from it for the next rotation.
 
 </TabItem>
 
@@ -177,6 +172,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* New Void Rifts replace older ones, which then expire earlier.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
