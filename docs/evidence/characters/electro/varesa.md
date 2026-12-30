@@ -8,12 +8,12 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/varesa-basic-mechanics-1354268586759160072)
 
-## Attack Mechanics
-
 * Varesa's CAs, PAs, and Elemental Bursts are blunt attacks. Her E cast is not blunt - [E, CA, PA, and mini Q](https://youtu.be/fSDfbnPl9Bc), [full Q](https://youtu.be/jFcbhs6UdfA) - @nickjr
   * Full Q in the Fiery Passion state was not tested
 * Varesa's NAs and E cast are non-blunt melee attacks, both in and out of her Fiery Passion state - [YouTube](https://youtu.be/g4WZL5gw0-g) - @nickjr
   * Ores get damaged by her NAs and E casts. Her E CA PA combo is devastating to ores (and the Large Geo Slime's Geo Ward)
+
+## Attack Mechanics
 
 ## Skill Mechanics
 
