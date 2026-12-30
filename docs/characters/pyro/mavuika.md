@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Mavuika
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Mavuika.png')} alt="Mavuika's gacha art" />
@@ -119,9 +114,12 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* During the Flamestrider Charged Attack, Mavuika's position is at the center of the circle she drives in, which matters for circle-based buffs.
+* The Flamestrider Charged Attack can be extended up to about 21 spins by releasing the attack button during its startup and tapping it. The hitbox disappears after the 14th hit.
+* The startup of the Flamestrider Charged Attack can trigger the Bursts of Yelan and Xingqiu.
+* The Normal Attack string continues when the Flamestrider ends \(N4 is followed by another N4\).
 
 </TabItem>
 
@@ -150,9 +148,10 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Burst consumes Nightsoul points before the consumption is paused, even without using the Skill first.
+* The Burst does not give Resolve stacks to Raiden, and is not buffed by her Skill.
 
 </TabItem>
 </Tabs>
@@ -179,10 +178,21 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* The duration is extended by Mavuika's own hitlag.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
 <Passive char={char} passive={1} />
+
+**Notes**
+
+* The DMG bonus is updated once per second, and its duration is extended by Mavuika's own hitlag.
+* This does not affect other players' characters in Co-Op.
+
 </TabItem>
 </Tabs>
 
@@ -197,6 +207,11 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
+
+**Notes**
+
+* The range of the DEF decrease is shorter than the damage range.
+
 </TabItem>
 
 <TabItem value='c3' label='C3'>
