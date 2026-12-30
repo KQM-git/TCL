@@ -18,11 +18,6 @@ Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Aino.png')} alt="Aino's gacha art" />
@@ -128,6 +123,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | DMG \(T9%\)    | 34.19%     | 34.19%                                   |
 | GU             | 1U         | 1U                                       |
 | ICD            | Standard   | 1.8s                                     |
+| Snapshot       | Dynamic    | Dynamic                                  |
 | Damage Element | Hydro      | Hydro                                    |
 | Damage Type    | Burst      | Burst                                    |
 | Interval       | 1.5s       | 0.7s                                     |
@@ -136,8 +132,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Cooldown       | 13.5s      | 13.5s                                    |
 | Poise Damage   | 25         | 25                                       |
 | Impulse Type   | 2          | 2                                        |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
