@@ -17,11 +17,6 @@ Flat damage buffs: docs/combat-mechanics/damage/damage-formula.md
 Snapshot/Dynamic: docs/combat-mechanics/snapshot-and-dynamic.md
 Proc damage: docs/combat=mechanics/damage/damage-formula#proc-damage-sources
 -->
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Sandrone.png')} alt="Sandrone's gacha art" />
@@ -91,9 +86,9 @@ Prism Shot 2nd hit is the one that turns into Stellar-Conduct or Stellar Swirl
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
--->
+* The Charged Attack hits have a brief collision box, so moving the camera quickly can hit more enemies.
 
 </TabItem>
 
@@ -118,9 +113,9 @@ Prism Shot 2nd hit is the one that turns into Stellar-Conduct or Stellar Swirl
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Cancelling the Skill too early does not use up all Decoding stacks.
 
 </TabItem>
 
@@ -190,6 +185,11 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
+
+**Notes**
+
+* The bonus applies as 60%-80%-100%-100%-100%-100%, not 40%-60%-80%-100%-100%-100%.
+
 </TabItem>
 
 <TabItem value='c3' label='C3'>
@@ -206,6 +206,11 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} />
+
+**Notes**
+
+* This adds a total of 4 hits per Charged Attack, across its 3rd to 6th hits.
+
 </TabItem>
 </Tabs>
 
