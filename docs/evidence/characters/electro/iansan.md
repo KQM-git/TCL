@@ -40,28 +40,6 @@ Iansan's dumbbells and swift stomps are not to be trifled with. also, since she'
 
 ## Burst Mechanics
 
-### Iansan's ATK Buff Is Affected by ATK% but Not by Bennett's ATK Buff
-
-**By:** @shampoobrain  
-**Added:** <Version date="2026-12-29" />  
-**Last tested:** <VersionHl date="2025-03-29" />  
-
-**Finding:**  
-Iansan's ATK buff from her Elemental Burst is affected by ATK% sources but not by Bennett's ATK buff from his Elemental Burst
-
-**Evidence:**  
-[Video 1](https://www.youtube.com/watch?v=c_2E-0ott3w) and [Video 2](https://www.youtube.com/watch?v=o2WmA2MPhGg)  
-Video 2 just shows how A1 passive affects total ATK (1912->2070) and shows Iansan's Base ATK (793)
-
-Iansan initial ATK = 1912  
-Iansan attack after buff from A1 (20% atk) = 1912 + 0.2\*793 = 2070  
-Self buff = (0.27\*2070) ≈ 559  
-Bennett buff = (1.39\*646) ≈ 898  
-Total ATK = 2070 + 898 + 559 = 3527
-
-**Significance:**  
-Useful for building rotations
-
 ### Iansan's ATK Buff Is Removed When the Character Goes Off Field
 
 **By:** @breadcatow  
@@ -75,8 +53,7 @@ Iansan's ATK buff is removed as soon as the character goes off field
 [YouTube](https://youtu.be/K0zNAZlNkeY)
 
 **Significance:**  
-Abilities that snapshot after the character has left the field (for example fischl q swap) are not able to benefit from iansan's buff  
-fischl q does snapshot if you wait for the burst to end before swapping
+Abilities that snapshot after the character has left the field (for example fischl q swap) are not able to benefit from iansan's buff
 
 ## Ascension Mechanics
 

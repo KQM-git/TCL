@@ -134,7 +134,6 @@ the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no IC
 
 **Notes**
 
-* The ATK Bonus is affected by Iansan's ATK% buffs, but not by Bennett's Burst.
 * The ATK Bonus is removed as soon as the character goes off field.
 * Iansan's Burst is not a blunt attack.
 
