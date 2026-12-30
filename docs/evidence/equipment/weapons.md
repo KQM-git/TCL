@@ -1905,7 +1905,7 @@ Truncating decimals aside, the DMG number of "If additive" is the same as in-gam
 The DMG reduction of Rust passive is pretty negligible.
 
 ---
-### Sacrifier's Staff
+### Sacrificer's Staff
 #### Multiple enemies stacks
 **By:** @meow.jl  
 **Added:** <Version date="2026-12-28" />  
