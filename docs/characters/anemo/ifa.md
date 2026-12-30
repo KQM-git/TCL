@@ -8,11 +8,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Ifa
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Ifa.png')} alt="Ifa's gacha art" />
@@ -107,9 +102,10 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Ifa targets enemies in range even if they are off-screen, regardless of where the camera is facing.
+* Tonicshot can hit enemies underwater.
 
 </TabItem>
 
