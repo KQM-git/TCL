@@ -91,7 +91,7 @@ From [JinJinx's Master Mess Sheet.](https://docs.google.com/spreadsheets/d/1tXwN
 | :------------------- | :--------------- |
 | ATK Increase \(T9%\) | 5.96% Max HP     |
 | Activation Cost      | 30% Current HP   |
-| Particles            | 2~3 \(3:2\)      |
+| Particles            | 2~3 \(1:1\)      |
 | Infusion Element     | Pyro             |
 | Duration             | 9s               |
 | Cooldown             | 16s              |

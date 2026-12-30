@@ -77,7 +77,7 @@ import Skill from '@site/src/components/char/Skill'
 | :---------------- | :------------ | :------------ | :------------ |
 | Skill DMG \(T9%\) | 160.48%       | 165.92%       | 218.96%       |
 | MV/s \(T9%\)      | 213.97%/s     | 191.45%/s     | 162.19%/s     |
-| Particles         | 1~2 \(3:1\)   | 1~2 \(3:1\)   | 1~2 \(3:1\)   |
+| Particles         | 1~2 \(2:1\)   | 1~2 \(2:1\)   | 1~2 \(2:1\)   |
 | GU                | 1U            | 1U            | 1U            |
 | ICD               | None          | None          | None          |
 | Snapshot          | Dynamic       | Dynamic       | Dynamic       |

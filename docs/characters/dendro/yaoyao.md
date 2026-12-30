@@ -79,7 +79,7 @@ import Skill from '@site/src/components/char/Skill'
 | :-------------- | :---------------------------------------------------- |
 | DMG \(T9%\)     | 50.86%                                                |
 | Healing \(T9%\) | 2.91% Max HP + 335.69                                 |
-| Particles       | 0~1 (1:1) per hit                                     |
+| Particles       | 1 \(-\), 1.5s ICD                                     |
 | GU              | 1U                                                    |
 | ICD             | 2.5s                                                  |
 | Snapshot        | Snapshot                                              |
@@ -96,7 +96,7 @@ import Skill from '@site/src/components/char/Skill'
 **Notes**
 
 * Given the ICD of Yaoyao's Skill, **Yuegui** will apply Dendro every 3rd hit on the same target.
-* Yaoyao's Skill has a 50% chance to generate a particle on enemy hit, creating 4-5 particles per 10 hits.
+* Yaoyao's Skill generates 1 particle on enemy hit, once every 1.5s, creating 4-5 particles per 10 hits.
 * **Yuegui** will prioritize targeting nearby characters at 70% of their Max HP or less over enemies. Yuegui can also target overworld objects.
 * **Yuegui** can target enemies even if they are in an invisible state.
 * **White Jade Radishes** track teleporting enemies, even if they teleport out of the Skill's range.

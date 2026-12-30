@@ -83,7 +83,7 @@ import Skill from '@site/src/components/char/Skill'
 | Attribute      | Skyladder | Driftcloud Wave |
 | :------------- | :-------- | :-------- |
 | DMG \(T9%\)    | 42.16%    |           |
-| Particles      | -         | 4         |
+| Particles      | -         | 5         |
 | GU             | 0U        | 1U        |
 | ICD            | None      | None      |
 | Damage Element | Anemo     | Anemo     |
@@ -105,7 +105,7 @@ import Skill from '@site/src/components/char/Skill'
 
 **Notes**
 
-* Using the Skill alone generates no particles with a 9s CD, while using the Plunge after the Skill creates 4 particles with a 12s CD
+* Using the Skill alone generates no particles with a 9s CD, while using the Plunge after the Skill creates 5 particles with a 12s CD
 * After using the Skill, the special Plunge can still be used for a short while after landing
 * Level 2/3 Driftcloud Wave has minor grouping on enemies
 * The fall damage mitigation expires after some time
