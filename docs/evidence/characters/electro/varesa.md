@@ -8,10 +8,6 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/varesa-basic-mechanics-1354268586759160072)
 
-* Gauges
-  * Elemental Burst: 1U for all three "versions" of it (full without Fiery Passion, full with Fiery Passion, and Guardian Vent: Volcano Kablam) - [YouTube](https://youtu.be/1NasxhJLElk) - @nickjr
-* Particles: 163 Skill uses w/ 2 particles, 117 with 3 (total 280 trials) - [YouTube](https://www.youtube.com/playlist?list=PL-hCj8J3EmirGnc2w1P3JYmn3_lkKwHFB), [Google Sheets](https://docs.google.com/spreadsheets/d/1mMjboIjVzNIP_WUeXM30TWyxYrTFEONLJVpTBjTQQvE/edit?usp=sharing) - @captainplasma101
-
 ## Attack Mechanics
 
 * Varesa's CAs, PAs, and Elemental Bursts are blunt attacks. Her E cast is not blunt - [E, CA, PA, and mini Q](https://youtu.be/fSDfbnPl9Bc), [full Q](https://youtu.be/jFcbhs6UdfA) - @nickjr
@@ -21,7 +17,11 @@
 
 ## Skill Mechanics
 
+* Skill generates 2-3 particles: 163 Skill uses w/ 2 particles, 117 with 3 (total 280 trials) - [YouTube](https://www.youtube.com/playlist?list=PL-hCj8J3EmirGnc2w1P3JYmn3_lkKwHFB), [Google Sheets](https://docs.google.com/spreadsheets/d/1mMjboIjVzNIP_WUeXM30TWyxYrTFEONLJVpTBjTQQvE/edit?usp=sharing) - @captainplasma101
+
 ## Burst Mechanics
+
+* Burst is 1U for all three "versions" of it (full without Fiery Passion, full with Fiery Passion, and Guardian Vent: Volcano Kablam) - [YouTube](https://youtu.be/1NasxhJLElk) - @nickjr
 
 ## Ascension Mechanics
 
