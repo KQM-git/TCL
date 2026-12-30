@@ -24,6 +24,12 @@
 
 ## Burst Mechanics
 
+* Iansan's ATK buff from her Elemental Burst is affected by ATK% sources but not by Bennett's ATK buff from his Elemental Burst - [YouTube](https://www.youtube.com/watch?v=c_2E-0ott3w), [YouTube (A1 and Base ATK)](https://www.youtube.com/watch?v=o2WmA2MPhGg) - @shampoobrain
+  * Iansan initial ATK = 1912
+  * Iansan ATK after buff from A1 (20% ATK) = 1912 + 0.2\*793 = 2070
+  * Self buff = (0.27\*2070) ≈ 559
+  * Bennett buff = (1.39\*646) ≈ 898
+  * Total ATK = 2070 + 898 + 559 = 3527
 * Iansan's ATK buff is removed as soon as the character goes off field - [YouTube](https://youtu.be/K0zNAZlNkeY) - @breadcatow
   * Abilities that snapshot after the character has left the field (for example Fischl Q swap) are not able to benefit from Iansan's buff
 
