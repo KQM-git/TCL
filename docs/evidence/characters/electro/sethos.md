@@ -13,12 +13,17 @@ search: false
 [Discussion](https://tickets.deeznuts.moe/transcripts/sethos-basic-mechanics-1247734418706006027)
 
 * Frames - [Google Sheets](https://docs.google.com/spreadsheets/d/1Fxk8KZtVJjY2P9BX5IIy4oNHIcPqCTi6zqrdAn335dY/edit?gid=408326586#gid=408326586), [YouTube](https://youtu.be/MYXatbTDbBo) - @ange1o5
+* Gauges and ICD:
+  * Shadowpiercing Shot is 2U - [YouTube](https://youtu.be/jbDtzHfsJdo) - @layluhwuh
+  * Lvl 1 CA has no ICD - [YouTube](https://youtu.be/FtF9fm6xoF4) - @bowtae
+  * Lvl 2 CA has no ICD - [YouTube](https://youtu.be/xDnfH0wYtYw) - @bowtae
+  * Skill is 1U - [YouTube](https://youtu.be/NjzYt7Kv188) - @layluhwuh
+  * Skill has no ICD - [YouTube](https://youtu.be/B9jpzeygk04) - @jamberry
+  * Dusk Bolt is 1U - [YouTube](https://youtu.be/wyiaIozO6cw) - @jamberry
+  * Dusk Bolts have standard ICD - [YouTube](https://youtu.be/B9jpzeygk04) - @jamberry
 
 ## Attack Mechanics
 
-* Shadowpiercing Shot is 2U - [YouTube](https://youtu.be/jbDtzHfsJdo) - @layluhwuh
-* Lvl 1 CA has no ICD - [YouTube](https://youtu.be/FtF9fm6xoF4) - @bowtae
-* Lvl 2 CA has no ICD - [YouTube](https://youtu.be/xDnfH0wYtYw) - @bowtae
 * Sethos cannot Elemental ARCC, even when he has maximum charge time reduction from A1 - [YouTube](https://youtu.be/EyWr35Hakm8) - @bowtae
 * Sethos's piercing shots cannot hit cores, and instead pierces through - [YouTube](https://youtu.be/E3JgnxK3omo) - @layluhwuh
   * So far tested Ruin Guard, Ruin Hunter, and Aeonblight Drake. This should apply to his Dusk Bolts from Burst, but it was not tested
@@ -26,15 +31,11 @@ search: false
 
 ## Skill Mechanics
 
-* Skill is 1U - [YouTube](https://youtu.be/NjzYt7Kv188) - @layluhwuh
-* Skill has no ICD - [YouTube](https://youtu.be/B9jpzeygk04) - @jamberry
 * Skill makes 2 particles - [YouTube](https://youtu.be/wyiaIozO6cw) - @jamberry
 * Sethos Skill does not give energy on elemental reactions to objects - [YouTube](https://youtu.be/zkUyR5B_50k) - @bowtae
 
 ## Burst Mechanics
 
-* Dusk Bolt is 1U - [YouTube](https://youtu.be/wyiaIozO6cw) - @jamberry
-* Dusk Bolts have standard ICD - [YouTube](https://youtu.be/B9jpzeygk04) - @jamberry
 * Dusk Bolt EM bonus doesn't snapshot, damage drop off after Sucrose A1 dies - [YouTube](https://youtu.be/sREh8ZC5FbY) - @jamberry
 
 ## Ascension Mechanics
