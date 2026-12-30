@@ -8,6 +8,8 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/lan-yan-basic-mechanics-1331211411925499985)
 
+* Frames - [Google Sheets](https://docs.google.com/spreadsheets/d/1JsbMbqBgV9vva05OGsY9-Wem_Y6_sbyKZZDd1IFpAIU/edit) - @jwalk511, @imring
+
 ## Attack Mechanics
 
 * Lan Yan can't CA without NAing first, but she can N4C - [YouTube](https://youtu.be/yferCEWnh80) - @xochiyoh
