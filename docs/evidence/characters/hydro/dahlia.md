@@ -8,6 +8,8 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/dahlia-basic-mechanics-1384725264218456316)
 
+* Frames - [Google Sheets](https://docs.google.com/spreadsheets/d/1TzEFkSrn0vZ08hBKUMvazkP1A1N82ZQBYrnV3lnvICU/edit?usp=sharing) - @caramielle.
+
 ## Attack Mechanics
 
 ## Skill Mechanics
