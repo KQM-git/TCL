@@ -71,6 +71,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+* The Mid-Air attack is not blunt.
 
 </TabItem>
 
@@ -102,9 +103,13 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Loop Shots and Scalespiker Cannon are not blunt.
+* Loop Shots do not benefit from ATK SPD.
+* Up to 5 Scalespiker Cannons can be used per Skill, or 6 with an FPS unlocker.
+* The animation of the Skill can be cancelled with a very short hold instead of a tap.
+* The side that the first Blind Spot appears on depends on which side of the enemy the camera is facing.
 
 </TabItem>
 
@@ -118,6 +123,7 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | DMG \(T9%\)    | 227.80%                     | 205.25%                         |
 | GU             | 1U                          | 1U                              |
 | ICD            | Standard                    | Standard, shared with Skill DMG |
+| Snapshot       | -                           | Dynamic                         |
 | Damage Element | Dendro                      | Dendro                          |
 | Damage Type    | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\)     |
 | Interval       | -                           | ~2.5s                           |
@@ -127,13 +133,13 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Poise Damage   | 35                          | 35                              |
 | Impulse Type   | 3                           | 2                               |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The Burst deals 1 initial hit and 6 Dragon Breath hits.
+* The Burst is not blunt.
+* In Co-Op, only one Ajaw can be on the field at a time.
 
 </TabItem>
 </Tabs>
@@ -160,6 +166,11 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* The self-damage AoE from Burning does not trigger this.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
@@ -174,6 +185,11 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation char={char} constellation={1} />
+
+**Notes**
+
+* Using the Skill a second time in mid-air also activates the Movement SPD bonus.
+
 </TabItem>
 
 <TabItem value='c2' label='C2'>
