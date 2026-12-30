@@ -326,8 +326,9 @@ import Artifact from '@site/src/components/artifact/Artifact'
 ### Silken Moon's Serenade
 
 <Artifact artifact="Silken Moon's Serenade">
-- 
-- 
+- 4pc SMS can be triggered by non damage hits
+- 4pc Silken Moon's Serenade triggers when dealing Elemental DMG to an enemy that is immune to said element.  
+
 </Artifact>
 
 ### Song of Days Past
