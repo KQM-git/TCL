@@ -119,6 +119,7 @@ Nightsoul Point Consumption is 7/s in the datamine and KQMsim, 7.5/s on the wiki
 | Particles      | 1 \(-\) \(2.9s ICD\)        | -                           | 1 \(-\) \(2.9s ICD\)         |
 | GU             | 1U                          | 1U                          | 1U                           |
 | ICD            | Standard                    | Standard                    | Standard                     |
+| Snapshot       | Dynamic                     | -                           | ?                            |
 | Damage Element | Pyro                        | Pyro                        | Pyro                         |
 | Damage Type    | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\)  |
 | Interval       | 1.1s                        | -                           | 3s                           |
@@ -132,13 +133,14 @@ Nightsoul Point Consumption is 7/s in the datamine and KQMsim, 7.5/s on the wiki
 | Nightsoul Points            | 42 per Skill use, up to 80 |
 | Nightsoul Point Consumption | 7/s                        |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
+<!-- Scorching Threshold snapshot is left out: it is not confirmed yet -->
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Resetting the Skill \(such as with Sacrificial Sword\) does not reset its ICD.
+* Traveler does not count as a Natlan character for triggering Nightsoul Bursts or reducing their cooldown.
 
 </TabItem>
 
