@@ -14,8 +14,6 @@
 
 ## Skill Mechanics
 
-* Particles - [Google Sheets](https://docs.google.com/spreadsheets/d/1_ax7O26MWUow2GXuABjQXStgDpQ1XR8XAXL7j2mxV20/edit?usp=sharing) - @jamberry
-  * 138 of 197 Skill uses gave 4 particles and 59 gave 5, for an average of 4.30
 * Ifa's Skill CD begins upon exiting the flying state - [YouTube](https://youtu.be/N-0WK7CRdQ0) - @alphaflyte
 * Ifa's shots ignore water and may be hitscan - [YouTube](https://youtu.be/1bydjpAu-Rw) - @alphaflyte
   * Ifa locks on to the Blubberbeast underwater. The projectile appears to head towards the Blubberbeast irrespective of water
