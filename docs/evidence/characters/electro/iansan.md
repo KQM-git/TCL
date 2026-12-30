@@ -8,13 +8,14 @@
 
 [Discussion](https://tickets.deeznuts.moe/transcripts/iansan-basic-mechanics-1354268625988751640)
 
+* Swift Stormflight and Iansan's third NA are blunt attacks. Her E cast and Q cast are not blunt - [YouTube](https://youtu.be/cIaKxIhldTY) - @nickjr
+
 ## Attack Mechanics
 
 * Swift Stormflight is 1U - [Quick](https://youtu.be/Jo2ZzjtmyO8), [Normal](https://youtu.be/b1g6mCaz5Z8) - @nickjr
 * Swift Stormflight doesn't appear to have any ICD - [YouTube](https://youtu.be/ssqFRuxG55g) - @nickjr
   * Every time Iansan does a Swift Stormflight, there's the Overloaded text + some of the ward is eaten
   * If there is an ICD then it's shorter than the amount of time it takes to do another Swift Stormflight
-* Swift Stormflight and Iansan's third NA are blunt attacks. Her E cast and Q cast are not blunt - [YouTube](https://youtu.be/cIaKxIhldTY) - @nickjr
 
 ## Skill Mechanics
 
