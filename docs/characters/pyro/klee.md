@@ -45,7 +45,7 @@ import Skill from '@site/src/components/char/Skill'
 
 | String | Talent 9% | Frames | Motion Value | GU  | ICD  | Poise Damage | Impulse Type |
 | :----- | :-------- | :----- | :----------- | :-- | :--- | :----------- | :----------- |
-| CA     | 267.51%   | 58     | 276.73%/s    | 1U  | 0.5s | 180          | 8            |
+| CA     | 267.51%   | 58     | 276.73%/s    | 1U  | None | 180          | 8            |
 
 </div>
 <div class='talent-columns'>
