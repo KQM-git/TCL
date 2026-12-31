@@ -170,6 +170,19 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='hexerei' label="Witch's Eve Rite">
 <Passive char={char} passive={3} />
+
+| Attribute      | Lightning Strike |
+| :------------- | :--------------- |
+| DMG            | 150% ATK         |
+| GU             | 1U               |
+| ICD            | None             |
+| Snapshot       | Dynamic          |
+| Damage Element | Electro          |
+| Damage Type    | None             |
+| CD             | 1s               |
+| Poise Damage   | 100              |
+| Impulse Type   | 3                |
+
 </TabItem>
 
 </Tabs>

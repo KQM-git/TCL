@@ -158,6 +158,19 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value="hexerei" label="Witch's Eve Rite" >
 <Passive char={char} passive={3} />
+
+| Attribute      | Silver Isotoma Transient Blossom |
+| :------------- | :------------------------------- |
+| DMG            | 227.12% DEF \(T9\)               |
+| GU             | 1U                               |
+| ICD            | Standard                         |
+| Snapshot       | Snapshot                         |
+| Damage Element | Geo                              |
+| Damage Type    | Skill                            |
+| CD             | 2s                               |
+| Poise Damage   | 50                               |
+| Impulse Type   | 1                                |
+
 </TabItem>
 
 </Tabs>
@@ -173,6 +186,18 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation buffedTitle="Hexerei" char={char} constellation={2} />
+
+| Attribute      | Off-Field Fatal Blossom |
+| :------------- | :---------------------- |
+| DMG            | 300% DEF ×3             |
+| GU             | 1U                      |
+| ICD            | Standard                |
+| Snapshot       | Dynamic                 |
+| Damage Element | Geo                     |
+| Damage Type    | Burst                   |
+| Poise Damage   | 30                      |
+| Impulse Type   | 2                       |
+
 </TabItem>
 
 <TabItem value='c3' label='C3'>

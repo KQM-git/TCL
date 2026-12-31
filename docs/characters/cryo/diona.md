@@ -166,6 +166,19 @@ import Passive from '@site/src/components/char/Passive'
 <Tabs queryString="passive">
 <TabItem value="hexerei" label="Witch's Revelation" >
 <Passive char={char} passive={3} />
+
+| Attribute      | Icy Paws         |
+| :------------- | :--------------- |
+| DMG            | 71.26% ×3 \(T9\) |
+| GU             | 1U               |
+| ICD            | Standard         |
+| Snapshot       | Snapshot         |
+| Damage Element | Cryo             |
+| Damage Type    | Skill            |
+| CD             | 3.5s             |
+| Poise Damage   | 30               |
+| Impulse Type   | 2                |
+
 </TabItem>
 
 <TabItem value='passive' label='Passive'>
