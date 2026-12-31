@@ -164,6 +164,8 @@ import Passive from '@site/src/components/char/Passive'
 | Damage Element | Anemo                        |
 | Damage Type    | Stellar Swirl                |
 | CD             | 2.5s                         |
+| Poise Damage   | 25                           |
+| Impulse Type   | 2                            |
 
 </TabItem>
 
@@ -195,6 +197,8 @@ import Constellation from '@site/src/components/char/Constellation'
 | ICD            | None                         |
 | Damage Element | Anemo                        |
 | Damage Type    | Stellar Swirl                |
+| Poise Damage   | 25                           |
+| Impulse Type   | 2                            |
 
 </TabItem>
 

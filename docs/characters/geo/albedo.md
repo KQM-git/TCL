@@ -168,6 +168,8 @@ import Passive from '@site/src/components/char/Passive'
 | Damage Element | Geo                              |
 | Damage Type    | Skill                            |
 | CD             | 2s                               |
+| Poise Damage   | 50                               |
+| Impulse Type   | 1                                |
 
 </TabItem>
 
@@ -193,6 +195,8 @@ import Constellation from '@site/src/components/char/Constellation'
 | Snapshot       | Dynamic                 |
 | Damage Element | Geo                     |
 | Damage Type    | Burst                   |
+| Poise Damage   | 30                      |
+| Impulse Type   | 2                       |
 
 </TabItem>
 

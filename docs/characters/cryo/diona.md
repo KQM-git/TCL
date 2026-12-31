@@ -176,6 +176,8 @@ import Passive from '@site/src/components/char/Passive'
 | Damage Element | Cryo             |
 | Damage Type    | Skill            |
 | CD             | 3.5s             |
+| Poise Damage   | 30               |
+| Impulse Type   | 2                |
 
 </TabItem>
 

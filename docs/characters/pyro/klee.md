@@ -156,6 +156,8 @@ import Passive from '@site/src/components/char/Passive'
 | ICD            | None                        |
 | Damage Element | Pyro                        |
 | Damage Type    | Charged Attack              |
+| Poise Damage   | 180                         |
+| Impulse Type   | 8                           |
 
 **Notes**
 
