@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Clorinde
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 
 import Image from '@theme/IdealImage'
 
@@ -106,6 +101,9 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 **Notes**
 
+* Impale the Night: Pact may not come out if the Skill is pressed too quickly after the attack that brings Bond of Life to 100% or more.
+* Impale the Night deals Normal Attack DMG but does not count as a Normal Attack animation. It can trigger Beidou's Burst, but not the Bursts of Xingqiu, Yelan or Thoma.
+* The pistolet shots that do not pierce are projectiles and can miss.
 
 </TabItem>
 
@@ -120,14 +118,13 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | BoL Gained     | 114% Max HP |
 | GU             | 1U          |
 | ICD            | Standard    |
+| Snapshot       | Dynamic     |
 | Damage Element | Electro     |
 | Damage Type    | Burst       |
 | Energy Cost    | 60          |
 | Cooldown       | 15s         |
 | Poise Damage   | 50 ×5       |
 | Impulse Type   | 3           |
-
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -169,6 +166,11 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation char={char} constellation={1} />
+
+**Notes**
+
+* The hitbox starts from where the Nightvigil Shade appears and can miss.
+
 </TabItem>
 
 <TabItem value='c2' label='C2'>
