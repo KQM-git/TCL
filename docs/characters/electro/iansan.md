@@ -6,11 +6,6 @@ import char from '@site/src/data/characters/Iansan.json'
 import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Iansan
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Iansan.png')} alt="Iansan's gacha art" />
@@ -77,6 +72,7 @@ the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no IC
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+* Iansan's 3rd Normal Attack and Swift Stormflight are blunt attacks.
 
 </TabItem>
 
@@ -106,9 +102,9 @@ the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no IC
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* Iansan's Skill is not a blunt attack.
 
 </TabItem>
 
@@ -136,9 +132,11 @@ the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no IC
 
 </div>
 
-<!-- **Notes**
+**Notes**
 
-*  -->
+* The ATK Bonus is affected by Iansan's ATK% buffs, but not by Bennett's Burst.
+* The ATK Bonus is removed as soon as the character goes off field.
+* Iansan's Burst is not a blunt attack.
 
 </TabItem>
 </Tabs>
