@@ -7,11 +7,6 @@ import SkillIcon from '@site/src/components/char/SkillIcon'
 
 # Sethos
 
-<!-- Remove this warning when adding the basic mechs ticket -->
-:::caution
-This character has not yet had their findings added to the TCL. Most information will be unavailable.
-:::
-
 import Image from '@theme/IdealImage'
 
 <Image img={require('/img/characters/gacha/Sethos.png')} alt="Sethos's gacha art" />
@@ -75,6 +70,9 @@ the wiki lists 150 poise damage for Plunge DMG instead of 10
 **Notes**
 
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
+* Sethos cannot ARCC with elemental Aimed Shots, even with the maximum charge time reduction from A1.
+* Shadowpiercing Shots pierce through enemy weak points (such as Ruin Guard cores) without hitting them.
+* Shadowpiercing Shots can pierce through water.
 
 </TabItem>
 
@@ -102,6 +100,7 @@ the wiki lists 150 poise damage for Plunge DMG instead of 10
 
 **Notes**
 
+* Reactions triggered on objects do not restore Energy.
 
 </TabItem>
 
@@ -115,6 +114,7 @@ the wiki lists 150 poise damage for Plunge DMG instead of 10
 | DMG \(T9%\)    | Normal Attack DMG + 333.47% EM |
 | GU             | 1U                             |
 | ICD            | Standard                       |
+| Snapshot       | Dynamic                        |
 | Damage Element | Electro                        |
 | Damage Type    | Charged                        |
 | Energy Cost    | 60                             |
@@ -123,12 +123,11 @@ the wiki lists 150 poise damage for Plunge DMG instead of 10
 | Poise Damage   | Same as Normal Attacks         |
 | Impulse Type   | 2                              |
 
-<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
-
 </div>
 
 **Notes**
 
+* The EM bonus of Dusk Bolts does not snapshot.
 
 </TabItem>
 </Tabs>
@@ -151,6 +150,13 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
+
+**Notes**
+
+* The charge time reduction is calculated when entering aim mode. Energy gained while already aiming does not reduce it.
+* At least 4 Energy is needed for a fast Charge Level 1 shot.
+* With a buffered dash and high enough ping, Sethos can use his Burst after a Shadowpiercing Shot without losing Energy to this passive.
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
