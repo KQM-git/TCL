@@ -146,6 +146,17 @@ import Passive from '@site/src/components/char/Passive'
 <Tabs queryString="passive">
 <TabItem value="witchsrevelation" label="Witch's Revelation" >
 <Passive char={char} passive={3} />
+
+| Attribute      | Enhanced 3-Hit      | Enhanced 5-Hit      | Luster: Vaulting Fist |
+| :------------- | :------------------ | :------------------ | :-------------------- |
+| DMG            | 60% of original DMG | 80% of original DMG | 260.03% \(T9\)        |
+| GU             | ?                   | ?                   | 0U                    |
+| ICD            | ?                   | ?                   | None                  |
+| Damage Element | Cryo                | Cryo                | Cryo                  |
+| Damage Type    | Stellar-Conduct     | Stellar-Conduct     | Stellar-Conduct       |
+| Poise Damage   | ?                   | ?                   | 110                   |
+| Impulse Type   | ?                   | ?                   | Air, 0, 420           |
+
 </TabItem>
 
 <TabItem value='passive' label='Passive'>
@@ -188,6 +199,17 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} buffedTitle="Witch's Revelation" />
+
+| Attribute      | Icicle                                   | 5-Hit Icicle \(Stellar-Conduct\) | Luster: Vaulting Fist Icicle \(Stellar-Conduct\) |
+| :------------- | :--------------------------------------- | :------------------------------- | :----------------------------------------------- |
+| DMG            | 100% of Rebuke: Vaulting Fist's Base DMG | 20% of original DMG              | 20% of original DMG                              |
+| GU             | 1U                                       | 0U                               | 0U                                               |
+| ICD            | None                                     | None                             | None                                             |
+| Damage Element | Cryo                                     | Cryo                             | Cryo                                             |
+| Damage Type    | Charged Attack                           | Stellar-Conduct                  | Stellar-Conduct                                  |
+| Poise Damage   | 50                                       | 71.92                            | 50                                               |
+| Impulse Type   | 1                                        | 5                                | 1                                                |
+
 </TabItem>
 </Tabs>
 

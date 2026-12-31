@@ -155,6 +155,18 @@ import Passive from '@site/src/components/char/Passive'
 <Tabs queryString="passive">
 <TabItem value="witchsrevelation" label="Witch's Revelation" >
 <Passive char={char} passive={3} />
+
+| Attribute      | Additional Stellar Swirl Hit |
+| :------------- | :--------------------------- |
+| DMG            | 1000% EM                     |
+| GU             | 0U                           |
+| ICD            | None                         |
+| Damage Element | Anemo                        |
+| Damage Type    | Stellar Swirl                |
+| CD             | 2.5s                         |
+| Poise Damage   | 25                           |
+| Impulse Type   | 2                            |
+
 </TabItem>
 
 <TabItem value='passive' label='Passive'>
@@ -177,6 +189,17 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation char={char} constellation={1} buffedTitle="Witch's Revelation" />
+
+| Attribute      | Additional Stellar Swirl Hit |
+| :------------- | :--------------------------- |
+| DMG            | 400% EM                      |
+| GU             | 0U                           |
+| ICD            | None                         |
+| Damage Element | Anemo                        |
+| Damage Type    | Stellar Swirl                |
+| Poise Damage   | 25                           |
+| Impulse Type   | 2                            |
+
 </TabItem>
 
 <TabItem value='c2' label='C2'>

@@ -171,6 +171,10 @@ import Frames from '@site/src/components/char/Frames'
 import Passive from '@site/src/components/char/Passive'
 
 <Tabs queryString="passive">
+<TabItem value="hexerei" label="Witch's Eve Rite" >
+<Passive char={char} passive={3} />
+</TabItem>
+
 <TabItem value='passive' label='Passive'>
 <Passive char={char} passive={2} />
 </TabItem>

@@ -45,7 +45,7 @@ import Skill from '@site/src/components/char/Skill'
 
 | String | Talent 9% | Frames | Motion Value | GU  | ICD  | Poise Damage | Impulse Type |
 | :----- | :-------- | :----- | :----------- | :-- | :--- | :----------- | :----------- |
-| CA     | 267.51%   | 58     | 276.73%/s    | 1U  | 0.5s | 180          | 8            |
+| CA     | 267.51%   | 58     | 276.73%/s    | 1U  | None | 180          | 8            |
 
 </div>
 <div class='talent-columns'>
@@ -149,6 +149,15 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} buffedTitle="Hexerei" />
+
+| Attribute      | Additional Boom-Boom Strike |
+| :------------- | :-------------------------- |
+| GU             | 1U                          |
+| ICD            | None                        |
+| Damage Element | Pyro                        |
+| Damage Type    | Charged Attack              |
+| Poise Damage   | 180                         |
+| Impulse Type   | 8                           |
 
 **Notes**
 

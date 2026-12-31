@@ -65,9 +65,17 @@ import Skill from '@site/src/components/char/Skill'
 
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter="Hexerei: Secret Rite" buffedFilter="true"/>
-| Type            | Talent 9% |
-| :-------------- | :-------- |
-| Windsurfer Arrow DMG | 240% Normal Attack DMG |
+
+| Attribute      | Windsunder Arrow                       |
+| :------------- | :------------------------------------- |
+| DMG            | 240% of the original Normal Attack DMG |
+| GU             | 1U                                     |
+| ICD            | Standard                               |
+| Damage Element | Anemo                                  |
+| Damage Type    | Normal Attack                          |
+| Poise Damage   | Same as Normal Attack                  |
+| Impulse Type   | 2                                      |
+
 </div>
 
 **Notes**
@@ -187,6 +195,14 @@ import Constellation from '@site/src/components/char/Constellation'
 | Aimed Shot Extra Arrow \(Headshot\)    | 3            | 5            |
 | Fully Charged Extra Arrow              | 2            | 2            |
 | Fully Charged Extra Arrow \(Headshot\) | 6            | 5            |
+
+| Attribute    | Windsunder Arrow Extra Arrows       |
+| :----------- | :---------------------------------- |
+| DMG          | 20% of the original arrow's DMG, ×2 |
+| GU           | 1U                                  |
+| Damage Type  | Normal Attack                       |
+| Poise Damage | 10                                  |
+| Impulse Type | 2                                   |
 
 **Notes**
 

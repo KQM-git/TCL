@@ -146,6 +146,18 @@ import Passive from '@site/src/components/char/Passive'
 <Tabs queryString="passive">
 <TabItem value="witchsrevelation" label="Witch's Revelation" >
 <Passive char={char} passive={3} />
+
+| Attribute      | Additional Stellar-Conduct Hit |
+| :------------- | :----------------------------- |
+| DMG            | 200% ATK                       |
+| GU             | 0U                             |
+| ICD            | None                           |
+| Damage Element | Electro                        |
+| Damage Type    | Stellar-Conduct                |
+| CD             | 2.5s                           |
+| Poise Damage   | 50                             |
+| Impulse Type   | 2                              |
+
 </TabItem>
 
 
@@ -155,6 +167,17 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} buffedTitle="Witch's Revelation" />
+
+| Attribute      | Additional Lightning | Additional Lightning \(Stellar-Conduct\) |
+| :------------- | :------------------- | :--------------------------------------- |
+| DMG            | 40% ATK              | 50% ATK                                  |
+| GU             | 0U                   | 0U                                       |
+| ICD            | None                 | None                                     |
+| Damage Element | Electro              | Electro                                  |
+| Damage Type    | None                 | Stellar-Conduct                          |
+| Poise Damage   | 25                   | ?                                        |
+| Impulse Type   | 2                    | 2                                        |
+
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">

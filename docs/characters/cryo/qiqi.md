@@ -116,6 +116,16 @@ import Skill from '@site/src/components/char/Skill'
 | Poise Damage      | 200             |
 | Impulse Type      | 4               |
 
+| Attribute      | Additional Stellar-Conduct Hit |
+| :------------- | :----------------------------- |
+| DMG            | 505.5% \(T9\)                  |
+| GU             | 0U                             |
+| ICD            | None                           |
+| Damage Element | Cryo                           |
+| Damage Type    | Stellar-Conduct                |
+| Poise Damage   | 100                            |
+| Impulse Type   | 4                              |
+
 </div>
 
 **Notes**
@@ -142,6 +152,19 @@ import Passive from '@site/src/components/char/Passive'
 <Tabs queryString="passive">
 <TabItem value="witchsrevelation" label="Witch's Revelation" >
 <Passive char={char} passive={3} />
+
+| Attribute      | Herald of Frost Coordinated Attack    |
+| :------------- | :------------------------------------ |
+| DMG            | 40.8% \(T9\)                          |
+| GU             | 1U                                    |
+| ICD            | Standard, shared with Herald of Frost |
+| Snapshot       | Dynamic                               |
+| Damage Element | Cryo                                  |
+| Damage Type    | Skill                                 |
+| CD             | 2.2s                                  |
+| Poise Damage   | 20                                    |
+| Impulse Type   | 3                                     |
+
 </TabItem>
 
 <TabItem value='passive' label='Passive'>
@@ -153,7 +176,7 @@ import Passive from '@site/src/components/char/Passive'
 </TabItem>
 
 <TabItem value="a4" label="Ascension 4">
-<Passive char={char} passive={1} />
+<Passive char={char} passive={1} buffedTitle="Witch's Revelation" />
 </TabItem>
 </Tabs>
 

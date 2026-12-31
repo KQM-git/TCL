@@ -147,7 +147,7 @@ import Frames from '@site/src/components/char/Frames'
 import Passive from '@site/src/components/char/Passive'
 
 <Tabs queryString="passive">
-<TabItem value="hexerei" label="Witch's Eve Rite" >
+<TabItem value="witchsrevelation" label="Witch's Revelation" >
 <Passive char={char} passive={3} />
 </TabItem>
 
@@ -156,11 +156,22 @@ import Passive from '@site/src/components/char/Passive'
 </TabItem>
 
 <TabItem value='a1' label='Ascension 1'>
-<Passive char={char} passive={0} />
+<Passive char={char} passive={0} buffedTitle="Witch's Revelation" />
+
+| Attribute      | Duststalker Bolt           | Duststalker Bolt - Starsame |
+| :------------- | :------------------------- | :-------------------------- |
+| DMG            | \(100% ATK \+ 250% EM\) ×3 | \(200% ATK \+ 600% EM\) ×3  |
+| GU             | 1U                         | 0U                          |
+| ICD            | 2.5s                       | None                        |
+| Damage Element | Electro                    | Electro                     |
+| Damage Type    | Skill                      | Stellar-Conduct             |
+| Poise Damage   | 25                         | ?                           |
+| Impulse Type   | 2                          | 2                           |
 
 **Notes:**  
 
 * The buff does not apply to Duststalker Bolts.
+* The EM scaling is from his Ascension 4 passive.
 
 </TabItem>
 
