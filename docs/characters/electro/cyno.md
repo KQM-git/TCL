@@ -165,8 +165,6 @@ import Passive from '@site/src/components/char/Passive'
 | ICD            | 2.5s                       | None                        |
 | Damage Element | Electro                    | Electro                     |
 | Damage Type    | Skill                      | Stellar-Conduct             |
-| Poise Damage   | 25                         | ?                           |
-| Impulse Type   | 2                          | 2                           |
 
 **Notes:**  
 

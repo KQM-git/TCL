@@ -155,8 +155,6 @@ import Passive from '@site/src/components/char/Passive'
 | Damage Element | Electro                        |
 | Damage Type    | Stellar-Conduct                |
 | CD             | 2.5s                           |
-| Poise Damage   | 50                             |
-| Impulse Type   | 2                              |
 
 </TabItem>
 
@@ -175,8 +173,6 @@ import Passive from '@site/src/components/char/Passive'
 | ICD            | None                 | None                                     |
 | Damage Element | Electro              | Electro                                  |
 | Damage Type    | None                 | Stellar-Conduct                          |
-| Poise Damage   | 25                   | ?                                        |
-| Impulse Type   | 2                    | 2                                        |
 
 </TabItem>
 

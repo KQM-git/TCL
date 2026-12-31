@@ -73,8 +73,6 @@ import Skill from '@site/src/components/char/Skill'
 | ICD            | Standard                               |
 | Damage Element | Anemo                                  |
 | Damage Type    | Normal Attack                          |
-| Poise Damage   | Same as Normal Attack                  |
-| Impulse Type   | 2                                      |
 
 </div>
 
@@ -196,13 +194,11 @@ import Constellation from '@site/src/components/char/Constellation'
 | Fully Charged Extra Arrow              | 2            | 2            |
 | Fully Charged Extra Arrow \(Headshot\) | 6            | 5            |
 
-| Attribute    | Windsunder Arrow Extra Arrows       |
-| :----------- | :---------------------------------- |
-| DMG          | 20% of the original arrow's DMG, ×2 |
-| GU           | 1U                                  |
-| Damage Type  | Normal Attack                       |
-| Poise Damage | 10                                  |
-| Impulse Type | 2                                   |
+| Attribute   | Windsunder Arrow Extra Arrows       |
+| :---------- | :---------------------------------- |
+| DMG         | 20% of the original arrow's DMG, ×2 |
+| GU          | 1U                                  |
+| Damage Type | Normal Attack                       |
 
 **Notes**
 

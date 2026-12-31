@@ -154,8 +154,6 @@ import Passive from '@site/src/components/char/Passive'
 | ICD            | ?                   | ?                   | None                  |
 | Damage Element | Cryo                | Cryo                | Cryo                  |
 | Damage Type    | Stellar-Conduct     | Stellar-Conduct     | Stellar-Conduct       |
-| Poise Damage   | ?                   | ?                   | 110                   |
-| Impulse Type   | ?                   | ?                   | Air, 0, 420           |
 
 </TabItem>
 
@@ -207,8 +205,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | ICD            | None                                     | None                             | None                                             |
 | Damage Element | Cryo                                     | Cryo                             | Cryo                                             |
 | Damage Type    | Charged Attack                           | Stellar-Conduct                  | Stellar-Conduct                                  |
-| Poise Damage   | 50                                       | 71.92                            | 50                                               |
-| Impulse Type   | 1                                        | 5                                | 1                                                |
 
 </TabItem>
 </Tabs>

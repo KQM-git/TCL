@@ -180,8 +180,6 @@ import Passive from '@site/src/components/char/Passive'
 | Damage Element | Electro          |
 | Damage Type    | None             |
 | CD             | 1s               |
-| Poise Damage   | 100              |
-| Impulse Type   | 3                |
 
 </TabItem>
 

@@ -123,8 +123,6 @@ import Skill from '@site/src/components/char/Skill'
 | ICD            | None                           |
 | Damage Element | Cryo                           |
 | Damage Type    | Stellar-Conduct                |
-| Poise Damage   | 100                            |
-| Impulse Type   | 4                              |
 
 </div>
 
@@ -162,8 +160,6 @@ import Passive from '@site/src/components/char/Passive'
 | Damage Element | Cryo                                  |
 | Damage Type    | Skill                                 |
 | CD             | 2.2s                                  |
-| Poise Damage   | 20                                    |
-| Impulse Type   | 3                                     |
 
 </TabItem>
 
